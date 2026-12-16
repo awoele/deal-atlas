@@ -1,0 +1,298 @@
+{
+  "A published catalog difference was recorded. This is not a fresh merchant checkout verification.": {
+    "en": "A published catalog difference was recorded. This is not a fresh merchant checkout verification.",
+    "zh": "记录到一项已发布的目录差异。这不是对商家新近结账流程的核验。"
+  },
+  "A valid anonymous browser key is required. Allow local storage and retry.": {
+    "en": "A valid anonymous browser key is required. Allow local storage and retry.",
+    "zh": "需要有效的匿名浏览器密钥。请允许使用本地存储后重试。"
+  },
+  "Africa": {
+    "en": "Africa",
+    "zh": "非洲"
+  },
+  "Amazon products": {
+    "en": "Amazon products",
+    "zh": "Amazon 产品"
+  },
+  "Asia Pacific": {
+    "en": "Asia Pacific",
+    "zh": "亚太地区"
+  },
+  "Austria": {
+    "en": "Austria",
+    "zh": "奥地利"
+  },
+  "Authorization required": {
+    "en": "Authorization required",
+    "zh": "需要授权"
+  },
+  "Available now": {
+    "en": "Available now",
+    "zh": "可用"
+  },
+  "Belgium": {
+    "en": "Belgium",
+    "zh": "比利时"
+  },
+  "Canada": {
+    "en": "Canada",
+    "zh": "加拿大"
+  },
+  "Choose a catalog offer or enter a public HTTPS URL.": {
+    "en": "Choose a catalog offer or enter a public HTTPS URL.",
+    "zh": "选择目录中的优惠，或输入公开的 HTTPS URL。"
+  },
+  "Deal Atlas catalog": {
+    "en": "Deal Atlas catalog",
+    "zh": "Deal Atlas 目录"
+  },
+  "EU billing region": {
+    "en": "EU billing region",
+    "zh": "欧盟账单地区"
+  },
+  "EU — Ireland pricing setting": {
+    "en": "EU — Ireland pricing setting",
+    "zh": "欧盟 — 爱尔兰价格设置"
+  },
+  "Enter a complete HTTPS product or shop URL.": {
+    "en": "Enter a complete HTTPS product or shop URL.",
+    "zh": "请输入完整的 HTTPS 商品或商店网址。"
+  },
+  "Europe": {
+    "en": "Europe",
+    "zh": "欧洲"
+  },
+  "Follow published editorial records. Check now compares the latest published catalog with your previous snapshot. It does not re-test a merchant checkout.": {
+    "en": "Follow published editorial records. Check now compares the latest published catalog with your previous snapshot. It does not re-test a merchant checkout.",
+    "zh": "关注已发布的编辑记录。现在检查会将最新发布的目录与您之前的快照进行比较，不会重新测试商家结账流程。"
+  },
+  "Following the published catalog, not a live merchant feed.": {
+    "en": "Following the published catalog, not a live merchant feed.",
+    "zh": "依据已发布的目录，而非商家的实时信息流。"
+  },
+  "France": {
+    "en": "France",
+    "zh": "法国"
+  },
+  "France (EU)": {
+    "en": "France (EU)",
+    "zh": "法国（欧盟）"
+  },
+  "France — EU market": {
+    "en": "France — EU market",
+    "zh": "法国 — 欧盟市场"
+  },
+  "Germany": {
+    "en": "Germany",
+    "zh": "德国"
+  },
+  "Germany (EU)": {
+    "en": "Germany (EU)",
+    "zh": "德国（欧盟）"
+  },
+  "Inconsistent reference-rate dates": {
+    "en": "Inconsistent reference-rate dates",
+    "zh": "参考价格日期不一致"
+  },
+  "Ireland": {
+    "en": "Ireland",
+    "zh": "爱尔兰"
+  },
+  "Ireland (EU)": {
+    "en": "Ireland (EU)",
+    "zh": "爱尔兰（欧盟）"
+  },
+  "Italy": {
+    "en": "Italy",
+    "zh": "意大利"
+  },
+  "Item not found.": {
+    "en": "Item not found.",
+    "zh": "未找到该条目。"
+  },
+  "Latin America": {
+    "en": "Latin America",
+    "zh": "拉丁美洲"
+  },
+  "Luxembourg": {
+    "en": "Luxembourg",
+    "zh": "卢森堡"
+  },
+  "Manual observations": {
+    "en": "Manual observations",
+    "zh": "人工观察记录"
+  },
+  "Manual price journal. This external URL is not automatically monitored.": {
+    "en": "Manual price journal. This external URL is not automatically monitored.",
+    "zh": "人工价格日志。此外部 URL 不会被自动监控。"
+  },
+  "Middle East": {
+    "en": "Middle East",
+    "zh": "中东"
+  },
+  "Netherlands": {
+    "en": "Netherlands",
+    "zh": "荷兰"
+  },
+  "No authorized source API or merchant feed is connected. Manual observations are available; automatic checks and alerts are not running.": {
+    "en": "No authorized source API or merchant feed is connected. Manual observations are available; automatic checks and alerts are not running.",
+    "zh": "未连接授权来源 API 或商家数据源。可查看手动观察记录；自动检查和提醒未运行。"
+  },
+  "No usable reference rates": {
+    "en": "No usable reference rates",
+    "zh": "无可用参考汇率"
+  },
+  "North America": {
+    "en": "North America",
+    "zh": "北美"
+  },
+  "Not confirmed": {
+    "en": "Not confirmed",
+    "zh": "未确认"
+  },
+  "Only public HTTPS store URLs are accepted; local addresses and credentials are not allowed.": {
+    "en": "Only public HTTPS store URLs are accepted; local addresses and credentials are not allowed.",
+    "zh": "仅接受公开的 HTTPS 商店 URL；不允许使用本地地址和凭据。"
+  },
+  "Other merchant links": {
+    "en": "Other merchant links",
+    "zh": "其他商家链接"
+  },
+  "Persistent storage is unavailable. Please retry; no changes were saved.": {
+    "en": "Persistent storage is unavailable. Please retry; no changes were saved.",
+    "zh": "持久化存储不可用。请重试；未保存任何更改。"
+  },
+  "Poland": {
+    "en": "Poland",
+    "zh": "波兰"
+  },
+  "Portugal": {
+    "en": "Portugal",
+    "zh": "葡萄牙"
+  },
+  "Published catalog snapshot. This is not a live checkout check.": {
+    "en": "Published catalog snapshot. This is not a live checkout check.",
+    "zh": "已发布的目录快照。这不是实时结账核查。"
+  },
+  "Rate provider unavailable": {
+    "en": "Rate provider unavailable",
+    "zh": "无法获取费率提供方信息"
+  },
+  "Save a product URL and target price, then record your own observations. Amazon Creators API / licensed historical data are not connected. No unattended checks or automatic price alerts run for these links.": {
+    "en": "Save a product URL and target price, then record your own observations. Amazon Creators API / licensed historical data are not connected. No unattended checks or automatic price alerts run for these links.",
+    "zh": "保存商品 URL 和目标价格，然后记录你自己的观察。未接入 Amazon Creators API / 授权历史数据。不会对这些链接进行无人值守检查或自动价格提醒。"
+  },
+  "Save any public HTTPS store or product link. Automated access requires a permitted store integration or merchant feed; public product JSON is not treated as blanket permission. Manual observations remain available.": {
+    "en": "Save any public HTTPS store or product link. Automated access requires a permitted store integration or merchant feed; public product JSON is not treated as blanket permission. Manual observations remain available.",
+    "zh": "保存任何公开的 HTTPS 商店或商品链接。自动访问需要获准的商店集成或商家信息流；公开商品 JSON 不视为一概授权。仍可进行人工观察。"
+  },
+  "Shopify stores & products": {
+    "en": "Shopify stores & products",
+    "zh": "Shopify 商店和产品"
+  },
+  "Spain": {
+    "en": "Spain",
+    "zh": "西班牙"
+  },
+  "Store authorization required": {
+    "en": "Store authorization required",
+    "zh": "需要商店授权"
+  },
+  "Sweden": {
+    "en": "Sweden",
+    "zh": "瑞典"
+  },
+  "The latest published catalog is unchanged. Merchant source verification time has not been advanced.": {
+    "en": "The latest published catalog is unchanged. Merchant source verification time has not been advanced.",
+    "zh": "最新发布的目录未变。商家来源的核验时间未更新。"
+  },
+  "The selected catalog offer no longer exists.": {
+    "en": "The selected catalog offer no longer exists.",
+    "zh": "所选目录优惠已不存在。"
+  },
+  "This catalog record is no longer available. Your saved observations are preserved.": {
+    "en": "This catalog record is no longer available. Your saved observations are preserved.",
+    "zh": "此目录记录已不再提供。已保留您保存的观察记录。"
+  },
+  "This item changed in another tab. Refresh and try again.": {
+    "en": "This item changed in another tab. Refresh and try again.",
+    "zh": "此项内容已在另一个标签页中更改。请刷新后重试。"
+  },
+  "This item was not found in this browser's private workspace.": {
+    "en": "This item was not found in this browser's private workspace.",
+    "zh": "在此浏览器的私人工作区中未找到此项内容。"
+  },
+  "This request could not be saved or loaded. Please retry; no successful action is being claimed.": {
+    "en": "This request could not be saved or loaded. Please retry; no successful action is being claimed.",
+    "zh": "无法保存或加载此请求。请重试；此处不声称操作已成功。"
+  },
+  "This workspace supports up to 100 tracked items. Export or remove an item first.": {
+    "en": "This workspace supports up to 100 tracked items. Export or remove an item first.",
+    "zh": "此工作区最多可跟踪 100 个项目。请先导出或移除一个项目。"
+  },
+  "Too many workspace requests. Please wait a minute.": {
+    "en": "Too many workspace requests. Please wait a minute.",
+    "zh": "工作区请求过多。请稍等一分钟。"
+  },
+  "UK": {
+    "en": "UK",
+    "zh": "英国"
+  },
+  "URL is too long.": {
+    "en": "URL is too long.",
+    "zh": "URL 过长。"
+  },
+  "URL, target price and user-reported observations are stored privately. We do not fetch arbitrary user URLs, bypass restrictions, or claim a live price feed.": {
+    "en": "URL, target price and user-reported observations are stored privately. We do not fetch arbitrary user URLs, bypass restrictions, or claim a live price feed.",
+    "zh": "URL、目标价格和用户报告的观察结果均私下存储。我们不会抓取任意用户提供的 URL、绕过限制，也不会声称提供实时价格信息流。"
+  },
+  "US": {
+    "en": "US",
+    "zh": "美国"
+  },
+  "US billing region": {
+    "en": "US billing region",
+    "zh": "美国账单地区"
+  },
+  "United Kingdom": {
+    "en": "United Kingdom",
+    "zh": "英国"
+  },
+  "United States — USD storefront": {
+    "en": "United States — USD storefront",
+    "zh": "美国 — USD 站点"
+  },
+  "United States; insurance benefits exclude New York residents": {
+    "en": "United States; insurance benefits exclude New York residents",
+    "zh": "美国；保险福利不适用于纽约州居民"
+  },
+  "Unknown server error": {
+    "en": "Unknown server error",
+    "zh": "未知服务器错误"
+  },
+  "Up to 10 editorial requests per day are accepted from one workspace.": {
+    "en": "Up to 10 editorial requests per day are accepted from one workspace.",
+    "zh": "一个工作区每天最多可提交10个编辑请求。"
+  },
+  "Use a three-letter currency code.": {
+    "en": "Use a three-letter currency code.",
+    "zh": "请使用三字母货币代码。"
+  },
+  "User-reported observation; not independently verified by Deal Atlas.": {
+    "en": "User-reported observation; not independently verified by Deal Atlas.",
+    "zh": "用户报告的观察结果；Deal Atlas 未独立核验。"
+  },
+  "Worldwide online": {
+    "en": "Worldwide online",
+    "zh": "全球在线"
+  },
+  "Worldwide online (eligibility not confirmed)": {
+    "en": "Worldwide online (eligibility not confirmed)",
+    "zh": "全球在线（资格未确认）"
+  },
+  "You can save up to 25 searches. Remove one first.": {
+    "en": "You can save up to 25 searches. Remove one first.",
+    "zh": "最多可保存 25 个搜索。请先移除一个。"
+  }
+}

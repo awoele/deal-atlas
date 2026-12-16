@@ -1,0 +1,162 @@
+{
+  "common.skipToContent": {
+    "zh": "跳至主要内容",
+    "en": "Skip to content"
+  },
+  "common.homeLabel": {
+    "zh": "Deal Atlas 首页",
+    "en": "Deal Atlas home"
+  },
+  "common.nav.explore": {
+    "zh": "发现优惠",
+    "en": "Explore"
+  },
+  "common.nav.yearCompare": {
+    "zh": "历年对比",
+    "en": "Year compare"
+  },
+  "common.nav.regionCompare": {
+    "zh": "地区对比",
+    "en": "Region compare"
+  },
+  "common.nav.mainLabel": {
+    "zh": "主导航",
+    "en": "Main navigation"
+  },
+  "common.nav.mobileLabel": {
+    "zh": "移动端导航",
+    "en": "Mobile navigation"
+  },
+  "common.nav.search": {
+    "zh": "个性化搜索",
+    "en": "Personalized search"
+  },
+  "common.nav.watchlist": {
+    "zh": "我的追踪",
+    "en": "My watchlist"
+  },
+  "common.nav.updates": {
+    "zh": "核验记录",
+    "en": "Verification log"
+  },
+  "common.nav.methodology": {
+    "zh": "来源与核验方法",
+    "en": "Sources & methodology"
+  },
+  "common.nav.privacy": {
+    "zh": "隐私说明",
+    "en": "Your privacy"
+  },
+  "common.nav.openMenu": {
+    "zh": "展开菜单",
+    "en": "Open menu"
+  },
+  "common.nav.closeMenu": {
+    "zh": "收起菜单",
+    "en": "Close menu"
+  },
+  "common.language.label": {
+    "zh": "选择语言",
+    "en": "Choose language"
+  },
+  "common.language.chinese": {
+    "zh": "中文版",
+    "en": "Chinese version"
+  },
+  "common.language.english": {
+    "zh": "英文版",
+    "en": "English version"
+  },
+  "common.footer.tagline": {
+    "zh": "多一点查证，买得更笃定。",
+    "en": "A little research. A better decision."
+  },
+  "common.footer.scope": {
+    "zh": "软件与精选购物优惠，重要条款一起看。",
+    "en": "Software & selected shopping offers, with the fine print."
+  },
+  "common.footer.independent": {
+    "zh": "独立查证，始终如一",
+    "en": "INDEPENDENT BY DESIGN"
+  },
+  "common.footer.pricing": {
+    "zh": "价格由商家决定。",
+    "en": "Prices belong to the merchant."
+  },
+  "common.footer.evidence": {
+    "zh": "判断优惠，依据应当就在身边。",
+    "en": "The evidence belongs beside the deal."
+  },
+  "common.footer.noAccount": {
+    "zh": "无需注册，也不替你猜测。",
+    "en": "No account needed. No guesswork added."
+  },
+  "common.footer.considered": {
+    "zh": "让每次购买，都经过认真考虑。",
+    "en": "Built for considered purchases."
+  },
+  "common.meta.defaultDescription": {
+    "zh": "查找软件与精选购物优惠，查看原始来源、适用条件、历年条款与地区差异。无需注册，让购买决定更有依据。",
+    "en": "Explore software and selected shopping offers with original sources, clear conditions, year comparisons and regional evidence. No account needed."
+  },
+  "common.source.notPublished": {
+    "zh": "来源未公布",
+    "en": "Source not published"
+  },
+  "common.source.checked": {
+    "zh": "来源核验于 {date}",
+    "en": "Source checked {date}"
+  },
+  "common.notPublished": {
+    "zh": "未公布",
+    "en": "Not published"
+  },
+  "common.status.live": {
+    "zh": "进行中",
+    "en": "Live offer"
+  },
+  "common.status.upcoming": {
+    "zh": "即将开始",
+    "en": "Upcoming"
+  },
+  "common.status.unconfirmed": {
+    "zh": "待核实",
+    "en": "Unconfirmed"
+  },
+  "common.status.expired": {
+    "zh": "已结束",
+    "en": "Expired"
+  },
+  "common.brand.initial": {
+    "zh": "{brand} 品牌首字母",
+    "en": "{brand} initial"
+  },
+  "common.loading": {
+    "zh": "正在加载优惠依据…",
+    "en": "Loading the evidence…"
+  },
+  "common.error.title": {
+    "zh": "暂时没能加载成功。",
+    "en": "That didn’t come through."
+  },
+  "common.error.retry": {
+    "zh": "重试",
+    "en": "Try again"
+  },
+  "common.error.requestFailed": {
+    "zh": "请求失败（{status}），请重试。",
+    "en": "Request failed ({status}). Please try again."
+  },
+  "common.copy.label": {
+    "zh": "复制优惠码 {code}",
+    "en": "Copy code {code}"
+  },
+  "common.copy.success": {
+    "zh": "优惠码已复制",
+    "en": "Code copied"
+  },
+  "common.copy.failure": {
+    "zh": "未能复制，请选中优惠码后手动复制。",
+    "en": "Couldn’t copy. Select and copy the code manually."
+  }
+}

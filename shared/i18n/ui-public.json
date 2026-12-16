@@ -1,0 +1,1070 @@
+{
+  "public.action.saving": {
+    "zh": "保存中…",
+    "en": "Saving…"
+  },
+  "public.card.detailsAria": {
+    "zh": "查看 {brand} 优惠详情",
+    "en": "Read {brand} offer details"
+  },
+  "public.catalog.allDeals": {
+    "zh": "全部品类",
+    "en": "All categories"
+  },
+  "public.catalog.allRegions": {
+    "zh": "所有地区",
+    "en": "All regions"
+  },
+  "public.catalog.allSources": {
+    "zh": "所有来源",
+    "en": "All sources"
+  },
+  "public.catalog.allYears": {
+    "zh": "所有年份",
+    "en": "All years"
+  },
+  "public.catalog.aria": {
+    "zh": "优惠目录",
+    "en": "Offer directory"
+  },
+  "public.catalog.categoryAria": {
+    "zh": "按品类筛选",
+    "en": "Category filter"
+  },
+  "public.catalog.clearAll": {
+    "zh": "清除全部条件",
+    "en": "Clear all filters"
+  },
+  "public.catalog.clearKeywords": {
+    "zh": "清除关键词",
+    "en": "Clear keywords"
+  },
+  "public.catalog.currentFilters": {
+    "zh": "当前筛选条件",
+    "en": "Current filters"
+  },
+  "public.catalog.emptyBody": {
+    "zh": "试试更宽泛的关键词或其他状态。待核实优惠会在下方单独展示。",
+    "en": "Try a broader keyword or another status. Unconfirmed offers are kept separate below."
+  },
+  "public.catalog.emptyTitle": {
+    "zh": "没有符合这些条件的优惠。",
+    "en": "No deals match this view."
+  },
+  "public.catalog.evidenceMotto": {
+    "zh": "看依据，不看噱头。",
+    "en": "Evidence over hype."
+  },
+  "public.catalog.filters": {
+    "zh": "筛选",
+    "en": "Filters"
+  },
+  "public.catalog.footnote": {
+    "zh": "最终以地区资格和商家条款为准。",
+    "en": "Regional eligibility and merchant terms always apply."
+  },
+  "public.catalog.gridView": {
+    "zh": "卡片",
+    "en": "Cards"
+  },
+  "public.catalog.listView": {
+    "zh": "紧凑列表",
+    "en": "Compact list"
+  },
+  "public.catalog.method": {
+    "zh": "我们如何核验",
+    "en": "How we check offers"
+  },
+  "public.catalog.offerMany": {
+    "zh": "条优惠",
+    "en": "offers"
+  },
+  "public.catalog.offerOne": {
+    "zh": "条优惠",
+    "en": "offer"
+  },
+  "public.catalog.openMissing": {
+    "zh": "链接指定的记录已不在当前目录中，请选择其他记录。",
+    "en": "The listing specified in this link is no longer in the current catalog. Choose another record."
+  },
+  "public.catalog.personalize": {
+    "zh": "保存常用搜索",
+    "en": "Save a useful search"
+  },
+  "public.catalog.pinned": {
+    "zh": "以下是链接指定的记录；当前筛选条件未改变，也未将其额外计入结果。",
+    "en": "This is the listing specified in your link. Your filters are unchanged, and it is not added to the result count."
+  },
+  "public.catalog.removeFilter": {
+    "zh": "移除“{filter}”筛选",
+    "en": "Remove {filter} filter"
+  },
+  "public.catalog.resetFilters": {
+    "zh": "重置筛选",
+    "en": "Reset filters"
+  },
+  "public.catalog.resultActive": {
+    "zh": " · 进行中及官方预告",
+    "en": " · live & upcoming"
+  },
+  "public.catalog.resultFiltered": {
+    "zh": " · 符合当前条件",
+    "en": " · matching your filters"
+  },
+  "public.catalog.searchLabel": {
+    "zh": "搜索品牌、关键词或优惠码",
+    "en": "Search brand, keywords or discount code"
+  },
+  "public.catalog.searchPlaceholder": {
+    "zh": "搜品牌、工具、用途或优惠码…",
+    "en": "A tool, a brand, your next good find…"
+  },
+  "public.catalog.sortBrand": {
+    "zh": "品牌 A–Z",
+    "en": "Brand A–Z"
+  },
+  "public.catalog.sortBy": {
+    "zh": "排序",
+    "en": "Sort by"
+  },
+  "public.catalog.sortEnding": {
+    "zh": "最早截止",
+    "en": "Ending first"
+  },
+  "public.catalog.sortVerified": {
+    "zh": "最近核验",
+    "en": "Recently checked"
+  },
+  "public.catalog.viewLabel": {
+    "zh": "目录显示方式",
+    "en": "Directory view"
+  },
+  "public.catalog.watchBody": {
+    "zh": "尚无已确认的当期促销。跟进最新依据，不沿用往年的优惠标题。",
+    "en": "No confirmed current promotion. Follow the evidence, not last year’s headline."
+  },
+  "public.catalog.watchCount": {
+    "zh": "{count} 条待跟进",
+    "en": "{count} to keep an eye on"
+  },
+  "public.catalog.watchEyebrow": {
+    "zh": "值得关注，不代表承诺",
+    "en": "A WATCH, NOT A PROMISE"
+  },
+  "public.catalog.watchTitle": {
+    "zh": "关注并核实",
+    "en": "Watch & verify"
+  },
+  "public.compare.comparable": {
+    "zh": "已标为可比 · 仍需核对条款",
+    "en": "Marked comparable · inspect terms"
+  },
+  "public.compare.currentEyebrow": {
+    "zh": "所选目录优惠",
+    "en": "SELECTED CATALOG OFFER"
+  },
+  "public.compare.details": {
+    "zh": "查看 {brand} 的全部优惠依据",
+    "en": "All {brand} offer details"
+  },
+  "public.compare.emptyBody": {
+    "zh": "目录发布核验依据后，会在这里展示。",
+    "en": "Published catalog evidence will appear here when available."
+  },
+  "public.compare.emptyTitle": {
+    "zh": "暂无可供对照的优惠。",
+    "en": "No offers to compare yet."
+  },
+  "public.compare.eyebrow": {
+    "zh": "把时间拉长看",
+    "en": "THE LONGER VIEW"
+  },
+  "public.compare.firstRecord": {
+    "zh": "这是首次收录，不是一次价格变动。该优惠尚未记录经过核验的往年活动。",
+    "en": "This is a first catalog record, not a price-change event. No verified past offer has been recorded for this listing."
+  },
+  "public.compare.footnote": {
+    "zh": "方案、计费周期、税费或用户资格不同，两个优惠标题就可能无法直接比较。缺少依据不等于价格为零；我们不会据此推算节省百分比。",
+    "en": "Different plans, billing periods, taxes or customer eligibility can make two headlines incomparable. Missing evidence is not a zero price. No savings percentage is inferred."
+  },
+  "public.compare.historyEyebrow": {
+    "zh": "往年活动依据",
+    "en": "HISTORICAL EVIDENCE"
+  },
+  "public.compare.historySelect": {
+    "zh": "选择历史年份及活动",
+    "en": "Historical year and campaign"
+  },
+  "public.compare.inspectHistory": {
+    "zh": "查看往年原始来源",
+    "en": "Inspect the historical source"
+  },
+  "public.compare.inspectSource": {
+    "zh": "查看原始来源",
+    "en": "Inspect the original source"
+  },
+  "public.compare.insufficientHistory": {
+    "zh": "虽然已有历史记录，但方案和资格的对应依据不足，不能宣称是同条件下的节省。",
+    "en": "Historical records exist, but matching plan and eligibility evidence is insufficient for a like-for-like savings claim."
+  },
+  "public.compare.insufficientLabel": {
+    "zh": "可比依据不足",
+    "en": "Not enough comparable evidence"
+  },
+  "public.compare.insufficientTitle": {
+    "zh": "还没有足够的可比依据。",
+    "en": "Not enough comparable evidence."
+  },
+  "public.compare.introFirst": {
+    "zh": "折扣更大，不一定代表优惠更好。",
+    "en": "A bigger discount doesn’t always mean a better offer."
+  },
+  "public.compare.introSecond": {
+    "zh": "先看全目录对照，再就地细看每项条件。",
+    "en": "Start with the catalog-wide view, then inspect each set of conditions below."
+  },
+  "public.compare.metaDescription": {
+    "zh": "并排查看当期优惠与已核验的往年条款、原始来源和日期。不虚构历史价格。",
+    "en": "Compare current offer evidence with verified historical terms, original sources and dates. No invented price history."
+  },
+  "public.compare.metaTitle": {
+    "zh": "年度优惠对照",
+    "en": "Year comparison"
+  },
+  "public.compare.missing": {
+    "zh": "所请求的记录不在当前目录中，请在上方选择可用记录。",
+    "en": "The requested listing is not in the current catalog. Choose an available listing above."
+  },
+  "public.compare.noAdditionalNote": {
+    "zh": "未记录其他说明",
+    "en": "No additional note recorded"
+  },
+  "public.compare.noHistoryBody": {
+    "zh": "这里尚无经过核验的历史记录。我们不会根据当前折扣标题倒推往年价格。",
+    "en": "No verified historical record is available here. We don’t infer an old price from a current discount label."
+  },
+  "public.compare.noHistoryTitle": {
+    "zh": "历史不能靠补空白。",
+    "en": "The past is not a placeholder."
+  },
+  "public.compare.notComparable": {
+    "zh": "不可直接比较",
+    "en": "Not directly comparable"
+  },
+  "public.compare.title": {
+    "zh": "去年不错，今年更好？",
+    "en": "Good then. Better now?"
+  },
+  "public.compare.tryAnother": {
+    "zh": "也可以在上方选择其他品牌。",
+    "en": "You can still select another brand above."
+  },
+  "public.cover.alt": {
+    "zh": "{brand} 官方页面分享图",
+    "en": "{brand} official page sharing image"
+  },
+  "public.cover.brandHomepage": {
+    "zh": "取自品牌官网，非活动专图",
+    "en": "From the brand homepage, not a campaign-specific image"
+  },
+  "public.cover.source": {
+    "zh": "图片来自官方页面 {domain}",
+    "en": "Image from the official page at {domain}"
+  },
+  "public.currency.EUR": {
+    "zh": "EUR · 欧元",
+    "en": "EUR · Euro"
+  },
+  "public.currency.GBP": {
+    "zh": "GBP · 英镑",
+    "en": "GBP · Pound sterling"
+  },
+  "public.currency.USD": {
+    "zh": "USD · 美元",
+    "en": "USD · US dollar"
+  },
+  "public.detail.back": {
+    "zh": "返回优惠目录",
+    "en": "Back to the directory"
+  },
+  "public.detail.checkCaution": {
+    "zh": "来源核验时间不代表该价格此刻仍然可用。",
+    "en": "A source-check timestamp is not a promise that a price is still available."
+  },
+  "public.detail.checkoutDisclaimer": {
+    "zh": "最终价格以商家条款和结账页面为准。",
+    "en": "Merchant terms and checkout determine your final price."
+  },
+  "public.detail.detailsTitle": {
+    "zh": "好优惠，也要看细节。",
+    "en": "The details matter."
+  },
+  "public.detail.expiredDisclaimer": {
+    "zh": "这条优惠已过期，请勿假定现在仍能兑换。",
+    "en": "This listing is expired. Do not assume the offer is still redeemable."
+  },
+  "public.detail.historyMany": {
+    "zh": "有 {count} 条往年活动依据可供核对。",
+    "en": "{count} historical evidence records to inspect."
+  },
+  "public.detail.historyOne": {
+    "zh": "有 {count} 条往年活动依据可供核对。",
+    "en": "{count} historical evidence record to inspect."
+  },
+  "public.detail.keepInMind": {
+    "zh": "需要留意",
+    "en": "Keep in mind"
+  },
+  "public.detail.merchantCode": {
+    "zh": "商家优惠码",
+    "en": "Merchant code"
+  },
+  "public.detail.noCountdown": {
+    "zh": "；不据此推算精确时间倒计时。",
+    "en": ". No exact-time countdown is inferred."
+  },
+  "public.detail.noHistoryEvidence": {
+    "zh": "尚未记录历史依据，我们不会自行补全。",
+    "en": "No historical evidence recorded yet. We won’t fill in the blanks."
+  },
+  "public.detail.noRegionalEvidence": {
+    "zh": "这条优惠尚无地区价格依据。",
+    "en": "Regional price evidence is not available for this listing yet."
+  },
+  "public.detail.readEyebrow": {
+    "zh": "点击前先看清",
+    "en": "READ BEFORE YOU CLICK"
+  },
+  "public.detail.readTerms": {
+    "zh": "阅读商家条款",
+    "en": "Read terms"
+  },
+  "public.detail.regionComparison": {
+    "zh": "地区价格对照",
+    "en": "Region comparison"
+  },
+  "public.detail.regionalMany": {
+    "zh": "有 {count} 条地区报价，并附来源条件。",
+    "en": "{count} regional quotes with source conditions."
+  },
+  "public.detail.regionalOne": {
+    "zh": "有 {count} 条地区报价，并附来源条件。",
+    "en": "{count} regional quote with source conditions."
+  },
+  "public.detail.regionsEyebrow": {
+    "zh": "跨地区看条件",
+    "en": "ACROSS BORDERS"
+  },
+  "public.detail.regionsTitle": {
+    "zh": "同一优惠，换个地区呢？",
+    "en": "Same offer, different region?"
+  },
+  "public.detail.seeOfficial": {
+    "zh": "查看官方优惠",
+    "en": "See official offer"
+  },
+  "public.detail.sourceEyebrow": {
+    "zh": "沿着依据查下去",
+    "en": "FOLLOW THE EVIDENCE"
+  },
+  "public.detail.sourcesTitle": {
+    "zh": "来源与核验",
+    "en": "Sources & checks"
+  },
+  "public.detail.summaryEyebrow": {
+    "zh": "优惠一眼看清",
+    "en": "THE OFFER, AT A GLANCE"
+  },
+  "public.detail.unresolved": {
+    "zh": "部分当期条款尚未确认。使用这条记录前请核对官方来源；仅有宣传价格，不代表你符合购买资格。",
+    "en": "Some current offer terms remain unresolved. Inspect the official source before relying on this listing; an advertised price alone does not establish your eligibility."
+  },
+  "public.detail.verificationRules": {
+    "zh": "我们的核验规则",
+    "en": "Our verification rules"
+  },
+  "public.detail.verifyOfficial": {
+    "zh": "前往官网核实",
+    "en": "Verify on official site"
+  },
+  "public.detail.viewArchive": {
+    "zh": "查看来源／存档",
+    "en": "View source / archive"
+  },
+  "public.detail.watchDisclaimer": {
+    "zh": "这是一条关注记录，不代表已确认的当期折扣。",
+    "en": "A watch entry, not a confirmed current discount."
+  },
+  "public.detail.yearsEyebrow": {
+    "zh": "今昔对照",
+    "en": "THEN & NOW"
+  },
+  "public.detail.yearsTitle": {
+    "zh": "往年是什么情况？",
+    "en": "What about last year?"
+  },
+  "public.expiry.any": {
+    "zh": "不限截止日期",
+    "en": "Any end date"
+  },
+  "public.expiry.known": {
+    "zh": "已公布截止日期",
+    "en": "Published end date"
+  },
+  "public.expiry.unknown": {
+    "zh": "截止日期未公布",
+    "en": "End date unknown"
+  },
+  "public.expiry.week": {
+    "zh": "未来 7 天内截止",
+    "en": "Ends in next 7 days"
+  },
+  "public.facts.aria": {
+    "zh": "目录事实摘要",
+    "en": "Catalog facts"
+  },
+  "public.facts.brands": {
+    "zh": "收录 {count} 个品牌",
+    "en": "{count} brands listed"
+  },
+  "public.facts.checked": {
+    "zh": "最近核验 {date}",
+    "en": "Latest check {date}"
+  },
+  "public.facts.coverage": {
+    "zh": "报价覆盖：{regions}",
+    "en": "Sourced quotes: {regions}"
+  },
+  "public.facts.records": {
+    "zh": "{year} 年 {count} 条记录",
+    "en": "{count} records for {year}"
+  },
+  "public.fallback.billing": {
+    "zh": "计费方式未公布",
+    "en": "Billing not published"
+  },
+  "public.fallback.eligibleRegions": {
+    "zh": "未公布，请在结账时核实。",
+    "en": "Not published. Verify at checkout."
+  },
+  "public.fallback.endDate": {
+    "zh": "截止日期未公布",
+    "en": "End date not published"
+  },
+  "public.fallback.notPublished": {
+    "zh": "未公布",
+    "en": "Not published"
+  },
+  "public.fallback.notStated": {
+    "zh": "未说明",
+    "en": "Not stated"
+  },
+  "public.fallback.price": {
+    "zh": "价格未公布",
+    "en": "Price not published"
+  },
+  "public.fallback.region": {
+    "zh": "地区未说明",
+    "en": "Region not stated"
+  },
+  "public.fallback.seeSource": {
+    "zh": "优惠以来源页面为准",
+    "en": "See source for offer"
+  },
+  "public.fallback.termsUrl": {
+    "zh": "未公布独立条款链接",
+    "en": "Separate terms URL not published"
+  },
+  "public.field.billing": {
+    "zh": "计费方式",
+    "en": "Billing"
+  },
+  "public.field.billingPeriod": {
+    "zh": "计费周期",
+    "en": "Billing period"
+  },
+  "public.field.billingPlan": {
+    "zh": "计费／方案",
+    "en": "Billing / plan"
+  },
+  "public.field.comparability": {
+    "zh": "可比性",
+    "en": "Comparability"
+  },
+  "public.field.conditions": {
+    "zh": "适用条件",
+    "en": "Conditions"
+  },
+  "public.field.datePrecision": {
+    "zh": "日期精度",
+    "en": "Date precision"
+  },
+  "public.field.eligibility": {
+    "zh": "适用资格",
+    "en": "Eligibility"
+  },
+  "public.field.eligibleRegions": {
+    "zh": "适用地区",
+    "en": "Eligible regions"
+  },
+  "public.field.ends": {
+    "zh": "截止日期",
+    "en": "Ends"
+  },
+  "public.field.firstTerm": {
+    "zh": "首期／适用资格",
+    "en": "First term / eligibility"
+  },
+  "public.field.merchantTerms": {
+    "zh": "商家完整条款",
+    "en": "Full merchant terms"
+  },
+  "public.field.merchantWebsite": {
+    "zh": "商家官网",
+    "en": "Merchant website"
+  },
+  "public.field.offerYear": {
+    "zh": "优惠年份",
+    "en": "Offer year"
+  },
+  "public.field.originalSource": {
+    "zh": "原始来源",
+    "en": "Original source"
+  },
+  "public.field.planProduct": {
+    "zh": "方案／产品",
+    "en": "Plan / product"
+  },
+  "public.field.publishedPrice": {
+    "zh": "公布价格",
+    "en": "Published price"
+  },
+  "public.field.regions": {
+    "zh": "地区",
+    "en": "Regions"
+  },
+  "public.field.renewal": {
+    "zh": "续费",
+    "en": "Renewal"
+  },
+  "public.field.sourceChecked": {
+    "zh": "来源核验时间",
+    "en": "Source checked"
+  },
+  "public.field.starts": {
+    "zh": "开始日期",
+    "en": "Starts"
+  },
+  "public.field.tax": {
+    "zh": "税费处理",
+    "en": "Tax treatment"
+  },
+  "public.field.verificationNotes": {
+    "zh": "核验说明",
+    "en": "Verification notes"
+  },
+  "public.filter.category": {
+    "zh": "品类",
+    "en": "Category"
+  },
+  "public.filter.expiry": {
+    "zh": "截止条件",
+    "en": "Expiry"
+  },
+  "public.filter.keywords": {
+    "zh": "关键词",
+    "en": "Keywords"
+  },
+  "public.filter.region": {
+    "zh": "地区",
+    "en": "Region"
+  },
+  "public.filter.source": {
+    "zh": "来源",
+    "en": "Source"
+  },
+  "public.filter.status": {
+    "zh": "状态",
+    "en": "Status"
+  },
+  "public.filter.year": {
+    "zh": "年份",
+    "en": "Year"
+  },
+  "public.home.beforeBrowse": {
+    "zh": "目录说明",
+    "en": "Catalog notes"
+  },
+  "public.home.catalogChecked": {
+    "zh": "核验于 {date}",
+    "en": "Checked {date}"
+  },
+  "public.home.catalogNoteMany": {
+    "zh": "{count} 条说明",
+    "en": "{count} catalog notes"
+  },
+  "public.home.catalogNoteOne": {
+    "zh": "{count} 条说明",
+    "en": "{count} catalog note"
+  },
+  "public.home.compactIntro": {
+    "zh": "把依据放在优惠旁边。搜索、展开，就能看清价格、续费和适用条件。",
+    "en": "The evidence, right beside the offer. Search and expand to inspect prices, renewals and conditions."
+  },
+  "public.home.eyebrow": {
+    "zh": "有依据的欧美优惠目录",
+    "en": "THE CONSIDERED DEAL DIRECTORY"
+  },
+  "public.home.headlineFirst": {
+    "zh": "好优惠，",
+    "en": "Good deals."
+  },
+  "public.home.headlineSecond": {
+    "zh": "不靠猜。",
+    "en": "No guesswork."
+  },
+  "public.home.metaDescription": {
+    "zh": "发现软件和精选购物优惠，直接查看官方来源、清晰条款、年度对照与欧美地区报价，无需注册。",
+    "en": "Discover software and selected shopping offers with official sources, clear terms, year comparisons and regional evidence. Browse without an account."
+  },
+  "public.home.metaTitle": {
+    "zh": "好优惠，不靠猜。",
+    "en": "Good deals. No guesswork."
+  },
+  "public.home.stripBody": {
+    "zh": "每条记录，都附上原始来源。",
+    "en": "Every listing keeps its source close."
+  },
+  "public.home.stripTitle": {
+    "zh": "优惠要看，细则也要看。",
+    "en": "The offer. And the fine print."
+  },
+  "public.home.verificationLog": {
+    "zh": "查看核验记录",
+    "en": "See our verification log"
+  },
+  "public.kind.blackFriday": {
+    "zh": "黑色星期五",
+    "en": "black friday"
+  },
+  "public.kind.event": {
+    "zh": "活动",
+    "en": "event"
+  },
+  "public.kind.promotion": {
+    "zh": "促销",
+    "en": "promotion"
+  },
+  "public.kind.watch": {
+    "zh": "关注记录",
+    "en": "watch"
+  },
+  "public.overview.brandPlan": {
+    "zh": "品牌／方案",
+    "en": "Brand / plan"
+  },
+  "public.overview.calendarNote": {
+    "zh": "只按已记录的商家截止日期分组；未公布的单独列出。2026 年日历参考：感恩节 11 月 26 日、黑五 11 月 27 日、网络星期一 11 月 30 日。这些节日日期不是商家活动承诺。",
+    "en": "Grouped only by recorded merchant end dates, with unpublished dates listed separately. 2026 calendar reference: Thanksgiving November 26, Black Friday November 27, Cyber Monday November 30. These calendar dates are not merchant campaign promises."
+  },
+  "public.overview.changeAdded": {
+    "zh": "新收录",
+    "en": "New listing"
+  },
+  "public.overview.changeChanged": {
+    "zh": "实质变化",
+    "en": "Substantive change"
+  },
+  "public.overview.changeRemoved": {
+    "zh": "已移除",
+    "en": "Removed"
+  },
+  "public.overview.changeVerification": {
+    "zh": "仅重新核验",
+    "en": "Rechecked only"
+  },
+  "public.overview.changesIntro": {
+    "zh": "最近 6 条目录留痕。首次收录和重新核验都不代表降价。点击记录可直接展开依据。",
+    "en": "The six latest catalog records. A first listing or recheck is not a price drop. Select a listing to expand its evidence in place."
+  },
+  "public.overview.changesTitle": {
+    "zh": "最近变化",
+    "en": "Recent changes"
+  },
+  "public.overview.current": {
+    "zh": "所选目录记录",
+    "en": "Catalog record"
+  },
+  "public.overview.deadlinesTitle": {
+    "zh": "按截止日期看",
+    "en": "By end date"
+  },
+  "public.overview.detailTitle": {
+    "zh": "逐项细看",
+    "en": "A closer look"
+  },
+  "public.overview.historical": {
+    "zh": "往年活动",
+    "en": "Historical campaigns"
+  },
+  "public.overview.inspect": {
+    "zh": "下方细看",
+    "en": "Inspect below"
+  },
+  "public.overview.noChanges": {
+    "zh": "暂无已发布的目录变化记录。",
+    "en": "No published catalog change records yet."
+  },
+  "public.overview.noDeadlines": {
+    "zh": "暂无当期记录可按截止日期展示。",
+    "en": "No current-year records are available for the deadline view."
+  },
+  "public.overview.offer": {
+    "zh": "优惠／活动",
+    "en": "Offer / campaign"
+  },
+  "public.overview.regionsIntro": {
+    "zh": "先并排看美国、英国和欧洲的有来源报价，保留原币种；缺少报价不等于免费或不可购买。换算只在下方按需提供参考。",
+    "en": "See sourced US, UK and European quotes side by side in their original currencies. A missing quote does not mean free or unavailable. Optional reference conversion is available in the detail section below."
+  },
+  "public.overview.regionsTitle": {
+    "zh": "欧美报价一览",
+    "en": "US, UK & Europe at a glance"
+  },
+  "public.overview.yearsIntro": {
+    "zh": "所有已有历史依据的记录都在这里。同一年可能有不同活动，逐条保留，不据标题计算降价比例。",
+    "en": "Every listing with historical evidence is shown here. Separate campaigns within a year remain separate; no savings percentage is calculated from headlines."
+  },
+  "public.overview.yearsTitle": {
+    "zh": "当期与往年，一眼对照",
+    "en": "Current vs. historical, at a glance"
+  },
+  "public.quick.stepsTitle": {
+    "zh": "获取前先核对",
+    "en": "Before you redeem"
+  },
+  "public.quick.checkConditions": {
+    "zh": "核对方案、适用资格、地区和续费条款。",
+    "en": "Check the plan, eligibility, region and renewal terms."
+  },
+  "public.quick.copyStep": {
+    "zh": "如需优惠码，复制上方商家代码。",
+    "en": "If a code is required, copy the merchant code above."
+  },
+  "public.quick.checkoutStep": {
+    "zh": "打开下方官方来源，确认当前活动状态与结账价格后再决定。",
+    "en": "Open the official source below and confirm the current campaign status and checkout price before deciding."
+  },
+  "public.quick.collapse": {
+    "zh": "收起依据",
+    "en": "Hide evidence"
+  },
+  "public.quick.deepLink": {
+    "zh": "独立详情页",
+    "en": "Standalone details"
+  },
+  "public.quick.evidenceCaution": {
+    "zh": "缺少依据不等于价格为零；不同方案、税费与资格不能直接比价。这里不推算节省百分比，不宣称全球最低价；商家条款和结账页面为准。",
+    "en": "Missing evidence is not a zero price. Different plans, taxes and eligibility are not directly comparable. No savings percentage or global lowest-price claim is inferred; merchant terms and checkout apply."
+  },
+  "public.quick.expand": {
+    "zh": "展开依据",
+    "en": "Show evidence"
+  },
+  "public.quick.historyTitle": {
+    "zh": "往年对照",
+    "en": "Historical comparison"
+  },
+  "public.quick.regionsTitle": {
+    "zh": "欧美地区报价",
+    "en": "US, UK & European quotes"
+  },
+  "public.quick.title": {
+    "zh": "{brand} · 决策摘要",
+    "en": "{brand} · decision summary"
+  },
+  "public.regions.amountUnconfirmed": {
+    "zh": "金额未确认",
+    "en": "Amount not confirmed"
+  },
+  "public.regions.checkSource": {
+    "zh": "核对官方来源",
+    "en": "Check official source"
+  },
+  "public.regions.conversionIntro": {
+    "zh": "可选换算仅供参考，不是商家报价。",
+    "en": "Optional conversion is a reference, not a merchant quote."
+  },
+  "public.regions.displayReference": {
+    "zh": "参考换算币种",
+    "en": "Display reference in"
+  },
+  "public.regions.ecbVia": {
+    "zh": "欧洲央行参考汇率，经由",
+    "en": "ECB reference rates via"
+  },
+  "public.regions.emptyBody": {
+    "zh": "目录可用后，请选择已发布的优惠。",
+    "en": "Select a published offer once the catalog is available."
+  },
+  "public.regions.emptyTitle": {
+    "zh": "暂无地区报价依据。",
+    "en": "No regional evidence yet."
+  },
+  "public.regions.eurBase": {
+    "zh": "以 EUR 为基准",
+    "en": "EUR base"
+  },
+  "public.regions.eyebrow": {
+    "zh": "跨地区，多看一层",
+    "en": "A LITTLE CROSS-BORDER PERSPECTIVE"
+  },
+  "public.regions.footnote": {
+    "zh": "美国报价可能未含销售税。英国和欧洲的税费取决于实际来源及用户情况。比数字之前，先核对方案、计费周期、资格和日期。我们不宣称“全球最低价”。",
+    "en": "US quotes may exclude sales tax. UK and EU tax treatment depends on the actual source and customer. Compare the plan, billing period, eligibility and date before comparing the number. We make no “global lowest price” claim."
+  },
+  "public.regions.fxCaution": {
+    "zh": "。参考换算未含银行卡手续费和商家汇率；不是实时汇率，也不是当地结账价格。",
+    "en": ". Reference conversion excludes card fees and merchant exchange rates; these are not real-time rates or local checkout prices."
+  },
+  "public.regions.fxLoading": {
+    "zh": "正在加载参考汇率…",
+    "en": "Loading exchange-rate reference…"
+  },
+  "public.regions.fxRetry": {
+    "zh": "重试获取汇率",
+    "en": "Retry exchange rates"
+  },
+  "public.regions.fxUnavailable": {
+    "zh": "参考汇率暂不可用。下方仍展示商家原币种报价，不使用估算汇率替代。",
+    "en": "Exchange-rate reference is unavailable. Original merchant quotes remain below; no estimated rates are substituted."
+  },
+  "public.regions.introFirst": {
+    "zh": "同一品牌，不一定是同一优惠。",
+    "en": "Same brand doesn’t always mean the same offer."
+  },
+  "public.regions.introSecond": {
+    "zh": "币种、税费和适用条件，都放在一起看。",
+    "en": "Keep the currency, tax and conditions in the picture."
+  },
+  "public.regions.metaDescription": {
+    "zh": "查看有来源的欧美地区优惠，保留原币种、计费、资格和税费说明，并可选用标明日期的参考汇率。",
+    "en": "Inspect sourced regional offers in their original currencies with billing, eligibility, tax treatment and optional dated exchange-rate reference."
+  },
+  "public.regions.metaTitle": {
+    "zh": "美国、英国与欧洲价格对照",
+    "en": "US, UK & EU price comparison"
+  },
+  "public.regions.missing": {
+    "zh": "所请求的优惠不可用，请在上方选择当前目录中的记录。",
+    "en": "The requested offer is unavailable. Choose a current catalog entry above."
+  },
+  "public.regions.name.EU": {
+    "zh": "欧洲 · 有来源市场",
+    "en": "Europe · sourced markets"
+  },
+  "public.regions.name.UK": {
+    "zh": "英国",
+    "en": "United Kingdom"
+  },
+  "public.regions.name.US": {
+    "zh": "美国",
+    "en": "United States"
+  },
+  "public.regions.noConversion": {
+    "zh": "无法提供参考换算",
+    "en": "No conversion available"
+  },
+  "public.regions.noQuote": {
+    "zh": "暂无有来源的报价",
+    "en": "No sourced quote"
+  },
+  "public.regions.noQuoteBody": {
+    "zh": "这条优惠尚未记录经过核验的{region}价格。这不代表当地无法购买，也不代表免费。",
+    "en": "No verified {region} price has been recorded for this offer. This is not evidence that it is unavailable or free."
+  },
+  "public.regions.originalFirst": {
+    "zh": "先看原币种。",
+    "en": "Original currency comes first."
+  },
+  "public.regions.originalOnly": {
+    "zh": "仅显示原币种",
+    "en": "Original only"
+  },
+  "public.regions.referenceAmount": {
+    "zh": "参考换算 ≈ {amount}",
+    "en": "Reference conversion ≈ {amount}"
+  },
+  "public.regions.returnEvidence": {
+    "zh": "返回 {brand} 的优惠依据",
+    "en": "Return to {brand} evidence"
+  },
+  "public.regions.seeSource": {
+    "zh": "查看地区来源",
+    "en": "See regional source"
+  },
+  "public.regions.sourceData": {
+    "zh": "汇率源数据",
+    "en": "Source data"
+  },
+  "public.regions.title": {
+    "zh": "大西洋两岸，放在一起看。",
+    "en": "Across the Atlantic."
+  },
+  "public.search.allKeywords": {
+    "zh": "不限关键词",
+    "en": "All keywords"
+  },
+  "public.search.deleteAria": {
+    "zh": "删除已保存的搜索“{label}”",
+    "en": "Delete saved search {label}"
+  },
+  "public.search.emptyCatalogBody": {
+    "zh": "暂无已发布的目录依据可供搜索。",
+    "en": "There’s no published catalog evidence to search yet."
+  },
+  "public.search.emptyCatalogTitle": {
+    "zh": "目录暂时为空。",
+    "en": "The directory is empty."
+  },
+  "public.search.emptySaved": {
+    "zh": "还没有保存过搜索。把下一次实用的筛选留下来吧。",
+    "en": "No saved searches yet. Your next useful view can be the first."
+  },
+  "public.search.eyebrow": {
+    "zh": "你的搜索笔记",
+    "en": "YOUR OWN FIELD NOTES"
+  },
+  "public.search.introFirst": {
+    "zh": "几个关键词，配上合适筛选，下次还能接着找。",
+    "en": "A few keywords. The right filters. A search you can come back to."
+  },
+  "public.search.introSecond": {
+    "zh": "保存搜索只保存条件，不会自动监控，也不会发送提醒。",
+    "en": "Saved searches store your criteria — they don’t monitor or send alerts."
+  },
+  "public.search.loading": {
+    "zh": "正在加载你保存的搜索…",
+    "en": "Loading your searches…"
+  },
+  "public.search.metaDescription": {
+    "zh": "按自定义关键词、品牌、优惠码和条件搜索优惠；无需注册，在当前浏览器匿名保存并重新打开搜索。",
+    "en": "Search deals by your own keywords, brand, code and filters. Save and reload searches anonymously in this browser."
+  },
+  "public.search.metaTitle": {
+    "zh": "个性化搜索",
+    "en": "Personalized search"
+  },
+  "public.search.nameLabel": {
+    "zh": "搜索名称",
+    "en": "Search name"
+  },
+  "public.search.namePlaceholder": {
+    "zh": "例如：适用于欧洲的创意工具",
+    "en": "e.g. Creative tools in the EU"
+  },
+  "public.search.privacy": {
+    "zh": "仅当前浏览器可访问，无需账号或邮箱。",
+    "en": "Private to this browser. No account or email needed."
+  },
+  "public.search.privacyEyebrow": {
+    "zh": "按你所需，不收个人资料",
+    "en": "PERSONALIZED, NOT PERSONAL DATA"
+  },
+  "public.search.removed": {
+    "zh": "已删除保存的搜索。",
+    "en": "Saved search removed."
+  },
+  "public.search.saveAction": {
+    "zh": "保存这次搜索",
+    "en": "Save this search"
+  },
+  "public.search.saveBody": {
+    "zh": "调整下方目录条件，再给这组筛选起个名字。",
+    "en": "Adjust the directory below, then give this view a name."
+  },
+  "public.search.saveTitle": {
+    "zh": "把有用的搜索留下来。",
+    "en": "Keep a useful search."
+  },
+  "public.search.saved": {
+    "zh": "搜索已保存在当前浏览器。",
+    "en": "Search saved in this browser."
+  },
+  "public.search.savedTitle": {
+    "zh": "已保存的搜索",
+    "en": "Saved searches"
+  },
+  "public.search.title": {
+    "zh": "找到适合你的好优惠。",
+    "en": "Find your kind of good."
+  },
+  "public.selector.eyebrow": {
+    "zh": "选择要细看的优惠",
+    "en": "CHOOSE YOUR SUBJECT"
+  },
+  "public.selector.label": {
+    "zh": "细看这条记录",
+    "en": "A closer look at"
+  },
+  "public.status.active": {
+    "zh": "进行中及预告",
+    "en": "Live & upcoming"
+  },
+  "public.status.all": {
+    "zh": "所有状态",
+    "en": "All statuses"
+  },
+  "public.status.expired": {
+    "zh": "历史／已过期",
+    "en": "History / expired"
+  },
+  "public.status.live": {
+    "zh": "进行中",
+    "en": "Live offers"
+  },
+  "public.status.unconfirmed": {
+    "zh": "待核实",
+    "en": "Unconfirmed"
+  },
+  "public.status.upcoming": {
+    "zh": "官方预告",
+    "en": "Upcoming"
+  },
+  "public.track.add": {
+    "zh": "加入追踪",
+    "en": "Add to watchlist"
+  },
+  "public.track.saveAria": {
+    "zh": "将 {brand} 加入追踪清单",
+    "en": "Save {brand} to watchlist"
+  },
+  "public.track.saveTitle": {
+    "zh": "加入你的追踪清单",
+    "en": "Save to your watchlist"
+  },
+  "public.track.saved": {
+    "zh": "已将 {brand} 加入追踪清单。",
+    "en": "{brand} saved to your watchlist."
+  },
+  "public.track.savedDescription": {
+    "zh": "跟进已发布的目录数据，不是商家实时价格。",
+    "en": "Follows published catalog data, not live merchant prices."
+  },
+  "public.track.view": {
+    "zh": "查看",
+    "en": "View"
+  },
+  "public.catalog.showMore": {
+    "zh": "再显示 {count} 条（还剩 {remaining} 条）",
+    "en": "Show {count} more ({remaining} remaining)"
+  },
+  "public.overview.moreOnDate": {
+    "zh": "当天另有 {count} 条",
+    "en": "+{count} more on this date"
+  },
+  "public.overview.undatedCount": {
+    "zh": "另有 {count} 条已确认的优惠未公布截止日期。",
+    "en": "{count} more confirmed offers have no published end date."
+  }
+}

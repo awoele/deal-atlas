@@ -1,0 +1,3767 @@
+{
+  "note": "Official og:image/twitter:image covers declared by each merchant page; stored copies for display with the page link as attribution. Missing entries mean no usable declared image was retrievable.",
+  "covers": {
+    "proton-2026-mail-plus-annual": {
+      "src": "/manus-storage/proton-me-black-friday_156eb96a.webp",
+      "width": 1200,
+      "height": 755,
+      "pageUrl": "https://proton.me/black-friday",
+      "imageUrl": "https://pmecdn.protonweb.com/image-transformation/?s=a&image=BF_OG_745b5ae97a.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:30:21Z",
+      "fromCampaignPage": true
+    },
+    "proton-2026-unlimited-annual": {
+      "src": "/manus-storage/proton-me-black-friday_156eb96a.webp",
+      "width": 1200,
+      "height": 755,
+      "pageUrl": "https://proton.me/black-friday",
+      "imageUrl": "https://pmecdn.protonweb.com/image-transformation/?s=a&image=BF_OG_745b5ae97a.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:30:21Z",
+      "fromCampaignPage": true
+    },
+    "proton-2026-unlimited-welcome-month": {
+      "src": "/manus-storage/proton-me-black-friday_156eb96a.webp",
+      "width": 1200,
+      "height": 755,
+      "pageUrl": "https://proton.me/black-friday",
+      "imageUrl": "https://pmecdn.protonweb.com/image-transformation/?s=a&image=BF_OG_745b5ae97a.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:30:21Z",
+      "fromCampaignPage": true
+    },
+    "elementor-one-annual-2026": {
+      "src": "/manus-storage/elementor-com-one_29adb97c.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://elementor.com/one/",
+      "imageUrl": "https://elementor.com/wp-content/uploads/2026/01/one-featured-elementor-io-optimized-elementor-io-optimized.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:17:50Z",
+      "fromCampaignPage": true
+    },
+    "elementor-one-agency-annual-2026": {
+      "src": "/manus-storage/elementor-com-one_29adb97c.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://elementor.com/one/",
+      "imageUrl": "https://elementor.com/wp-content/uploads/2026/01/one-featured-elementor-io-optimized-elementor-io-optimized.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:17:50Z",
+      "fromCampaignPage": true
+    },
+    "adobe-creative-cloud-pro-black-friday-2026": {
+      "src": "/manus-storage/www-adobe-com-creativecloud-plans-html_09e9cba1.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.adobe.com/creativecloud/plans.html",
+      "imageUrl": "https://www.adobe.com/cc-shared/assets/img/product-icons/jpg/default.jpg?width=1200&format=pjpg&optimize=medium",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:30:32Z",
+      "fromCampaignPage": true
+    },
+    "adobe-student-teacher-black-friday-2026": {
+      "src": "/manus-storage/www-adobe-com-education-students-creativecloud-html_b599e8f4.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.adobe.com/education/students/creativecloud.html",
+      "imageUrl": "https://www.adobe.com/education/students/media_14a141cf8900a74105b7122f28472dce9fd8cf872.jpg?width=1200&format=pjpg&optimize=medium",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:30:43Z",
+      "fromCampaignPage": true
+    },
+    "adobe-firefly-pro-promotion-2026": {
+      "src": "/manus-storage/www-adobe-com-creativecloud-plans-html_09e9cba1.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.adobe.com/creativecloud/plans.html",
+      "imageUrl": "https://www.adobe.com/cc-shared/assets/img/product-icons/jpg/default.jpg?width=1200&format=pjpg&optimize=medium",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:30:32Z",
+      "fromCampaignPage": true
+    },
+    "hostinger-premium-bf-2026": {
+      "src": "/manus-storage/www-hostinger-com-black-friday_6946b58f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.hostinger.com/black-friday",
+      "imageUrl": "https://www.hostinger.com/og-image.gif",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:18:14Z",
+      "fromCampaignPage": true
+    },
+    "hostinger-unlimited-bf-2026": {
+      "src": "/manus-storage/www-hostinger-com-black-friday_6946b58f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.hostinger.com/black-friday",
+      "imageUrl": "https://www.hostinger.com/og-image.gif",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:18:14Z",
+      "fromCampaignPage": true
+    },
+    "hostinger-cloud-startup-bf-2026": {
+      "src": "/manus-storage/www-hostinger-com-black-friday_6946b58f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.hostinger.com/black-friday",
+      "imageUrl": "https://www.hostinger.com/og-image.gif",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:18:14Z",
+      "fromCampaignPage": true
+    },
+    "parallels-2026-black-friday-standard": {
+      "src": "/manus-storage/www-parallels-com_130ff2f3.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.parallels.com/",
+      "imageUrl": "https://www.parallels.com/static/pl/fileadmin/res/img/general/default-og-logo.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:18:25Z",
+      "fromCampaignPage": false
+    },
+    "parallels-2026-black-friday-pro": {
+      "src": "/manus-storage/www-parallels-com_130ff2f3.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.parallels.com/",
+      "imageUrl": "https://www.parallels.com/static/pl/fileadmin/res/img/general/default-og-logo.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:18:25Z",
+      "fromCampaignPage": false
+    },
+    "parallels-2026-migration-promotion": {
+      "src": "/manus-storage/www-parallels-com-lp-parallels-migration_d6bbc071.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.parallels.com/lp/parallels-migration/",
+      "imageUrl": "https://www.parallels.com/static/pl/fileadmin/res/img/general/default-og-logo.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:18:36Z",
+      "fromCampaignPage": true
+    },
+    "1password-individual-first-year-2026": {
+      "src": "/manus-storage/1password-com-pricing-personal_fab024ee.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://1password.com/pricing/personal",
+      "imageUrl": "https://images.ctfassets.net/2h488pz7kgfv/3jExbWaqtP1cX1VwlCKKqK/aecdb6870f881a3369edec05d3a60778/pricing-open-graph-graphic-1200x630.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:18:43Z",
+      "fromCampaignPage": true
+    },
+    "1password-families-first-year-2026": {
+      "src": "/manus-storage/1password-com-pricing-personal_fab024ee.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://1password.com/pricing/personal",
+      "imageUrl": "https://images.ctfassets.net/2h488pz7kgfv/3jExbWaqtP1cX1VwlCKKqK/aecdb6870f881a3369edec05d3a60778/pricing-open-graph-graphic-1200x630.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:18:43Z",
+      "fromCampaignPage": true
+    },
+    "grammarly-pro-annual-2026": {
+      "src": "/manus-storage/www-grammarly-com-pro_5a19e741.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.grammarly.com/pro",
+      "imageUrl": "https://static-web.grammarly.com/1e6ajr2k4140/7pXgMVRYKc9C7a87UrdKbn/7c6197bf438d4cf2398f6115c9b891eb/Grammarly.com__3_.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:18:52Z",
+      "fromCampaignPage": true
+    },
+    "grammarly-pro-trial-2026": {
+      "src": "/manus-storage/www-grammarly-com-plans_5dfcd141.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.grammarly.com/plans",
+      "imageUrl": "https://static.grammarly.com/assets/files/6c884c17e874eab417163b965cf84ea2/open-graph-image-24-default.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:19:02Z",
+      "fromCampaignPage": true
+    },
+    "amazon-us-black-friday-cyber-monday-2026": {
+      "src": "/manus-storage/www-aboutamazon-com-news-retail-amazon-black-friday-cyber-monday-deals_35fbc541.webp",
+      "width": 1200,
+      "height": 600,
+      "pageUrl": "https://www.aboutamazon.com/news/retail/amazon-black-friday-cyber-monday-deals-2026",
+      "imageUrl": "https://assets.aboutamazon.com/dims4/default/cbf3e9d/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F56%2Fcf%2F5f0b29f2403595d5823ae7a13b17%2Fnov2026-bf-kickoff-hero1-amazon-news-lt-110926-2.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:19:12Z",
+      "fromCampaignPage": true
+    },
+    "amazon-europe-black-friday-cyber-monday-2026": {
+      "src": "/manus-storage/www-aboutamazon-eu-news-retail-amazon-black-friday-week-2026_20f66342.webp",
+      "width": 1200,
+      "height": 600,
+      "pageUrl": "https://www.aboutamazon.eu/news/retail/amazon-black-friday-week-2026",
+      "imageUrl": "https://assets.aboutamazon.com/dims4/default/550cf14/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F39%2Faf%2F6536267e4d09a5bbb16ee7abf407%2Fbf-aa-eu.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:19:22Z",
+      "fromCampaignPage": true
+    },
+    "walmart-black-friday-2026": {
+      "src": "/manus-storage/corporate-walmart-com-news-2026-10-walmart-unwraps-three-major-holiday_0920d791.webp",
+      "width": 800,
+      "height": 450,
+      "pageUrl": "https://corporate.walmart.com/news/2026/10/walmart-unwraps-three-major-holiday-shopping-events",
+      "imageUrl": "https://corporate.walmart.com/content/dam/corporate/images/newsroom/2026/10/Walmart-Unwraps-Three-Major-Holiday-Shopping-events/black-friday-events-lead-card.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:19:33Z",
+      "fromCampaignPage": true
+    },
+    "walmart-cyber-monday-2026": {
+      "src": "/manus-storage/corporate-walmart-com-news-2026-10-walmart-unwraps-three-major-holiday_0920d791.webp",
+      "width": 800,
+      "height": 450,
+      "pageUrl": "https://corporate.walmart.com/news/2026/10/walmart-unwraps-three-major-holiday-shopping-events",
+      "imageUrl": "https://corporate.walmart.com/content/dam/corporate/images/newsroom/2026/10/Walmart-Unwraps-Three-Major-Holiday-Shopping-events/black-friday-events-lead-card.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T06:19:33Z",
+      "fromCampaignPage": true
+    },
+    "homedepot-black-friday-savings-event-2026": {
+      "src": "/manus-storage/corporate-homedepot-com-news-products-home-depot-kicks-black-friday-se_84983db8.webp",
+      "width": 935,
+      "height": 532,
+      "pageUrl": "https://corporate.homedepot.com/news/products/home-depot-kicks-black-friday-season",
+      "imageUrl": "https://corporate.homedepot.com/sites/default/files/styles/social935x522/public/2026-10/black_friday_935.jpg?itok=crb5oMUg",
+      "alt": "Home Depot",
+      "fetchedAt": "2026-11-16T09:11:38Z",
+      "fromCampaignPage": true
+    },
+    "homedepot-led-prelit-christmas-tree-2026": {
+      "src": "/manus-storage/corporate-homedepot-com-news-products-home-depot-kicks-black-friday-se_84983db8.webp",
+      "width": 935,
+      "height": 532,
+      "pageUrl": "https://corporate.homedepot.com/news/products/home-depot-kicks-black-friday-season",
+      "imageUrl": "https://corporate.homedepot.com/sites/default/files/styles/social935x522/public/2026-10/black_friday_935.jpg?itok=crb5oMUg",
+      "alt": "Home Depot",
+      "fetchedAt": "2026-11-16T09:11:38Z",
+      "fromCampaignPage": true
+    },
+    "homedepot-led-prelit-inflatables-2026": {
+      "src": "/manus-storage/corporate-homedepot-com-news-products-home-depot-kicks-black-friday-se_84983db8.webp",
+      "width": 935,
+      "height": 532,
+      "pageUrl": "https://corporate.homedepot.com/news/products/home-depot-kicks-black-friday-season",
+      "imageUrl": "https://corporate.homedepot.com/sites/default/files/styles/social935x522/public/2026-10/black_friday_935.jpg?itok=crb5oMUg",
+      "alt": "Home Depot",
+      "fetchedAt": "2026-11-16T09:11:38Z",
+      "fromCampaignPage": true
+    },
+    "homedepot-led-string-lights-2026": {
+      "src": "/manus-storage/corporate-homedepot-com-news-products-home-depot-kicks-black-friday-se_84983db8.webp",
+      "width": 935,
+      "height": 532,
+      "pageUrl": "https://corporate.homedepot.com/news/products/home-depot-kicks-black-friday-season",
+      "imageUrl": "https://corporate.homedepot.com/sites/default/files/styles/social935x522/public/2026-10/black_friday_935.jpg?itok=crb5oMUg",
+      "alt": "Home Depot",
+      "fetchedAt": "2026-11-16T09:11:38Z",
+      "fromCampaignPage": true
+    },
+    "bestbuy-black-friday-sale-2026": {
+      "src": "/manus-storage/corporate-bestbuy-com-2026-holiday-calendar_cdd90d2a.webp",
+      "width": 885,
+      "height": 498,
+      "pageUrl": "https://corporate.bestbuy.com/2026/holiday-calendar/",
+      "imageUrl": "https://corporate.bestbuy.com/wp-content/uploads/2026/10/BBY-HolidayCalendar-FY27-Header-e1793054733121.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:11:38Z",
+      "fromCampaignPage": true
+    },
+    "samsung-black-friday-sale-2026": {
+      "src": "/manus-storage/www-samsung-com-us-offer-black-friday_7b49fa03.webp",
+      "width": 500,
+      "height": 500,
+      "pageUrl": "https://www.samsung.com/us/offer/black-friday/",
+      "imageUrl": "https://www.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/logo-square-letter.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:11:52Z",
+      "fromCampaignPage": true
+    },
+    "samsung-83-inch-oled-s95h-2026": {
+      "src": "/manus-storage/www-samsung-com-us-tvs-oled-tv-83-inch-oled-4k-tv-s95h-sku-qn83s95haex_4768e66d.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://www.samsung.com/us/tvs/oled-tv/83-inch-oled-4k-tv-s95h-sku-qn83s95haexza/",
+      "imageUrl": "https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:11:59Z",
+      "fromCampaignPage": true
+    },
+    "samsung-85-inch-neo-qled-qn80h-2026": {
+      "src": "/manus-storage/www-samsung-com-us-tvs-qled-tv-85-inch-neo-qled-4k-tv-qn80h-sku-qn85qn_a5f81521.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://www.samsung.com/us/tvs/qled-tv/85-inch-neo-qled-4k-tv-qn80h-sku-qn85qn80hafxza/",
+      "imageUrl": "https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:00Z",
+      "fromCampaignPage": true
+    },
+    "samsung-85-inch-mini-led-m80h-2026": {
+      "src": "/manus-storage/www-samsung-com-us-tvs-mini-led-tv-85-inch-mini-led-4k-tv-m80h-sku-un8_8ce28db9.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://www.samsung.com/us/tvs/mini-led-tv/85-inch-mini-led-4k-tv-m80h-sku-un85m80hafxza/",
+      "imageUrl": "https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:00Z",
+      "fromCampaignPage": true
+    },
+    "samsung-85-inch-frame-pro-ls03hw-2026": {
+      "src": "/manus-storage/www-samsung-com-us-lifestyle-tvs-the-frame-85-inch-the-frame-pro-neo-q_8b3542c8.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://www.samsung.com/us/lifestyle-tvs/the-frame/85-inch-the-frame-pro-neo-qled-4k-tv-ls03hw-sku-qn85ls03hwfxza/",
+      "imageUrl": "https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:01Z",
+      "fromCampaignPage": true
+    },
+    "samsung-q-series-hw-q990h-soundbar-2026": {
+      "src": "/manus-storage/www-samsung-com-us-audio-devices-soundbar-q-series-soundbars-sku-hw-q9_8c60a0be.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://www.samsung.com/us/audio-devices/soundbar/q-series-soundbars-sku-hw-q990h-za/",
+      "imageUrl": "https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:01Z",
+      "fromCampaignPage": true
+    },
+    "samsung-music-studio-7-hw-ls70h-2026": {
+      "src": "/manus-storage/www-samsung-com-us-audio-devices-wireless-speaker-music-studio-7-dolby_669554ce.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://www.samsung.com/us/audio-devices/wireless-speaker/music-studio-7-dolby-atmos-speaker-sku-hw-ls70h-za/",
+      "imageUrl": "https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:05Z",
+      "fromCampaignPage": true
+    },
+    "samsung-bespoke-auto-open-dishwasher-dw90f89p0usraa-2026": {
+      "src": "/manus-storage/www-samsung-com-us-dishwashers-freestanding-38-dba-bespoke-auto-open-d_6510eb0d.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://www.samsung.com/us/dishwashers/freestanding/38-dba-bespoke-auto-open-door-dishwasher-with-3rd-rack-washing-system-in-fingerprint-resistant-stainless-steel-sku-dw90f89p0usraa/",
+      "imageUrl": "https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:09Z",
+      "fromCampaignPage": true
+    },
+    "playstation-black-friday-sale-2026": {
+      "src": "/manus-storage/blog-playstation-com-2026-11-03-playstations-black-friday-deals-2026_98101548.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://blog.playstation.com/2026/11/03/playstations-black-friday-deals-2026/",
+      "imageUrl": "https://blog.playstation.com/tachyon/2026/11/768da1bb068cced5fc8d2b4a306201c59ffc866d-scaled.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:28Z",
+      "fromCampaignPage": true
+    },
+    "macpaw-black-friday-unconfirmed-2026": {
+      "src": "/manus-storage/setapp-com-app-reviews-setapp-discounts-coupons-deals_d8bcfd51.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://setapp.com/app-reviews/setapp-discounts-coupons-deals",
+      "imageUrl": "https://cdn.setapp.com/blog/images/setapp-discounts-coupons-deals-1200-628.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:43Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-black-friday-event-2026": {
+      "src": "/manus-storage/www-johnlewis-com-content-gifts-best-black-friday-deals_4b1ba829.webp",
+      "width": 1024,
+      "height": 820,
+      "pageUrl": "https://www.johnlewis.com/content/gifts/best-black-friday-deals",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/J1659935-BF-26-editorial-thumb-v2?fmt=auto",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:45Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-apple-ipad-a16-128gb-2026": {
+      "src": "/manus-storage/www-johnlewis-com-brand-apple-ipad-2025-tablets-n-1z13zz4zq1rpz1yzy6lw_a6ef021f.webp",
+      "width": 1200,
+      "height": 1600,
+      "pageUrl": "https://www.johnlewis.com/brand/apple/ipad-2025/tablets/_/N-1z13zz4Zq1rpZ1yzy6lw",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/113465758",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:46Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-apple-macbook-air-m5-512gb-2026": {
+      "src": "/manus-storage/www-johnlewis-com-browse-special-offers-top-offers-n-q653_12e7e5b5.webp",
+      "width": 1200,
+      "height": 1600,
+      "pageUrl": "https://www.johnlewis.com/browse/special-offers/top-offers/_/N-q653",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/113627566",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:50Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-lg-oled55g54lw-tv-2026": {
+      "src": "/manus-storage/www-johnlewis-com-browse-special-offers-top-offers-n-q653_12e7e5b5.webp",
+      "width": 1200,
+      "height": 1600,
+      "pageUrl": "https://www.johnlewis.com/browse/special-offers/top-offers/_/N-q653",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/113627566",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:50Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-ninja-dualzone-xl-dz901uk-2026": {
+      "src": "/manus-storage/www-johnlewis-com-browse-special-offers-top-offers-n-q653_12e7e5b5.webp",
+      "width": 1200,
+      "height": 1600,
+      "pageUrl": "https://www.johnlewis.com/browse/special-offers/top-offers/_/N-q653",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/113627566",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:50Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-dyson-v8-cyclone-vacuum-2026": {
+      "src": "/manus-storage/www-johnlewis-com-browse-special-offers-top-offers-n-q653_12e7e5b5.webp",
+      "width": 1200,
+      "height": 1600,
+      "pageUrl": "https://www.johnlewis.com/browse/special-offers/top-offers/_/N-q653",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/113627566",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:50Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-bosch-wgg254f1gb-washing-machine-2026": {
+      "src": "/manus-storage/www-johnlewis-com-browse-special-offers-top-offers-n-q653_12e7e5b5.webp",
+      "width": 1200,
+      "height": 1600,
+      "pageUrl": "https://www.johnlewis.com/browse/special-offers/top-offers/_/N-q653",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/113627566",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:50Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-samsung-the-frame-55-tv-2026": {
+      "src": "/manus-storage/www-johnlewis-com-browse-special-offers-top-offers-n-q653_12e7e5b5.webp",
+      "width": 1200,
+      "height": 1600,
+      "pageUrl": "https://www.johnlewis.com/browse/special-offers/top-offers/_/N-q653",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/113627566",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:50Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-tefal-enhance-six-piece-pan-set-2026": {
+      "src": "/manus-storage/www-johnlewis-com-browse-special-offers-top-offers-n-q653_12e7e5b5.webp",
+      "width": 1200,
+      "height": 1600,
+      "pageUrl": "https://www.johnlewis.com/browse/special-offers/top-offers/_/N-q653",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/113627566",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:50Z",
+      "fromCampaignPage": true
+    },
+    "johnlewis-creed-mens-sample-fragrance-gift-set-2026": {
+      "src": "/manus-storage/www-johnlewis-com-browse-special-offers-top-offers-n-q653_12e7e5b5.webp",
+      "width": 1200,
+      "height": 1600,
+      "pageUrl": "https://www.johnlewis.com/browse/special-offers/top-offers/_/N-q653",
+      "imageUrl": "https://media.johnlewiscontent.com/i/JohnLewis/113627566",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:50Z",
+      "fromCampaignPage": true
+    },
+    "bitdefender-black-friday-unconfirmed-2026": {
+      "src": "/manus-storage/www-bitdefender-com-en-us-deals_3e24c347.webp",
+      "width": 1200,
+      "height": 293,
+      "pageUrl": "https://www.bitdefender.com/en-us/deals/",
+      "imageUrl": "https://www.bitdefender.com/en-us/deals/media_1ffda43757f2edf5f8983a51c25ecc6cb9d61906d.jpg?width=1200&format=pjpg&optimize=medium",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:54Z",
+      "fromCampaignPage": true
+    },
+    "boltai-bf-2026": {
+      "src": "/manus-storage/boltai-com-pricing_c0bba4db.webp",
+      "width": 1200,
+      "height": 659,
+      "pageUrl": "https://boltai.com/pricing",
+      "imageUrl": "https://boltai.com/assets/og-image-7.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:58Z",
+      "fromCampaignPage": true
+    },
+    "cue-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-cue_c4d6d765.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/cue/",
+      "imageUrl": "https://appsbymo.app/assets/og/cue.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:59Z",
+      "fromCampaignPage": true
+    },
+    "aymo-ai-bf-2026": {
+      "src": "/manus-storage/aymo-ai-pricing_33f554f9.webp",
+      "width": 1200,
+      "height": 718,
+      "pageUrl": "https://aymo.ai/pricing",
+      "imageUrl": "https://aymo.ai/-/opengraph-image.png?opengraph-image.3-shuximuvkq5.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:12:59Z",
+      "fromCampaignPage": true
+    },
+    "flit-bf-2026": {
+      "src": "/manus-storage/flit-fyi-pricing_4d1215dc.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://flit.fyi/pricing",
+      "imageUrl": "https://flit.fyi/og/pricing.png?v=2",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:03Z",
+      "fromCampaignPage": true
+    },
+    "hiapi-bf-2026": {
+      "src": "/manus-storage/hiapi-ai-en-promotions-black-friday-2026_a172e539.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://hiapi.ai/en/promotions/black-friday-2026",
+      "imageUrl": "https://static.hiapi.ai/brand/hiapi-og.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:05Z",
+      "fromCampaignPage": true
+    },
+    "getyoutubetranscript-bf-2026": {
+      "src": "/manus-storage/getyoutubetranscript-com-pricing_c0465d96.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://getyoutubetranscript.com/pricing",
+      "imageUrl": "https://getyoutubetranscript.com/images/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:06Z",
+      "fromCampaignPage": true
+    },
+    "fluent-2-bf-2026": {
+      "src": "/manus-storage/fluentmac-app_3edde1bf.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://fluentmac.app/",
+      "imageUrl": "https://fluentmac.app/assets/og-card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:07Z",
+      "fromCampaignPage": true
+    },
+    "makeitsay-bf-2026": {
+      "src": "/manus-storage/makeitsay-com-pricing_44b3cf91.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://makeitsay.com/pricing",
+      "imageUrl": "https://makeitsay.com/og/pricing.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:10Z",
+      "fromCampaignPage": true
+    },
+    "meetingdebrief-bf-2026": {
+      "src": "/manus-storage/meetingdebrief-com_a4cd836e.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://meetingdebrief.com",
+      "imageUrl": "https://og.meetingdebrief.com/?url=https%3A%2F%2Fmeetingdebrief.com",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:11Z",
+      "fromCampaignPage": true
+    },
+    "mo-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-mo_39b6687f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/mo/",
+      "imageUrl": "https://appsbymo.app/assets/og/mo.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:14Z",
+      "fromCampaignPage": true
+    },
+    "meku-bf-2026": {
+      "src": "/manus-storage/meku-dev-pricing_8d3d9e9e.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://meku.dev/pricing",
+      "imageUrl": "https://meku.dev/images/meku.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:14Z",
+      "fromCampaignPage": true
+    },
+    "nivon-bf-2026": {
+      "src": "/manus-storage/nivon-ai-pricing_5c5529ec.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://nivon.ai/pricing",
+      "imageUrl": "https://nivon.ai/pricing/opengraph-image-1ay3yt.png?opengraph-image.1gkhhk3dvr283.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:16Z",
+      "fromCampaignPage": true
+    },
+    "notchlive-bf-2026": {
+      "src": "/manus-storage/notchlive-app-pricing_fb6cbe80.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://notchlive.app/pricing",
+      "imageUrl": "https://notchlive.app/og-image.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:18Z",
+      "fromCampaignPage": true
+    },
+    "notebooklm-tools-bf-2026": {
+      "src": "/manus-storage/www-nlmtools-com-pricing_91536266.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.nlmtools.com/pricing",
+      "imageUrl": "https://www.nlmtools.com/img/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:19Z",
+      "fromCampaignPage": true
+    },
+    "orwellix-bf-2026": {
+      "src": "/manus-storage/orwellix-com-lifetime-deal_bef413ce.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://orwellix.com/lifetime-deal",
+      "imageUrl": "https://orwellix.com/og/og-home.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:20Z",
+      "fromCampaignPage": true
+    },
+    "outlier-bf-2026": {
+      "src": "/manus-storage/outlier-host_f0b47c59.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://outlier.host/",
+      "imageUrl": "https://outlier.host/og-card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:23Z",
+      "fromCampaignPage": true
+    },
+    "pdf-pals-bf-2026": {
+      "src": "/manus-storage/pdfpals-com-buy_bc5392d0.webp",
+      "width": 1200,
+      "height": 641,
+      "pageUrl": "https://pdfpals.com/buy",
+      "imageUrl": "https://pdfpals.com/assets/og-image-7.png?v=8",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:24Z",
+      "fromCampaignPage": true
+    },
+    "promptclaw-bf-2026": {
+      "src": "/manus-storage/promptclaw-fyi_4e2ca8ed.webp",
+      "width": 900,
+      "height": 540,
+      "pageUrl": "https://promptclaw.fyi/",
+      "imageUrl": "https://www.vifly.net/prompt_claw/prompt_claw_900x540.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:25Z",
+      "fromCampaignPage": true
+    },
+    "rewritebar-bf-2026": {
+      "src": "/manus-storage/rewritebar-com_21111294.webp",
+      "width": 1200,
+      "height": 660,
+      "pageUrl": "https://rewritebar.com",
+      "imageUrl": "https://rewritebar.com/opengraph-image.png?opengraph-image.3vt53_rplcew5.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:27Z",
+      "fromCampaignPage": true
+    },
+    "scribetoany-bf-2026": {
+      "src": "/manus-storage/scribetoany-com_31049c77.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://scribetoany.com/",
+      "imageUrl": "https://scribetoany.com/og/home/en.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:27Z",
+      "fromCampaignPage": true
+    },
+    "smartytab-bf-2026": {
+      "src": "/manus-storage/smartytab-app_418cf780.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://smartytab.app/",
+      "imageUrl": "https://smartytab.app/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:28Z",
+      "fromCampaignPage": true
+    },
+    "vinaa-bf-2026": {
+      "src": "/manus-storage/www-vinaa-ai_fa92fbd2.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.vinaa.ai/",
+      "imageUrl": "https://www.vinaa.ai/og-image.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:29Z",
+      "fromCampaignPage": true
+    },
+    "wovo-bf-2026": {
+      "src": "/manus-storage/wovo-one_2ec4868c.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://wovo.one/",
+      "imageUrl": "https://wovo.one/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:32Z",
+      "fromCampaignPage": true
+    },
+    "invoice-factory-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-us-app-id6744819252_3e7ed8f0.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/us/app/id6744819252",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/5f/0f/295f0f3f-e6d8-02d2-29fb-b012d4203a46/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:32Z",
+      "fromCampaignPage": true
+    },
+    "iknow-suite-iknowmymac-iknowmydisplay-bf-2026": {
+      "src": "/manus-storage/iknowmydisplay-com-suite_3832184b.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://iknowmydisplay.com/suite",
+      "imageUrl": "https://iknowmydisplay.com/suite/opengraph-image?45f11932b05f2b3d",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:32Z",
+      "fromCampaignPage": true
+    },
+    "connectwizard-bf-2026": {
+      "src": "/manus-storage/apple-co-3zsieez_a80f0ffd.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apple.co/3ZsiEEZ",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/ad/20/13ad200d-e0f4-8519-6f64-6bb93894721d/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:32Z",
+      "fromCampaignPage": true
+    },
+    "larderly-full-menu-costing-bf-2026": {
+      "src": "/manus-storage/bardachtechnologies-gumroad-com-l-larderly-full-menu-costing_f629b1c7.webp",
+      "width": 1005,
+      "height": 565,
+      "pageUrl": "https://bardachtechnologies.gumroad.com/l/larderly-full-menu-costing",
+      "imageUrl": "https://public-files.gumroad.com/3s0ch1ymp20zwg3kmifqc0k1mulm",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:35Z",
+      "fromCampaignPage": true
+    },
+    "motionops-bf-2026": {
+      "src": "/manus-storage/www-motionops-com-black-friday_d89665a1.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.motionops.com/black-friday",
+      "imageUrl": "https://www.motionops.com/wf/black-friday-og.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:36Z",
+      "fromCampaignPage": true
+    },
+    "opskeet-bf-2026": {
+      "src": "/manus-storage/opskeet-com_2098d464.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://opskeet.com",
+      "imageUrl": "https://opskeet.com/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:37Z",
+      "fromCampaignPage": true
+    },
+    "umami-manager-bf-2026": {
+      "src": "/manus-storage/apple-co-40mp50f_3f538722.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apple.co/40MP50F",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/17/f3/5217f313-dc25-4e0d-425d-c051bf991f72/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:37Z",
+      "fromCampaignPage": true
+    },
+    "flavio-copes-ai-workshop-and-masterclasses-bf-2026": {
+      "src": "/manus-storage/flaviocopes-com-black-friday_ba737818.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://flaviocopes.com/black-friday/",
+      "imageUrl": "https://flaviocopes.com/img/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:38Z",
+      "fromCampaignPage": true
+    },
+    "labex-pro-bf-2026": {
+      "src": "/manus-storage/labex-io_f0f921a5.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://labex.io/",
+      "imageUrl": "https://labex.io/labex.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:40Z",
+      "fromCampaignPage": true
+    },
+    "erla-language-learning-in-22-languages-bf-2026": {
+      "src": "/manus-storage/erla-app-black-friday_502541e8.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://erla.app/black-friday",
+      "imageUrl": "https://erla.app/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:41Z",
+      "fromCampaignPage": true
+    },
+    "learningtodj-com-bf-2026": {
+      "src": "/manus-storage/school-learningtodj-com_a9b9d15e.webp",
+      "width": 1024,
+      "height": 536,
+      "pageUrl": "https://school.learningtodj.com",
+      "imageUrl": "https://public-files.gumroad.com/v4jnnnhdmdvcrhwb0memfre3vvm6",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:42Z",
+      "fromCampaignPage": true
+    },
+    "get-your-first-client-bf-2026": {
+      "src": "/manus-storage/getyourfirstclient-freelancerpath-com_85ea0daa.webp",
+      "width": 1200,
+      "height": 718,
+      "pageUrl": "https://getyourfirstclient.freelancerpath.com/",
+      "imageUrl": "https://getyourfirstclient.freelancerpath.com/get-your-first-client.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:42Z",
+      "fromCampaignPage": true
+    },
+    "modern-security-bf-2026": {
+      "src": "/manus-storage/www-modernsecurity-io-courses-ai-security-certification_a49acee5.webp",
+      "width": 800,
+      "height": 328,
+      "pageUrl": "https://www.modernsecurity.io/courses/ai-security-certification",
+      "imageUrl": "https://import.cdn.thinkific.com/983452/fcRObgU3SC2krtdo0OkK_Screenshot%202024-08-28%20at%2010.27.23%E2%80%AFPM.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:43Z",
+      "fromCampaignPage": true
+    },
+    "pwn-guide-bf-2026": {
+      "src": "/manus-storage/pwn-guide-pricing_e6227b9b.webp",
+      "width": 1200,
+      "height": 624,
+      "pageUrl": "https://pwn.guide/pricing",
+      "imageUrl": "https://pwn.guide/og.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:43Z",
+      "fromCampaignPage": true
+    },
+    "vantagepoint-bf-2026": {
+      "src": "/manus-storage/vantagepoint-enciphers-com_fba99d55.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://vantagepoint.enciphers.com/",
+      "imageUrl": "https://vantagepoint.enciphers.com/VantagepointMeta.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:44Z",
+      "fromCampaignPage": true
+    },
+    "songwriting-by-clay-and-kelsy-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-apple-store-id6817031276_046e5c15.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/apple-store/id6817031276?pt=129169856&ct=landwehr&mt=8",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/9e/7b/909e7be1-6ad0-96a5-9262-394c064196bb/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:45Z",
+      "fromCampaignPage": true
+    },
+    "rapstar-studio-bf-2026": {
+      "src": "/manus-storage/rapstarstudio-com-pricing_9028a65f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://rapstarstudio.com/pricing",
+      "imageUrl": "https://rapstarstudio.com/og/pricing.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:47Z",
+      "fromCampaignPage": true
+    },
+    "1bench-bf-2026": {
+      "src": "/manus-storage/1bench-dev-black-friday_4c838dea.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://1bench.dev/black-friday",
+      "imageUrl": "https://1bench.dev/api/og?title=Universal+Database+GUI+Client&v=2&subtitle=One+tool+for+your+entire+database+workflow.+SQL%2C+NoSQL%2C+vector%2C+and+search.&tag=1bench.dev",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:47Z",
+      "fromCampaignPage": true
+    },
+    "atat-bf-2026": {
+      "src": "/manus-storage/atatapp-com-black-friday_eb3f7bfe.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://atatapp.com/black-friday",
+      "imageUrl": "https://atatapp.com/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:48Z",
+      "fromCampaignPage": true
+    },
+    "wireless-operator-bf-2026": {
+      "src": "/manus-storage/training-thexero-co-uk-blackfriday_114967ff.webp",
+      "width": 1200,
+      "height": 991,
+      "pageUrl": "https://training.thexero.co.uk/blackfriday",
+      "imageUrl": "https://assets.cdn.filesafe.space/ynidOs9THGwVNQDCsiUR/media/6a8935e5ad59e6cfed1ae0ea.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:48Z",
+      "fromCampaignPage": true
+    },
+    "atelier-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-atelier_9d263170.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/atelier/",
+      "imageUrl": "https://appsbymo.app/assets/og/atelier.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:48Z",
+      "fromCampaignPage": true
+    },
+    "bucketmate-bf-2026": {
+      "src": "/manus-storage/www-bucketmate-app-pricing_db1c009d.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.bucketmate.app/pricing",
+      "imageUrl": "https://www.bucketmate.app/og-image-003.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:50Z",
+      "fromCampaignPage": true
+    },
+    "codedvisuals-bf-2026": {
+      "src": "/manus-storage/codedvisuals-com_2e8da7ca.webp",
+      "width": 1200,
+      "height": 591,
+      "pageUrl": "https://codedvisuals.com",
+      "imageUrl": "https://codedvisuals.com/media/og-codedvisuals.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:52Z",
+      "fromCampaignPage": true
+    },
+    "buildkit-for-astro-bf-2026": {
+      "src": "/manus-storage/astrobuildkit-com_1706aac4.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://astrobuildkit.com",
+      "imageUrl": "https://astrobuildkit.com/media/og-astrobuildkit.com.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:52Z",
+      "fromCampaignPage": true
+    },
+    "device-mcp-bf-2026": {
+      "src": "/manus-storage/devicemcp-ai_028a2497.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://devicemcp.ai/",
+      "imageUrl": "https://devicemcp.ai/media/og.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:54Z",
+      "fromCampaignPage": true
+    },
+    "dirstarter-bf-2026": {
+      "src": "/manus-storage/dirstarter-com_d0205600.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://dirstarter.com/?discountCode=BF2026",
+      "imageUrl": "https://dirstarter.com/opengraph.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:55Z",
+      "fromCampaignPage": true
+    },
+    "devintern-bf-2026": {
+      "src": "/manus-storage/devintern-com-pricing_50146128.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://devintern.com/pricing/",
+      "imageUrl": "https://devintern.com/og/pricing.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:55Z",
+      "fromCampaignPage": true
+    },
+    "devworkspace-pro-bf-2026": {
+      "src": "/manus-storage/devworkspacepro-com_6c2da892.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://devworkspacepro.com",
+      "imageUrl": "https://devworkspacepro.com/images/og-image-v2.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:56Z",
+      "fromCampaignPage": true
+    },
+    "devutils-bf-2026": {
+      "src": "/manus-storage/devutils-com_367cfb47.webp",
+      "width": 1200,
+      "height": 600,
+      "pageUrl": "https://devutils.com/",
+      "imageUrl": "https://devutils.com/social-poster.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:13:57Z",
+      "fromCampaignPage": true
+    },
+    "formbold-bf-2026": {
+      "src": "/manus-storage/formbold-com-pricing_09b5abfb.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://formbold.com/pricing",
+      "imageUrl": "https://formbold.com/pricing/opengraph-image-q3cayd.png?opengraph-image.1fzk6qh3f_8s3.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:00Z",
+      "fromCampaignPage": true
+    },
+    "hackutilities-bf-2026": {
+      "src": "/manus-storage/hackutilities-com_eacf50eb.webp",
+      "width": 1200,
+      "height": 834,
+      "pageUrl": "https://hackutilities.com",
+      "imageUrl": "https://hackutilities.com/images/screenbook/project-overview.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:01Z",
+      "fromCampaignPage": true
+    },
+    "kinsta-bf-2026": {
+      "src": "/manus-storage/kinsta-com-black-friday_c5056cc5.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://kinsta.com/black-friday/",
+      "imageUrl": "https://kinsta.com/wp-content/uploads/2026/11/EN-black-friday-2026.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:01Z",
+      "fromCampaignPage": true
+    },
+    "layerwise-bf-2026": {
+      "src": "/manus-storage/layerwise-app-pricing_7e1fb284.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://layerwise.app/pricing",
+      "imageUrl": "https://layerwise.app/assets/brand/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:02Z",
+      "fromCampaignPage": true
+    },
+    "needling-bf-2026": {
+      "src": "/manus-storage/andretan0-gumroad-com-l-leqnw-blackfriday_84a9963d.webp",
+      "width": 1005,
+      "height": 565,
+      "pageUrl": "https://andretan0.gumroad.com/l/leqnw/BLACKFRIDAY",
+      "imageUrl": "https://public-files.gumroad.com/xsadlx88dt6jdf0i5e1hy4o4h04q",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:03Z",
+      "fromCampaignPage": true
+    },
+    "macvisor-bf-2026": {
+      "src": "/manus-storage/scaleninja-com-macvisor_fb546fcd.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://scaleninja.com/macvisor/",
+      "imageUrl": "https://scaleninja.com/macvisor/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:05Z",
+      "fromCampaignPage": true
+    },
+    "juxtacode-bf-2026": {
+      "src": "/manus-storage/juxtacode-app-black-friday_f14a2c1f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://juxtacode.app/black-friday/",
+      "imageUrl": "https://juxtacode.app/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:07Z",
+      "fromCampaignPage": true
+    },
+    "nextadmin-bf-2026": {
+      "src": "/manus-storage/nextadmin-co-pricing_3feb8946.webp",
+      "width": 1200,
+      "height": 687,
+      "pageUrl": "https://nextadmin.co/pricing",
+      "imageUrl": "https://nextadmin.co/pricing/opengraph-image.png?opengraph-image.2v56jmoh-zouy.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:07Z",
+      "fromCampaignPage": true
+    },
+    "perch-bf-2026": {
+      "src": "/manus-storage/perch-run-black-friday_2e655522.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://perch.run/black-friday",
+      "imageUrl": "https://perch.run/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:08Z",
+      "fromCampaignPage": true
+    },
+    "poedit-bf-2026": {
+      "src": "/manus-storage/poedit-com-purchase_891d4f04.webp",
+      "width": 1200,
+      "height": 627,
+      "pageUrl": "https://poedit.com/purchase/",
+      "imageUrl": "https://poedit.com/images/og-image.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:08Z",
+      "fromCampaignPage": true
+    },
+    "posh-bf-2026": {
+      "src": "/manus-storage/poshtui-com-black-friday_9cc874a5.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://poshtui.com/black-friday",
+      "imageUrl": "https://poshtui.com/assets/og/pages/black-friday-2026-30-off-posh-agent-tools.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:09Z",
+      "fromCampaignPage": true
+    },
+    "nextjs-templates-bf-2026": {
+      "src": "/manus-storage/nextjstemplates-com-all-access_19fb6e15.webp",
+      "width": 1200,
+      "height": 719,
+      "pageUrl": "https://nextjstemplates.com/all-access",
+      "imageUrl": "https://cdn.pimjo.com/njt-og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:11Z",
+      "fromCampaignPage": true
+    },
+    "runestone-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-us-app-runestone-text-editor-id1548193893_96ecb769.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/us/app/runestone-text-editor/id1548193893",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/be/28/65be28a2-e9fa-668b-2820-8857f21bbc33/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:12Z",
+      "fromCampaignPage": true
+    },
+    "regexp-bf-2026": {
+      "src": "/manus-storage/loshadki-app-regexp_61223594.webp",
+      "width": 1024,
+      "height": 1024,
+      "pageUrl": "https://loshadki.app/regexp/",
+      "imageUrl": "https://loshadki.app/images/regexp.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:13Z",
+      "fromCampaignPage": true
+    },
+    "runheed-bf-2026": {
+      "src": "/manus-storage/runheed-com-black-friday_7da0b1a6.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://runheed.com/black-friday",
+      "imageUrl": "https://runheed.com/opengraph-image?9690dfa886d974f1",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:14Z",
+      "fromCampaignPage": true
+    },
+    "shellhistory-bf-2026": {
+      "src": "/manus-storage/loshadki-app-shellhistory_c848f070.webp",
+      "width": 1024,
+      "height": 1024,
+      "pageUrl": "https://loshadki.app/shellhistory/",
+      "imageUrl": "https://loshadki.app/images/shellhistory.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:16Z",
+      "fromCampaignPage": true
+    },
+    "proxyman-bf-2026": {
+      "src": "/manus-storage/proxyman-com_1e076bde.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://proxyman.com/",
+      "imageUrl": "https://proxyman.com/assets/images/twitter_banner_v6.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:16Z",
+      "fromCampaignPage": true
+    },
+    "shipahead-bf-2026": {
+      "src": "/manus-storage/shipahe-ad_edb59e06.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://shipahe.ad",
+      "imageUrl": "https://shipahe.ad/images/open-graph.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:17Z",
+      "fromCampaignPage": true
+    },
+    "tablepro-bf-2026": {
+      "src": "/manus-storage/tablepro-app-black-friday_1e12e956.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://tablepro.app/black-friday",
+      "imageUrl": "https://tablepro.app/og/campaign/black-friday.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:21Z",
+      "fromCampaignPage": true
+    },
+    "tailkit-bf-2026": {
+      "src": "/manus-storage/tailkit-com_56b54f21.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://tailkit.com",
+      "imageUrl": "https://tailkit.com/media/og-tailkit.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:22Z",
+      "fromCampaignPage": true
+    },
+    "tcp-viewer-bf-2026": {
+      "src": "/manus-storage/tcpviewer-proxyman-com_3457f9ff.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://tcpviewer.proxyman.com/",
+      "imageUrl": "https://tcpviewer.proxyman.com/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:25Z",
+      "fromCampaignPage": true
+    },
+    "tailadmin-bf-2026": {
+      "src": "/manus-storage/tailadmin-com-pricing_1f5340cf.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://tailadmin.com/pricing",
+      "imageUrl": "https://tailadmin.com/tailadmin-og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:25Z",
+      "fromCampaignPage": true
+    },
+    "saasykit-bf-2026": {
+      "src": "/manus-storage/saasykit-com_c021a969.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://saasykit.com/",
+      "imageUrl": "https://saasykit.com/images/facebook-card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:26Z",
+      "fromCampaignPage": true
+    },
+    "toplify-bf-2026": {
+      "src": "/manus-storage/toplify-app_80f02074.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://toplify.app/",
+      "imageUrl": "https://toplify.app/cover.jpg?v=5",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:26Z",
+      "fromCampaignPage": true
+    },
+    "whaledeck-bf-2026": {
+      "src": "/manus-storage/apple-co-3nqji4w_cfee6c86.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apple.co/3NQJi4w",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/51/62/b751624e-abaa-759b-e1af-a9f0ab66ef3c/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:27Z",
+      "fromCampaignPage": true
+    },
+    "uideck-bf-2026": {
+      "src": "/manus-storage/uideck-com-all-access_4a74e2a6.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://uideck.com/all-access",
+      "imageUrl": "https://cdn.uideck.com/all-access.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:29Z",
+      "fromCampaignPage": true
+    },
+    "puzelo-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-id6807589117_f25083d2.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/id6807589117",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/98/19/4d9819de-764e-853c-0ace-86d6e97f3cb6/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:31Z",
+      "fromCampaignPage": true
+    },
+    "checkcraft-bf-2026": {
+      "src": "/manus-storage/loshadki-app-checkcraft_d5d593fa.webp",
+      "width": 1024,
+      "height": 1024,
+      "pageUrl": "https://loshadki.app/checkcraft/",
+      "imageUrl": "https://loshadki.app/images/checkcraft.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:31Z",
+      "fromCampaignPage": true
+    },
+    "orbysystems-bf-2026": {
+      "src": "/manus-storage/orbysystems-ai-offers_fe895e6f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://orbysystems.ai/offers",
+      "imageUrl": "https://orbysystems.ai/launch/assets/orbysystems-share.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:32Z",
+      "fromCampaignPage": true
+    },
+    "submanager-bf-2026": {
+      "src": "/manus-storage/submanager-app_53f4091a.webp",
+      "width": 1198,
+      "height": 630,
+      "pageUrl": "https://submanager.app",
+      "imageUrl": "https://submanager.app/brand/social-card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:33Z",
+      "fromCampaignPage": true
+    },
+    "animation-icons-bf-2026": {
+      "src": "/manus-storage/www-mingcute-com-animation_77e3ae42.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://www.mingcute.com/animation",
+      "imageUrl": "https://github.com/mingcute-design/mingcute-docs/raw/main/images/figma.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:33Z",
+      "fromCampaignPage": true
+    },
+    "wavy-road-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-dk-app-wavy-road-endless-driving-id6804942333_63488a2d.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/dk/app/wavy-road-endless-driving/id6804942333",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/01/09/3a0109a2-4fec-4d59-61a0-04987b9fa4f9/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:33Z",
+      "fromCampaignPage": true
+    },
+    "cashculator-bf-2026": {
+      "src": "/manus-storage/cashculator-app_2df425d4.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://cashculator.app/",
+      "imageUrl": "https://cashculator.app/images/cashculator-social.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:36Z",
+      "fromCampaignPage": true
+    },
+    "wealthfolio-connect-bf-2026": {
+      "src": "/manus-storage/wealthfolio-app-connect_6decbe7f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://wealthfolio.app/connect/",
+      "imageUrl": "https://wealthfolio.app/og.png?v=2",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:36Z",
+      "fromCampaignPage": true
+    },
+    "mingcute-icons-bf-2026": {
+      "src": "/manus-storage/mgc-mingcute-com_05052a5b.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://mgc.mingcute.com/",
+      "imageUrl": "https://github.com/mingcute-design/mingcute-docs/raw/main/images/MGC_cover.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:36Z",
+      "fromCampaignPage": true
+    },
+    "birdframe-bf-2026": {
+      "src": "/manus-storage/getbirdframe-com_c28011e7.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://getbirdframe.com/",
+      "imageUrl": "https://getbirdframe.com/assets/og.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:37Z",
+      "fromCampaignPage": true
+    },
+    "ls-graphics-bf-2026": {
+      "src": "/manus-storage/www-ls-graphics_ef2ab975.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.ls.graphics/",
+      "imageUrl": "https://ls-graphics-directus-direct.b-cdn.net/assets/922a8882-1999-4a16-8d2d-a3983a929e23",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:40Z",
+      "fromCampaignPage": true
+    },
+    "weather-icons-bf-2026": {
+      "src": "/manus-storage/mgcweather-framer-website_caa696bb.webp",
+      "width": 1200,
+      "height": 800,
+      "pageUrl": "https://mgcweather.framer.website/",
+      "imageUrl": "https://framerusercontent.com/images/EpqxSQ01HjZvc1NPkvIVvLSc.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:40Z",
+      "fromCampaignPage": true
+    },
+    "mingcute-ui-bf-2026": {
+      "src": "/manus-storage/ui-mingcute-com_70bda045.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://ui.mingcute.com/",
+      "imageUrl": "https://ui.mingcute.com/images/social-preview.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:42Z",
+      "fromCampaignPage": true
+    },
+    "sip-bf-2026": {
+      "src": "/manus-storage/sipapp-io-pricing_42809307.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://sipapp.io/pricing/",
+      "imageUrl": "https://sipapp.io/assets/img/artboard/card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:43Z",
+      "fromCampaignPage": true
+    },
+    "paplo-bf-2026": {
+      "src": "/manus-storage/getpaplo-com-news-black-friday-2026_356f97e8.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://getpaplo.com/news/black-friday-2026",
+      "imageUrl": "https://getpaplo.com/og/news/black-friday-2026.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:43Z",
+      "fromCampaignPage": true
+    },
+    "unmerge-bf-2026": {
+      "src": "/manus-storage/unmerge-app-pricing_8a502322.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://unmerge.app/pricing",
+      "imageUrl": "https://unmerge.app/og/pricing.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:44Z",
+      "fromCampaignPage": true
+    },
+    "daily-wander-bf-2026": {
+      "src": "/manus-storage/www-dailywander-app-blog-black-friday-2026-html_e3a29134.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://www.dailywander.app/blog/black-friday-2026.html",
+      "imageUrl": "https://www.dailywander.app/assets/marketing/autumn-loop-walk-2026-1600.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:44Z",
+      "fromCampaignPage": true
+    },
+    "gymfile-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-id1448100591_55fa1500.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/id1448100591?pt=119552309&ct=bf26_mrs&mt=8",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/a6/41/40a64183-33d3-83c1-ed25-23c98297562b/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:49Z",
+      "fromCampaignPage": true
+    },
+    "pepflow-bf-2026": {
+      "src": "/manus-storage/pepflow-app-download_b4bcaea9.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://pepflow.app/download",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/7a/22/937a2215-7f67-02d4-bd9e-525239b664ad/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:49Z",
+      "fromCampaignPage": true
+    },
+    "habit-pixel-bf-2026": {
+      "src": "/manus-storage/habitpixel-com-get_e5c20649.webp",
+      "width": 309,
+      "height": 294,
+      "pageUrl": "https://habitpixel.com/get",
+      "imageUrl": "https://habitpixel.com/_astro/icon.Dopk3amW_Acxx3.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:50Z",
+      "fromCampaignPage": true
+    },
+    "steps-and-beasts-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-id6670788226_56280444.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/id6670788226",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/f4/59/eef45937-bf88-7916-8919-2f326df9c247/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:50Z",
+      "fromCampaignPage": true
+    },
+    "repcount-bf-2026": {
+      "src": "/manus-storage/www-repcountapp-com-black-friday_9c02594a.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.repcountapp.com/black-friday",
+      "imageUrl": "https://www.repcountapp.com/api/og?locale=en&title=RepCount+Black+Friday%3A+50%25+Off+Your+First+Year+of+Premium&path=%2Fblack-friday&v=2",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:50Z",
+      "fromCampaignPage": true
+    },
+    "deskrest-bf-2026": {
+      "src": "/manus-storage/deskrest-com-offers_bbfb421e.webp",
+      "width": 1200,
+      "height": 750,
+      "pageUrl": "https://deskrest.com/offers/",
+      "imageUrl": "https://deskrest.com/images/full_screen_break_desk_rest.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:52Z",
+      "fromCampaignPage": true
+    },
+    "prover-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-id6769863805_31f263f9.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/id6769863805",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/76/44/b6764461-240b-4bb9-0b99-1ea3175aee6b/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:53Z",
+      "fromCampaignPage": true
+    },
+    "vitra-health-bf-2026": {
+      "src": "/manus-storage/vitrahealth-app_1ad68076.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://vitrahealth.app/",
+      "imageUrl": "https://vitrahealth.app/landing/opengraph-image-2brlyu?3ce2a3f6d8f2ae6b",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:54Z",
+      "fromCampaignPage": true
+    },
+    "copet-bf-2026": {
+      "src": "/manus-storage/andretan0-gumroad-com-l-btdicz-blackfriday_4ee0163e.webp",
+      "width": 1005,
+      "height": 565,
+      "pageUrl": "https://andretan0.gumroad.com/l/btdicz/BLACKFRIDAY",
+      "imageUrl": "https://public-files.gumroad.com/z4urotlfg6wrwkmppj36xi5toizz",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:55Z",
+      "fromCampaignPage": true
+    },
+    "calm-my-dog-bf-2026": {
+      "src": "/manus-storage/calmmydog-app_5fd8a868.webp",
+      "width": 1200,
+      "height": 818,
+      "pageUrl": "https://calmmydog.app/",
+      "imageUrl": "https://calmmydog.app/assets/images/share.jpg?v=f84d3509",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:55Z",
+      "fromCampaignPage": true
+    },
+    "everlog-journal-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-everlog-journal-id1519935634_8bc31f14.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/everlog-journal/id1519935634",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/40/ae/b240aeec-b380-24ff-612d-5cf59875df52/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:57Z",
+      "fromCampaignPage": true
+    },
+    "digital-photo-frame-bf-2026": {
+      "src": "/manus-storage/digitalphotoframeapp-com_3c9a76f4.webp",
+      "width": 1200,
+      "height": 718,
+      "pageUrl": "https://digitalphotoframeapp.com/",
+      "imageUrl": "https://digitalphotoframeapp.com/shared/images/social/Digital_Photo_Frame_App.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:58Z",
+      "fromCampaignPage": true
+    },
+    "comic-weather-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-apple-store-id6816097524_a2cd3502.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/apple-store/id6816097524?pt=129027920&ct=bf26-mrs&mt=8",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/e1/5b/bfe15b8e-87f7-0afc-58d0-79a955ee8d2f/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:58Z",
+      "fromCampaignPage": true
+    },
+    "our-family-album-bf-2026": {
+      "src": "/manus-storage/ourfamilyalbum-com_5e073d39.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://ourfamilyalbum.com/",
+      "imageUrl": "https://ourfamilyalbum.com/assets/og-image.png?v=20260718y",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:14:59Z",
+      "fromCampaignPage": true
+    },
+    "eter-bf-2026": {
+      "src": "/manus-storage/eter-apparentsoft-com_b3b5ef2b.webp",
+      "width": 500,
+      "height": 500,
+      "pageUrl": "https://eter.apparentsoft.com/",
+      "imageUrl": "https://eter.apparentsoft.com/wp-content/uploads/2024/03/eter_floating_icon.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:00Z",
+      "fromCampaignPage": true
+    },
+    "apptrack-ninja-bf-2026": {
+      "src": "/manus-storage/apptrack-ninja-pricing_69442f71.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apptrack.ninja/pricing",
+      "imageUrl": "https://apptrack.ninja/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:02Z",
+      "fromCampaignPage": true
+    },
+    "photo-booth-app-bf-2026": {
+      "src": "/manus-storage/thephotoboothapp-com_c3248cee.webp",
+      "width": 1200,
+      "height": 625,
+      "pageUrl": "https://thephotoboothapp.com/",
+      "imageUrl": "https://thephotoboothapp.com/shared/images/social/og-image-photobooth.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:02Z",
+      "fromCampaignPage": true
+    },
+    "ascope-bf-2026": {
+      "src": "/manus-storage/ascope-app_32fa30aa.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://ascope.app/",
+      "imageUrl": "https://ascope.app/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:03Z",
+      "fromCampaignPage": true
+    },
+    "recipe-organizer-by-vima-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-apple-store-id6757971278_3a07a2cd.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/apple-store/id6757971278?pt=296584&ct=bf26-mrs&mt=8",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/75/7a/4d757a3c-48d8-4c23-c691-57029f634e20/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:04Z",
+      "fromCampaignPage": true
+    },
+    "evendeals-bf-2026": {
+      "src": "/manus-storage/www-evendeals-com_7525138e.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://www.evendeals.com",
+      "imageUrl": "https://www.evendeals.com/opengraph-image.png?opengraph-image.3xuzv0inhjyvg.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:05Z",
+      "fromCampaignPage": true
+    },
+    "fourth-feed-bf-2026": {
+      "src": "/manus-storage/fourthfeed-com-write_a48e02fe.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://fourthfeed.com/write",
+      "imageUrl": "https://fourthfeed.com/og/write.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:06Z",
+      "fromCampaignPage": true
+    },
+    "leadmerlin-bf-2026": {
+      "src": "/manus-storage/leadmerlin-com-black-friday_9b7a552b.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://leadmerlin.com/black-friday/",
+      "imageUrl": "https://leadmerlin.com/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:06Z",
+      "fromCampaignPage": true
+    },
+    "landintools-bf-2026": {
+      "src": "/manus-storage/tools-landin-page-advertise_46795546.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://tools.landin.page/advertise",
+      "imageUrl": "https://tools.landin.page/opengraph-image.png?daad827be4123b90",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:07Z",
+      "fromCampaignPage": true
+    },
+    "own-page-bf-2026": {
+      "src": "/manus-storage/own-page-pricing_7ba27fa8.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://own.page/pricing",
+      "imageUrl": "https://own.page/landing/black-week/og.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:08Z",
+      "fromCampaignPage": true
+    },
+    "outmano-bf-2026": {
+      "src": "/manus-storage/outmano-com_e4fdeb40.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://outmano.com/",
+      "imageUrl": "https://res.cloudinary.com/dp3i8otsq/image/upload/s--4gBsrliL--/v1/og/default.png?_a=BACMTiAE",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:08Z",
+      "fromCampaignPage": true
+    },
+    "quotion-bf-2026": {
+      "src": "/manus-storage/quotion-co_1bee64ac.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://quotion.co/",
+      "imageUrl": "https://quotion.co/images/root/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:10Z",
+      "fromCampaignPage": true
+    },
+    "replug-bf-2026": {
+      "src": "/manus-storage/replug-io-black-friday_3ca8a3a8.webp",
+      "width": 713,
+      "height": 419,
+      "pageUrl": "https://replug.io/black-friday",
+      "imageUrl": "https://replug.io/assets/images/blackfriday/bf-og-new.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:10Z",
+      "fromCampaignPage": true
+    },
+    "terlido-bf-2026": {
+      "src": "/manus-storage/terlido-com-pricing_d88308bd.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://terlido.com/pricing",
+      "imageUrl": "https://terlido.com/pricing/opengraph-image-15m7k7?4e6fbde0a6138d07",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:12Z",
+      "fromCampaignPage": true
+    },
+    "pinvoy-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-pinvoy_25a5c917.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/pinvoy/",
+      "imageUrl": "https://appsbymo.app/assets/og/pinvoy.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:12Z",
+      "fromCampaignPage": true
+    },
+    "sequenzy-bf-2026": {
+      "src": "/manus-storage/sequenzy-com-black-friday_16783864.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://sequenzy.com/black-friday",
+      "imageUrl": "https://www.sequenzy.com/opengraph-image",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:13Z",
+      "fromCampaignPage": true
+    },
+    "aevo-bf-2026": {
+      "src": "/manus-storage/aevo-so-en_509b65d0.webp",
+      "width": 1200,
+      "height": 805,
+      "pageUrl": "https://aevo.so/en",
+      "imageUrl": "https://aevo.so/bento_board-en.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:14Z",
+      "fromCampaignPage": true
+    },
+    "book-reading-habit-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-id6742913266_9165a1ab.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/id6742913266?ct=bf2026-mrs",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/b8/76/34b87684-afd5-8c30-a60e-1f2286f9236c/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:14Z",
+      "fromCampaignPage": true
+    },
+    "zipwp-bf-2026": {
+      "src": "/manus-storage/zipwp-com-black-friday_4363ca93.webp",
+      "width": 1024,
+      "height": 540,
+      "pageUrl": "https://zipwp.com/black-friday/",
+      "imageUrl": "https://zipwp.com/wp-content/uploads/2025/11/wordpress-black-friday-deals-2026.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:15Z",
+      "fromCampaignPage": true
+    },
+    "chronoid-automatic-time-tracking-bf-2026": {
+      "src": "/manus-storage/www-chronoid-app-pricing_eddee78d.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.chronoid.app/pricing",
+      "imageUrl": "https://www.chronoid.app/og/default.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:17Z",
+      "fromCampaignPage": true
+    },
+    "cozy-bf-2026": {
+      "src": "/manus-storage/cozyjournal-app_8a581aef.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://cozyjournal.app",
+      "imageUrl": "https://cozyjournal.app/og.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:18Z",
+      "fromCampaignPage": true
+    },
+    "calendarly-bf-2026": {
+      "src": "/manus-storage/getcalendarly-com-black-friday_ff12fae1.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://getcalendarly.com/black-friday",
+      "imageUrl": "https://getcalendarly.com/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:20Z",
+      "fromCampaignPage": true
+    },
+    "dailyremote-bf-2026": {
+      "src": "/manus-storage/dailyremote-com-get-started_6e122218.webp",
+      "width": 1024,
+      "height": 512,
+      "pageUrl": "https://dailyremote.com/get-started",
+      "imageUrl": "https://dailyremote.com/assets/twitter.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:20Z",
+      "fromCampaignPage": true
+    },
+    "crest-bf-2026": {
+      "src": "/manus-storage/crestnotch-app_ccd9e014.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://crestnotch.app/",
+      "imageUrl": "https://crestnotch.app/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:20Z",
+      "fromCampaignPage": true
+    },
+    "deskminder-bf-2026": {
+      "src": "/manus-storage/deskminder-appps-od-ua_57d01946.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://deskminder.appps.od.ua/",
+      "imageUrl": "https://deskminder.appps.od.ua/img/deskminder-cover.jpg?v=2",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:22Z",
+      "fromCampaignPage": true
+    },
+    "deckloud-bf-2026": {
+      "src": "/manus-storage/deckloud-com-black-friday_ef9ba9ef.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://deckloud.com/black-friday/",
+      "imageUrl": "https://deckloud.com/og/deckloud-en.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:23Z",
+      "fromCampaignPage": true
+    },
+    "dueful-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-id6761528337_907a8cbc.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/id6761528337?pt=119552309&ct=bf26_mrs&mt=8",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/14/82/6814824b-825c-b37a-edc0-a45790ba9260/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:24Z",
+      "fromCampaignPage": true
+    },
+    "email-me-bf-2026": {
+      "src": "/manus-storage/emailmeapp-net_b38c8727.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://emailmeapp.net/",
+      "imageUrl": "https://emailmeapp.net/shared/images/og/home.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:25Z",
+      "fromCampaignPage": true
+    },
+    "koofr-bf-2026": {
+      "src": "/manus-storage/koofr-eu-black-friday_e2890d74.webp",
+      "width": 1200,
+      "height": 737,
+      "pageUrl": "https://koofr.eu/black-friday/",
+      "imageUrl": "https://koofr.eu/static/images/koofr_black-friday-2026_preview.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:26Z",
+      "fromCampaignPage": true
+    },
+    "leave-me-alone-bf-2026": {
+      "src": "/manus-storage/leavemealone-com-pricing_a34b7e36.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://leavemealone.com/pricing/",
+      "imageUrl": "https://cdn.leavemealone.com/images/meta/meta-img-en.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:26Z",
+      "fromCampaignPage": true
+    },
+    "levers-bf-2026": {
+      "src": "/manus-storage/leversmac-com-pricing_6bdd424d.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://leversmac.com/pricing",
+      "imageUrl": "https://leversmac.com/og/pricing.png?v=13",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:28Z",
+      "fromCampaignPage": true
+    },
+    "margin-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-margin_dc8d96f4.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/margin/",
+      "imageUrl": "https://appsbymo.app/assets/og/margin.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:28Z",
+      "fromCampaignPage": true
+    },
+    "mutedeck-bf-2026": {
+      "src": "/manus-storage/mutedeck-com_3518db78.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://mutedeck.com",
+      "imageUrl": "https://og.mutedeck.com?url=https%3A%2F%2Fmutedeck.com",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:31Z",
+      "fromCampaignPage": true
+    },
+    "mailflare-bf-2026": {
+      "src": "/manus-storage/mailflare-co_2c628fbd.webp",
+      "width": 1200,
+      "height": 699,
+      "pageUrl": "https://mailflare.co/",
+      "imageUrl": "https://mailflare.co/screenshots/1.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:31Z",
+      "fromCampaignPage": true
+    },
+    "monolisa-font-follows-function-bf-2026": {
+      "src": "/manus-storage/www-monolisa-dev_71ca69f0.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.monolisa.dev/",
+      "imageUrl": "https://www.monolisa.dev/static/opengraph.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:31Z",
+      "fromCampaignPage": true
+    },
+    "noteline-bf-2026": {
+      "src": "/manus-storage/noteline-io-pricing_5761d8f3.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://noteline.io/pricing",
+      "imageUrl": "https://noteline.io/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:33Z",
+      "fromCampaignPage": true
+    },
+    "mushroom-bf-2026": {
+      "src": "/manus-storage/www-getmushroom-app_c433ec84.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.getmushroom.app/",
+      "imageUrl": "https://www.getmushroom.app/assets/og-cover.png?v=4",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:33Z",
+      "fromCampaignPage": true
+    },
+    "onemax-bf-2026": {
+      "src": "/manus-storage/onemaxagent-com-en_9acca202.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://onemaxagent.com/en",
+      "imageUrl": "https://onemaxagent.com/assets/og-onemax.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:36Z",
+      "fromCampaignPage": true
+    },
+    "overcal-bf-2026": {
+      "src": "/manus-storage/indiegoodies-com-overcal_4d06c3ee.webp",
+      "width": 1200,
+      "height": 717,
+      "pageUrl": "https://indiegoodies.com/overcal",
+      "imageUrl": "https://indiegoodies.com/images/landing/overcal/banner.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:36Z",
+      "fromCampaignPage": true
+    },
+    "presentify-bf-2026": {
+      "src": "/manus-storage/presentifyapp-com_1953f53c.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://presentifyapp.com",
+      "imageUrl": "https://presentifyapp.com/og-image.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:38Z",
+      "fromCampaignPage": true
+    },
+    "renameninja-bf-2026": {
+      "src": "/manus-storage/loshadki-app-renameninja_ce16ab08.webp",
+      "width": 1024,
+      "height": 1024,
+      "pageUrl": "https://loshadki.app/renameninja/",
+      "imageUrl": "https://loshadki.app/images/renameninja.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:38Z",
+      "fromCampaignPage": true
+    },
+    "scry-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-scry_afb49a93.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/scry/",
+      "imageUrl": "https://appsbymo.app/assets/og/scry.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:39Z",
+      "fromCampaignPage": true
+    },
+    "screenverb-bf-2026": {
+      "src": "/manus-storage/screenverb-com_90394ad8.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://screenverb.com",
+      "imageUrl": "https://screenverb.com/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:40Z",
+      "fromCampaignPage": true
+    },
+    "screensnap-pro-bf-2026": {
+      "src": "/manus-storage/www-screensnap-pro-pricing_59b28c35.webp",
+      "width": 1200,
+      "height": 603,
+      "pageUrl": "https://www.screensnap.pro/pricing",
+      "imageUrl": "https://www.screensnap.pro/images/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:41Z",
+      "fromCampaignPage": true
+    },
+    "shiori-bf-2026": {
+      "src": "/manus-storage/shioriapp-io_7a478942.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://shioriapp.io",
+      "imageUrl": "https://shioriapp.io/images/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:42Z",
+      "fromCampaignPage": true
+    },
+    "simplefill-bf-2026": {
+      "src": "/manus-storage/simplefill-app_7ec6ddd0.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://simplefill.app",
+      "imageUrl": "https://simplefill.app/_next/static/media/og-image.05-tk1v2ozmrz.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:43Z",
+      "fromCampaignPage": true
+    },
+    "shiftplus-bf-2026": {
+      "src": "/manus-storage/shiftplus-app-black-friday_c4d87f8a.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://shiftplus.app/black-friday/",
+      "imageUrl": "https://shiftplus.app/shiftplus-social-card.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:43Z",
+      "fromCampaignPage": true
+    },
+    "sincewhen-days-since-tracker-bf-2026": {
+      "src": "/manus-storage/devapt-com-sincewhen_721ceab7.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://devapt.com/sincewhen/",
+      "imageUrl": "https://devapt.com/images/apps/SinceWhen/SinceWhen-Cover.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:44Z",
+      "fromCampaignPage": true
+    },
+    "snippety-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-us-app-snippety-snippets-manager-id1530751461_8b54ab74.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/us/app/snippety-snippets-manager/id1530751461?platform=mac",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/39/90/4639905e-e91a-ace0-9e3a-6dd2ea73056e/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:45Z",
+      "fromCampaignPage": true
+    },
+    "spencer-for-macos-bf-2026": {
+      "src": "/manus-storage/macspencer-app_0b5f5bc6.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://macspencer.app/",
+      "imageUrl": "https://framerusercontent.com/assets/KlRNkEQz5ueoC2JWxHz73VX9hM.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:45Z",
+      "fromCampaignPage": true
+    },
+    "soluna-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-soluna_aba52132.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/soluna/",
+      "imageUrl": "https://appsbymo.app/assets/og/soluna.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:46Z",
+      "fromCampaignPage": true
+    },
+    "smolpad-bf-2026": {
+      "src": "/manus-storage/smolpad-com_2d95766a.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://smolpad.com",
+      "imageUrl": "https://smolpad.com/assets/og-card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:47Z",
+      "fromCampaignPage": true
+    },
+    "spacepal-bf-2026": {
+      "src": "/manus-storage/getspacepal-com-black-friday_4a34cc61.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://getspacepal.com/black-friday/",
+      "imageUrl": "https://getspacepal.com/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:48Z",
+      "fromCampaignPage": true
+    },
+    "smartinbox-bf-2026": {
+      "src": "/manus-storage/loshadki-app-smartinbox_93fe1291.webp",
+      "width": 512,
+      "height": 512,
+      "pageUrl": "https://loshadki.app/smartinbox/",
+      "imageUrl": "https://loshadki.app/images/smartinbox.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:49Z",
+      "fromCampaignPage": true
+    },
+    "supasidebar-bf-2026": {
+      "src": "/manus-storage/supasidebar-com_2644c5b5.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://supasidebar.com?r=mrs",
+      "imageUrl": "https://supasidebar.com/opengraph-image.png?v=2",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:50Z",
+      "fromCampaignPage": true
+    },
+    "thurayya-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-thurayya_e09705f5.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/thurayya/",
+      "imageUrl": "https://appsbymo.app/assets/og/thurayya.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:51Z",
+      "fromCampaignPage": true
+    },
+    "wick-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-wick_64df41c2.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/wick/",
+      "imageUrl": "https://appsbymo.app/assets/og/wick.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:51Z",
+      "fromCampaignPage": true
+    },
+    "yonder-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-yonder_b4f6563c.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/yonder/",
+      "imageUrl": "https://appsbymo.app/assets/og/yonder.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:52Z",
+      "fromCampaignPage": true
+    },
+    "trickster-bf-2026": {
+      "src": "/manus-storage/tricksterapp-com_dd0bf931.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://tricksterapp.com/",
+      "imageUrl": "https://tricksterapp.com/images/trickster-4-og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:52Z",
+      "fromCampaignPage": true
+    },
+    "findexams-bf-2026": {
+      "src": "/manus-storage/findexams-com_ee60a4b9.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://findexams.com",
+      "imageUrl": "https://findexams.com/og/findexams-1200x630.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:57Z",
+      "fromCampaignPage": true
+    },
+    "nihongo-bf-2026": {
+      "src": "/manus-storage/nihongo-app-com_61c671ce.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://nihongo-app.com/",
+      "imageUrl": "https://nihongo-app.com/assets/img/social-card.png?v=20261103-1",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:57Z",
+      "fromCampaignPage": true
+    },
+    "offseq-mirage-bf-2026": {
+      "src": "/manus-storage/mirage-offseq-com-pricing_2b7b57d5.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://mirage.offseq.com/pricing",
+      "imageUrl": "https://mirage.offseq.com/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:57Z",
+      "fromCampaignPage": true
+    },
+    "offseq-breach-bf-2026": {
+      "src": "/manus-storage/breach-offseq-com_98e5dda5.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://breach.offseq.com/",
+      "imageUrl": "https://breach.offseq.com/en/opengraph-image",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:58Z",
+      "fromCampaignPage": true
+    },
+    "offseq-radar-bf-2026": {
+      "src": "/manus-storage/radar-offseq-com-pricing_03a65a75.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://radar.offseq.com/pricing",
+      "imageUrl": "https://radar.offseq.com/og/pricing.png?v=f28c8fe3",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:58Z",
+      "fromCampaignPage": true
+    },
+    "offseq-pulse-bf-2026": {
+      "src": "/manus-storage/pulse-offseq-com-pricing_4d53b841.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://pulse.offseq.com/pricing",
+      "imageUrl": "https://pulse.offseq.com/opengraph-image?522b1223acc6827b",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:58Z",
+      "fromCampaignPage": true
+    },
+    "offseq-guard-bf-2026": {
+      "src": "/manus-storage/guard-report-monitoring_4f3f8ee2.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://guard.report/monitoring",
+      "imageUrl": "https://guard.report/share.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:58Z",
+      "fromCampaignPage": true
+    },
+    "nihongo-lessons-bf-2026": {
+      "src": "/manus-storage/lessons-nihongo-app-com_11142c97.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://lessons.nihongo-app.com/",
+      "imageUrl": "https://lessons.nihongo-app.com/assets/img/social-card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:15:59Z",
+      "fromCampaignPage": true
+    },
+    "pentesterspace-bf-2026": {
+      "src": "/manus-storage/pentesterspace-com-black-friday_33cbf6de.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://pentesterspace.com/black-friday",
+      "imageUrl": "https://pentesterspace.com/assets/black-friday-og.png?v=20261114",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:03Z",
+      "fromCampaignPage": true
+    },
+    "safe-screen-share-bf-2026": {
+      "src": "/manus-storage/www-safescreenshare-com_065b29b5.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.safescreenshare.com",
+      "imageUrl": "https://www.safescreenshare.com/opengraph-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:04Z",
+      "fromCampaignPage": true
+    },
+    "tinyshield-bf-2026": {
+      "src": "/manus-storage/tinyshield-proxyman-com_411fc671.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://tinyshield.proxyman.com/",
+      "imageUrl": "https://tinyshield.proxyman.com/assets/images/tinyshield-ogimage-v2.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:05Z",
+      "fromCampaignPage": true
+    },
+    "shutterminder-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-us-app-shutterminder-webcam-cover-id6774975728_2ae1afbd.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/us/app/shutterminder-webcam-cover/id6774975728?mt=12",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/0f/4a/510f4a68-5d15-6743-5910-09464b29fdf1/Placeholder.mill/1200x630wa.jpg",
+      "alt": "ShutterMinder: Webcam Cover on the App Store",
+      "fetchedAt": "2026-11-16T09:16:07Z",
+      "fromCampaignPage": true
+    },
+    "vibe-app-scanner-bf-2026": {
+      "src": "/manus-storage/vibeappscanner-com-black-friday_e8bef15c.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://vibeappscanner.com/black-friday",
+      "imageUrl": "https://vibeappscanner.com/social-image?template=hero-2&title=Black+Friday+2026%3A+60%25+Off+Your+First+Month",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:09Z",
+      "fromCampaignPage": true
+    },
+    "citation-rocket-bf-2026": {
+      "src": "/manus-storage/www-citationrocket-com-pricing_3068e334.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.citationrocket.com/pricing",
+      "imageUrl": "https://www.citationrocket.com/opengraph-image?389aa39396f4def6",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:09Z",
+      "fromCampaignPage": true
+    },
+    "citewing-bf-2026": {
+      "src": "/manus-storage/citewing-com_805d3fe2.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://citewing.com",
+      "imageUrl": "https://citewing.com/images/open-graph.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:10Z",
+      "fromCampaignPage": true
+    },
+    "docket-bf-2026": {
+      "src": "/manus-storage/checkengineseo-com_b56767ec.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://checkengineseo.com/",
+      "imageUrl": "https://checkengineseo.com/og.png?v=20261108-win",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:10Z",
+      "fromCampaignPage": true
+    },
+    "zero-trace-ship-kit-bf-2026": {
+      "src": "/manus-storage/zero-trace-ship-kit-zeus-lab-global-workers-dev_f4ef8294.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://zero-trace-ship-kit.zeus-lab-global.workers.dev/",
+      "imageUrl": "https://zero-trace-ship-kit.zeus-lab-global.workers.dev/assets/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:13Z",
+      "fromCampaignPage": true
+    },
+    "keyword-race-bf-2026": {
+      "src": "/manus-storage/keywordrace-com_8819ed81.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://keywordrace.com/",
+      "imageUrl": "https://keywordrace.com/opengraph-image?52c6c6c4fa417942",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:14Z",
+      "fromCampaignPage": true
+    },
+    "supacite-bf-2026": {
+      "src": "/manus-storage/supacite-com_a0398e37.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://supacite.com",
+      "imageUrl": "https://supacite.com/og/supacite.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:16Z",
+      "fromCampaignPage": true
+    },
+    "linkbunny-bf-2026": {
+      "src": "/manus-storage/getlinkbunny-com-pricing_14a655d6.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://getlinkbunny.com/pricing",
+      "imageUrl": "https://api.myog.social/og?url=https%3A%2F%2Fgetlinkbunny.com%2Fpricing&template=screenshot-right",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:16Z",
+      "fromCampaignPage": true
+    },
+    "seocrawl-ai-bf-2026": {
+      "src": "/manus-storage/seocrawl-ai-blog-black-friday-2026-prompt-tracking_5479182d.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://seocrawl.ai/blog/black-friday-2026-prompt-tracking",
+      "imageUrl": "https://seocrawl.ai/blog/images/black-friday-2026-prompt-tracking.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:16Z",
+      "fromCampaignPage": true
+    },
+    "zerorank-bf-2026": {
+      "src": "/manus-storage/zerorank-ai_ee850692.webp",
+      "width": 1200,
+      "height": 724,
+      "pageUrl": "https://zerorank.ai",
+      "imageUrl": "https://zerorank.ai/dashboard-preview.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:18Z",
+      "fromCampaignPage": true
+    },
+    "architect-pocket-bf-2026": {
+      "src": "/manus-storage/mesutdokumaci1-github-io-architectpocket-blackfriday-html_8028bceb.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://mesutdokumaci1.github.io/ARchitectPocket/blackfriday.html",
+      "imageUrl": "https://mesutdokumaci1.github.io/ARchitectPocket/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:19Z",
+      "fromCampaignPage": true
+    },
+    "nuelink-bf-2026": {
+      "src": "/manus-storage/offer-nuelink-com-mcp_6d381c1f.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://offer.nuelink.com/mcp/",
+      "imageUrl": "https://offer.nuelink.com/images/og/nuelink-agentic-social-share-image.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:19Z",
+      "fromCampaignPage": true
+    },
+    "activedock-2-bf-2026": {
+      "src": "/manus-storage/noteifyapp-com-activedock_a990a51f.webp",
+      "width": 320,
+      "height": 320,
+      "pageUrl": "https://noteifyapp.com/activedock/",
+      "imageUrl": "https://noteifyapp.com/wp-content/uploads/2026/02/ActiveDock-Icon-320x320.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:21Z",
+      "fromCampaignPage": true
+    },
+    "audiorecorder-app-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-apple-store-id6742782372_268bbdf9.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/apple-store/id6742782372?pt=551454&ct=bfcm26-gh-mrs&mt=8",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/93/39/8e93399c-f1f5-f3bb-f87d-8ce62dad8b3d/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:22Z",
+      "fromCampaignPage": true
+    },
+    "argon-bf-2026": {
+      "src": "/manus-storage/argonmac-com_7c75fe5e.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://argonmac.com/",
+      "imageUrl": "https://argonmac.com/media/og-notch.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:22Z",
+      "fromCampaignPage": true
+    },
+    "aurio-bf-2026": {
+      "src": "/manus-storage/aurio-dev_ac32a869.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://aurio.dev/",
+      "imageUrl": "https://aurio.dev/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:23Z",
+      "fromCampaignPage": true
+    },
+    "betterstage-bf-2026": {
+      "src": "/manus-storage/betterstage-app-pricing_7f8f53c8.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://betterstage.app/pricing",
+      "imageUrl": "https://betterstage.app/opengraph-image?17ecfe781fa8944e",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:24Z",
+      "fromCampaignPage": true
+    },
+    "bookletmaker-bf-2026": {
+      "src": "/manus-storage/bookletmaker-app-black-friday_e60b0b53.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://bookletmaker.app/black-friday/",
+      "imageUrl": "https://bookletmaker.app/assets/og-cover.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:25Z",
+      "fromCampaignPage": true
+    },
+    "chute-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-chute_a157b260.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/chute/",
+      "imageUrl": "https://appsbymo.app/assets/og/chute.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:25Z",
+      "fromCampaignPage": true
+    },
+    "cleanclip-bf-2026": {
+      "src": "/manus-storage/pricing-cleanclip-cc-src_8106edb5.webp",
+      "width": 1200,
+      "height": 900,
+      "pageUrl": "https://pricing.cleanclip.cc/src",
+      "imageUrl": "https://pricing.cleanclip.cc/images/og-image.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:28Z",
+      "fromCampaignPage": true
+    },
+    "cooldock-bf-2026": {
+      "src": "/manus-storage/cooldock-app_d9aae5fb.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://cooldock.app",
+      "imageUrl": "https://assets.appitstudio.com/cooldock/42764b9c9f342bf5/images/cooldock/meta/og-cover-1200x630.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:28Z",
+      "fromCampaignPage": true
+    },
+    "copypasta-bf-2026": {
+      "src": "/manus-storage/usecopypasta-com_d0fc8d9b.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://usecopypasta.com/",
+      "imageUrl": "https://usecopypasta.com/images/social-card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:29Z",
+      "fromCampaignPage": true
+    },
+    "dictionaries-bf-2026": {
+      "src": "/manus-storage/dictionaries-io_8dd47d32.webp",
+      "width": 1200,
+      "height": 627,
+      "pageUrl": "https://dictionaries.io/",
+      "imageUrl": "https://dictionaries.io/images/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:30Z",
+      "fromCampaignPage": true
+    },
+    "diskfox-bf-2026": {
+      "src": "/manus-storage/diskfox-app_a5644830.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://diskfox.app/",
+      "imageUrl": "https://diskfox.app/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:30Z",
+      "fromCampaignPage": true
+    },
+    "diskivo-bf-2026": {
+      "src": "/manus-storage/diskivo-app-en_37324993.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://diskivo.app/en",
+      "imageUrl": "https://diskivo.app/assets/optimized/20261102/social/en.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:31Z",
+      "fromCampaignPage": true
+    },
+    "dockflow-bf-2026": {
+      "src": "/manus-storage/dockflowapp-io_30b0701e.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://dockflowapp.io",
+      "imageUrl": "https://dockflowapp.io/images/og_image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:33Z",
+      "fromCampaignPage": true
+    },
+    "displaybuddy-bf-2026": {
+      "src": "/manus-storage/displaybuddy-app_9b3d3af6.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://displaybuddy.app",
+      "imageUrl": "https://displaybuddy.app/og-image.jpeg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:33Z",
+      "fromCampaignPage": true
+    },
+    "dockview-2-bf-2026": {
+      "src": "/manus-storage/noteifyapp-com-dockview_12ace3eb.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://noteifyapp.com/dockview/",
+      "imageUrl": "https://noteifyapp.com/wp-content/uploads/2026/05/dockview-og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:33Z",
+      "fromCampaignPage": true
+    },
+    "drivedex-bf-2026": {
+      "src": "/manus-storage/apple-co-3c8hojx_b673f936.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apple.co/3C8HoJX",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/ea/5f/a4ea5f47-73a2-1be5-f0d8-ff9211007269/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:34Z",
+      "fromCampaignPage": true
+    },
+    "extrabar-bf-2026": {
+      "src": "/manus-storage/extrabar-app_e2fe5c93.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://extrabar.app",
+      "imageUrl": "https://extrabar.app/images/og-image.webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:36Z",
+      "fromCampaignPage": true
+    },
+    "emojist-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-emojist_a4847f78.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/emojist/",
+      "imageUrl": "https://appsbymo.app/assets/og/emojist.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:36Z",
+      "fromCampaignPage": true
+    },
+    "dockmagic-bf-2026": {
+      "src": "/manus-storage/dockmagic-app_643e8586.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://dockmagic.app/",
+      "imageUrl": "https://dockmagic.app/og/dockmagic-widgets.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:38Z",
+      "fromCampaignPage": true
+    },
+    "fileminutes-bf-2026": {
+      "src": "/manus-storage/www-fileminutes-com_774625c7.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.fileminutes.com/",
+      "imageUrl": "https://www.fileminutes.com/opengraph.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:40Z",
+      "fromCampaignPage": true
+    },
+    "fileside-bf-2026": {
+      "src": "/manus-storage/www-fileside-app_f2de1bce.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.fileside.app/",
+      "imageUrl": "https://www.fileside.app/static/wordmark2-share_1200-9f6c4f18a18ce1144ab47adddfd77ef7.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:40Z",
+      "fromCampaignPage": true
+    },
+    "flexibackup-bf-2026": {
+      "src": "/manus-storage/kahsenglee-gumroad-com-l-flexibackup-black2026_22064fd2.webp",
+      "width": 1005,
+      "height": 565,
+      "pageUrl": "https://kahsenglee.gumroad.com/l/FlexiBackup/BLACK2026",
+      "imageUrl": "https://public-files.gumroad.com/iy0k8yaept4ydn0vqxlgxn6pmsdt",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:40Z",
+      "fromCampaignPage": true
+    },
+    "fileoctopus-bf-2026": {
+      "src": "/manus-storage/www-fileoctopus-com-black-friday-html_2e1ff400.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.fileoctopus.com/black-friday.html",
+      "imageUrl": "https://www.fileoctopus.com/assets/social-preview-v2.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:41Z",
+      "fromCampaignPage": true
+    },
+    "iknowmydisplay-bf-2026": {
+      "src": "/manus-storage/iknowmydisplay-com_29170fe4.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://iknowmydisplay.com",
+      "imageUrl": "https://iknowmydisplay.com/opengraph-image?7f2012e2cc2b29ea",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:42Z",
+      "fromCampaignPage": true
+    },
+    "extradock-bf-2026": {
+      "src": "/manus-storage/extradock-app_b16dfe2f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://extradock.app",
+      "imageUrl": "https://extradock.app/images/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:43Z",
+      "fromCampaignPage": true
+    },
+    "iknowmymac-bf-2026": {
+      "src": "/manus-storage/iknowmymac-com_8ac8de99.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://iknowmymac.com",
+      "imageUrl": "https://iknowmymac.com/opengraph-image?2f59d404e28d4715",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:44Z",
+      "fromCampaignPage": true
+    },
+    "iruka-bf-2026": {
+      "src": "/manus-storage/iruka-sh-black-friday_4956b304.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://iruka.sh/black-friday",
+      "imageUrl": "https://iruka.dorienherremans.com/opengraph-image?34817fdfc0c80336",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:44Z",
+      "fromCampaignPage": true
+    },
+    "keyscreen-bf-2026": {
+      "src": "/manus-storage/keyscreen-app_653603ad.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://keyscreen.app",
+      "imageUrl": "https://keyscreen.app/_next/static/media/og-image.2-7shyfe9i6cl.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:46Z",
+      "fromCampaignPage": true
+    },
+    "kilobat-pro-bf-2026": {
+      "src": "/manus-storage/kilobat-app_36b0f064.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://kilobat.app",
+      "imageUrl": "https://kilobat.app/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:48Z",
+      "fromCampaignPage": true
+    },
+    "looq-bf-2026": {
+      "src": "/manus-storage/parcse-com-looq_544096bb.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://parcse.com/looq",
+      "imageUrl": "https://parcse.com/s/og-looq.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:49Z",
+      "fromCampaignPage": true
+    },
+    "lunille-bf-2026": {
+      "src": "/manus-storage/lunille-com_d2f73c19.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://lunille.com/",
+      "imageUrl": "https://lunille.com/assets/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:50Z",
+      "fromCampaignPage": true
+    },
+    "mac-4-breakfast-bf-2026": {
+      "src": "/manus-storage/www-mac4breakfast-app_87fbe5ce.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.mac4breakfast.app",
+      "imageUrl": "https://www.mac4breakfast.app/og/home.png?v=2",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:51Z",
+      "fromCampaignPage": true
+    },
+    "mouseup-bf-2026": {
+      "src": "/manus-storage/mouseup-app_89b35e61.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://mouseup.app",
+      "imageUrl": "https://mouseup.app/og-image-5.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:51Z",
+      "fromCampaignPage": true
+    },
+    "minitune-bf-2026": {
+      "src": "/manus-storage/minitune-app_4dea79ff.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://minitune.app",
+      "imageUrl": "https://minitune.app/og/spotlight.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:51Z",
+      "fromCampaignPage": true
+    },
+    "neotiler-bf-2026": {
+      "src": "/manus-storage/getneotiler-com_57ef4fc7.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://getneotiler.com/",
+      "imageUrl": "https://getneotiler.com/og-image.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:53Z",
+      "fromCampaignPage": true
+    },
+    "nomen-bf-2026": {
+      "src": "/manus-storage/astrvm-app-apps-nomen_89ff40b6.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://astrvm.app/apps/nomen/",
+      "imageUrl": "https://astrvm.app/social/nomen.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:54Z",
+      "fromCampaignPage": true
+    },
+    "macplus-software-other-apps-bf-2026": {
+      "src": "/manus-storage/noteifyapp-com-apps_f2563a33.webp",
+      "width": 512,
+      "height": 512,
+      "pageUrl": "https://noteifyapp.com/apps/",
+      "imageUrl": "https://noteifyapp.com/logo-512.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:55Z",
+      "fromCampaignPage": true
+    },
+    "openin-bf-2026": {
+      "src": "/manus-storage/loshadki-app-openin4_07fdf3b6.webp",
+      "width": 1024,
+      "height": 1024,
+      "pageUrl": "https://loshadki.app/openin4/",
+      "imageUrl": "https://loshadki.app/images/openin4.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:55Z",
+      "fromCampaignPage": true
+    },
+    "padrail-bf-2026": {
+      "src": "/manus-storage/padrail-com_5bf1e146.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://padrail.com/",
+      "imageUrl": "https://padrail.com/og.png?v=8dfd518bca",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:57Z",
+      "fromCampaignPage": true
+    },
+    "peakhour-bf-2026": {
+      "src": "/manus-storage/peakhour-app_0f13c073.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://peakhour.app",
+      "imageUrl": "https://peakhour.app/images/og-image.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:58Z",
+      "fromCampaignPage": true
+    },
+    "picmal-bf-2026": {
+      "src": "/manus-storage/picmal-app_016f0692.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://picmal.app",
+      "imageUrl": "https://picmal.app/_astro/og.DVYHrddZ.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:16:59Z",
+      "fromCampaignPage": true
+    },
+    "ratio-bf-2026": {
+      "src": "/manus-storage/useratio-app_516ac4df.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://useratio.app/",
+      "imageUrl": "https://useratio.app/assets/og-image.png?v=845c1ec8",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:01Z",
+      "fromCampaignPage": true
+    },
+    "paddock-bf-2026": {
+      "src": "/manus-storage/loshadki-app-paddock_44bb6d95.webp",
+      "width": 512,
+      "height": 512,
+      "pageUrl": "https://loshadki.app/paddock/",
+      "imageUrl": "https://loshadki.app/images/paddock.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:01Z",
+      "fromCampaignPage": true
+    },
+    "siftmac-bf-2026": {
+      "src": "/manus-storage/siftmac-com_4823e822.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://siftmac.com/",
+      "imageUrl": "https://siftmac.com/assets/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:02Z",
+      "fromCampaignPage": true
+    },
+    "profilelauncher-bf-2026": {
+      "src": "/manus-storage/loshadki-app-profilelauncher_b43781fc.webp",
+      "width": 512,
+      "height": 512,
+      "pageUrl": "https://loshadki.app/profilelauncher/",
+      "imageUrl": "https://loshadki.app/images/profilelauncher.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:04Z",
+      "fromCampaignPage": true
+    },
+    "sonant-bf-2026": {
+      "src": "/manus-storage/sonant-soluneal-com_6bb1d6a9.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://sonant.soluneal.com/",
+      "imageUrl": "https://sonant.soluneal.com/assets/og-image.png?v=3",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:05Z",
+      "fromCampaignPage": true
+    },
+    "quick-expose-3-bf-2026": {
+      "src": "/manus-storage/noteifyapp-com-quick-expose_01f9fa8a.webp",
+      "width": 800,
+      "height": 800,
+      "pageUrl": "https://noteifyapp.com/quick-expose/",
+      "imageUrl": "https://noteifyapp.com/quick-expose/quick-expose-3-icon@2x.png?v=2",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:05Z",
+      "fromCampaignPage": true
+    },
+    "snowwall-bf-2026": {
+      "src": "/manus-storage/snowwall-app_7d48f794.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://snowwall.app",
+      "imageUrl": "https://snowwall.app/og/og-en.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:07Z",
+      "fromCampaignPage": true
+    },
+    "sweeper-bf-2026": {
+      "src": "/manus-storage/parcse-com-sweeper_989caca2.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://parcse.com/sweeper",
+      "imageUrl": "https://parcse.com/s/og-sweeper.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:08Z",
+      "fromCampaignPage": true
+    },
+    "supertab-7-bf-2026": {
+      "src": "/manus-storage/noteifyapp-com-supertab_40552250.webp",
+      "width": 512,
+      "height": 512,
+      "pageUrl": "https://noteifyapp.com/supertab/",
+      "imageUrl": "https://noteifyapp.com/logo-512.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:11Z",
+      "fromCampaignPage": true
+    },
+    "vigil-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-vigil_84dd3f28.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/vigil/",
+      "imageUrl": "https://appsbymo.app/assets/og/vigil.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:11Z",
+      "fromCampaignPage": true
+    },
+    "tele-bf-2026": {
+      "src": "/manus-storage/teleportez-moi_29acce3a.webp",
+      "width": 512,
+      "height": 512,
+      "pageUrl": "https://teleportez.moi/",
+      "imageUrl": "https://teleportez.moi/icon-512.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:13Z",
+      "fromCampaignPage": true
+    },
+    "unduped-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-apple-store-id6819014192_08955baa.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/apple-store/id6819014192?pt=128744286&ct=bf-mrs&mt=8",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/fc/fe/44fcfe2f-e0a5-ff5d-8a6b-6855557cf359/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:13Z",
+      "fromCampaignPage": true
+    },
+    "upto-bf-2026": {
+      "src": "/manus-storage/macupto-com_6c6790bf.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://macupto.com/",
+      "imageUrl": "https://macupto.com/s/og-upto-introducing.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:13Z",
+      "fromCampaignPage": true
+    },
+    "transcrybe-bf-2026": {
+      "src": "/manus-storage/transcrybe-app_0fee2e45.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://transcrybe.app/",
+      "imageUrl": "https://transcrybe.app/images/transcrybe-social-card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:13Z",
+      "fromCampaignPage": true
+    },
+    "vitals-bf-2026": {
+      "src": "/manus-storage/vitalsmac-com-pricing_6b83b68d.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://vitalsmac.com/pricing",
+      "imageUrl": "https://vitalsmac.com/og/pricing.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:14Z",
+      "fromCampaignPage": true
+    },
+    "what-happened-bf-2026": {
+      "src": "/manus-storage/appsbymo-app-whathappened_0cc434f2.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://appsbymo.app/whathappened/",
+      "imageUrl": "https://appsbymo.app/assets/og/whathappened.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:17Z",
+      "fromCampaignPage": true
+    },
+    "webwatch-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-id1610565796_ab1e4cf5.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/id1610565796?pt=119552309&ct=bf26_mrs&mt=8",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/2d/cd/f82dcdd6-5b50-76e6-ad6e-add79c170a7f/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:17Z",
+      "fromCampaignPage": true
+    },
+    "whatpulse-bf-2026": {
+      "src": "/manus-storage/whatpulse-org_a4c543f6.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://whatpulse.org",
+      "imageUrl": "https://og.whatpulse.org?u=https%3A%2F%2Fwhatpulse.org",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:17Z",
+      "fromCampaignPage": true
+    },
+    "wheelclick-bf-2026": {
+      "src": "/manus-storage/wheelclick-app_7027a90f.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://wheelclick.app/",
+      "imageUrl": "https://wheelclick.app/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:19Z",
+      "fromCampaignPage": true
+    },
+    "kwaflux-bf-2026": {
+      "src": "/manus-storage/kwaflux-com-pricing_510a4c75.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://kwaflux.com/pricing",
+      "imageUrl": "https://kwaflux.com/og/default.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:20Z",
+      "fromCampaignPage": true
+    },
+    "facescreen-bf-2026": {
+      "src": "/manus-storage/facescreen-app_ec01b888.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://facescreen.app",
+      "imageUrl": "https://facescreen.app/_next/static/media/og-image.0veeui3cvt8wk.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:20Z",
+      "fromCampaignPage": true
+    },
+    "blitzreels-bf-2026": {
+      "src": "/manus-storage/blitzreels-com-black-friday_1d7795bd.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://blitzreels.com/black-friday",
+      "imageUrl": "https://blitzreels.com/en/black-friday/opengraph-image-i5ju2b?3433f68b71b0c7c6",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:22Z",
+      "fromCampaignPage": true
+    },
+    "livereacting-bf-2026": {
+      "src": "/manus-storage/www-livereacting-com-pricing_ad836d15.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.livereacting.com/pricing",
+      "imageUrl": "https://www.livereacting.com/landingNew/img/og-image-pricing-2026.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:23Z",
+      "fromCampaignPage": true
+    },
+    "magic-automa-ai-bf-2026": {
+      "src": "/manus-storage/www-magicautoma-com_7ca2c775.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.magicautoma.com/",
+      "imageUrl": "https://www.magicautoma.com/assets/images/og-card.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:24Z",
+      "fromCampaignPage": true
+    },
+    "matchcut-fcp-bf-2026": {
+      "src": "/manus-storage/matchcutfcp-aquaflamingolabs-com_d9affad0.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://matchcutfcp.aquaflamingolabs.com/",
+      "imageUrl": "https://matchcutfcp.aquaflamingolabs.com/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:24Z",
+      "fromCampaignPage": true
+    },
+    "motionshine-bf-2026": {
+      "src": "/manus-storage/motionshine-com_e3604e88.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://motionshine.com/",
+      "imageUrl": "https://motionshine.com/img/og-ms.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:26Z",
+      "fromCampaignPage": true
+    },
+    "pimosa-bf-2026": {
+      "src": "/manus-storage/pimosa-app_ac00752c.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://pimosa.app",
+      "imageUrl": "https://pimosa.app/og/index.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:26Z",
+      "fromCampaignPage": true
+    },
+    "musicmv-bf-2026": {
+      "src": "/manus-storage/musicmv-ai-black-friday_d2daca5d.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://musicmv.ai/black-friday",
+      "imageUrl": "https://assets.musicmv.ai/assets/mv/share/musicmv-share-v3.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:26Z",
+      "fromCampaignPage": true
+    },
+    "oil-studio-bf-2026": {
+      "src": "/manus-storage/studio-oiloil-org-en_daf58d3d.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://studio.oiloil.org/en/",
+      "imageUrl": "https://studio.oiloil.org/og-en.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:26Z",
+      "fromCampaignPage": true
+    },
+    "recut-bf-2026": {
+      "src": "/manus-storage/getrecut-com_d2d2837c.webp",
+      "width": 1200,
+      "height": 628,
+      "pageUrl": "https://getrecut.com/",
+      "imageUrl": "https://getrecut.com/images/recut_social_image_bfcm.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:27Z",
+      "fromCampaignPage": true
+    },
+    "pugsoda-bf-2026": {
+      "src": "/manus-storage/pugsoda-com-pricing_00818f32.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://pugsoda.com/pricing",
+      "imageUrl": "https://pugsoda.com/og/pricing.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:29Z",
+      "fromCampaignPage": true
+    },
+    "recorder-app-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-app-apple-store-id6740995613_4ba24f25.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/app/apple-store/id6740995613?pt=551454&ct=bfcm26-gh-mrs&mt=8",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/96/f4/7d96f4fa-652f-0b8f-8111-7158b5994ab5/Placeholder.mill/1200x630wa.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:31Z",
+      "fromCampaignPage": true
+    },
+    "screensage-pro-bf-2026": {
+      "src": "/manus-storage/screensage-pro-bf2026_2bd43115.webp",
+      "width": 1200,
+      "height": 750,
+      "pageUrl": "https://screensage.pro/bf2026",
+      "imageUrl": "https://screensage.pro/images/og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:32Z",
+      "fromCampaignPage": true
+    },
+    "smoothcut-bf-2026": {
+      "src": "/manus-storage/smoothcut-studio-pricing_5be7a46c.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://smoothcut.studio/pricing",
+      "imageUrl": "https://smoothcut.studio/og/pricing.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:32Z",
+      "fromCampaignPage": true
+    },
+    "smoothcapture-bf-2026": {
+      "src": "/manus-storage/www-smoothcapture-app-pricing_8c9a419e.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://www.smoothcapture.app/pricing",
+      "imageUrl": "https://www.smoothcapture.app/og/pricing.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:17:33Z",
+      "fromCampaignPage": true
+    },
+    "dell-black-friday-sale-2026": {
+      "src": "/manus-storage/www-dell-com-en-us_ba2808d7.webp",
+      "width": 1200,
+      "height": 633,
+      "pageUrl": "https://www.dell.com/en-us",
+      "imageUrl": "https://i.dell.com/is/image/DellContent/content/dam/images/logos/dell-technologies/stacked/digital/delltech-logo-stk-blue-rgb.png?wid=1346&hei=710&fit=fit",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:07Z",
+      "fromCampaignPage": false
+    },
+    "lenovo-black-friday-sale-2026": {
+      "src": "/manus-storage/www-lenovo-com-us-en_bd17b0a1.webp",
+      "width": 793,
+      "height": 446,
+      "pageUrl": "https://www.lenovo.com/us/en/",
+      "imageUrl": "https://www.lenovo.com/content/dam/lenovo/site-design/lenovo-helix/ftv/hero-discover-ai-solutions.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:14Z",
+      "fromCampaignPage": false
+    },
+    "lenovo-thinkbook-14x-22bg005qus-2026": {
+      "src": "/manus-storage/www-lenovo-com-us-en_bd17b0a1.webp",
+      "width": 793,
+      "height": 446,
+      "pageUrl": "https://www.lenovo.com/us/en/",
+      "imageUrl": "https://www.lenovo.com/content/dam/lenovo/site-design/lenovo-helix/ftv/hero-discover-ai-solutions.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:14Z",
+      "fromCampaignPage": false
+    },
+    "lenovo-idea-tab-pro-gen-2-2026": {
+      "src": "/manus-storage/www-lenovo-com-us-en_bd17b0a1.webp",
+      "width": 793,
+      "height": 446,
+      "pageUrl": "https://www.lenovo.com/us/en/",
+      "imageUrl": "https://www.lenovo.com/content/dam/lenovo/site-design/lenovo-helix/ftv/hero-discover-ai-solutions.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:14Z",
+      "fromCampaignPage": false
+    },
+    "lenovo-thinkpad-e14-gen-7-2026": {
+      "src": "/manus-storage/www-lenovo-com-us-en_bd17b0a1.webp",
+      "width": 793,
+      "height": 446,
+      "pageUrl": "https://www.lenovo.com/us/en/",
+      "imageUrl": "https://www.lenovo.com/content/dam/lenovo/site-design/lenovo-helix/ftv/hero-discover-ai-solutions.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:14Z",
+      "fromCampaignPage": false
+    },
+    "lenovo-legion-pro-5i-gen-10-2026": {
+      "src": "/manus-storage/www-lenovo-com-us-en_bd17b0a1.webp",
+      "width": 793,
+      "height": 446,
+      "pageUrl": "https://www.lenovo.com/us/en/",
+      "imageUrl": "https://www.lenovo.com/content/dam/lenovo/site-design/lenovo-helix/ftv/hero-discover-ai-solutions.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:14Z",
+      "fromCampaignPage": false
+    },
+    "lenovo-thinkpad-l14-gen-7-2026": {
+      "src": "/manus-storage/www-lenovo-com-us-en_bd17b0a1.webp",
+      "width": 793,
+      "height": 446,
+      "pageUrl": "https://www.lenovo.com/us/en/",
+      "imageUrl": "https://www.lenovo.com/content/dam/lenovo/site-design/lenovo-helix/ftv/hero-discover-ai-solutions.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:14Z",
+      "fromCampaignPage": false
+    },
+    "lenovo-thinkbook-14-gen-9-2026": {
+      "src": "/manus-storage/www-lenovo-com-us-en_bd17b0a1.webp",
+      "width": 793,
+      "height": 446,
+      "pageUrl": "https://www.lenovo.com/us/en/",
+      "imageUrl": "https://www.lenovo.com/content/dam/lenovo/site-design/lenovo-helix/ftv/hero-discover-ai-solutions.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:14Z",
+      "fromCampaignPage": false
+    },
+    "lenovo-legion-27q-10-oled-monitor-2026": {
+      "src": "/manus-storage/www-lenovo-com-us-en_bd17b0a1.webp",
+      "width": 793,
+      "height": 446,
+      "pageUrl": "https://www.lenovo.com/us/en/",
+      "imageUrl": "https://www.lenovo.com/content/dam/lenovo/site-design/lenovo-helix/ftv/hero-discover-ai-solutions.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:14Z",
+      "fromCampaignPage": false
+    },
+    "lenovo-yoga-7-2-in-1-16-amd-2026": {
+      "src": "/manus-storage/www-lenovo-com-us-en_bd17b0a1.webp",
+      "width": 793,
+      "height": 446,
+      "pageUrl": "https://www.lenovo.com/us/en/",
+      "imageUrl": "https://www.lenovo.com/content/dam/lenovo/site-design/lenovo-helix/ftv/hero-discover-ai-solutions.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:23:14Z",
+      "fromCampaignPage": false
+    },
+    "radiantly-bf-2026": {
+      "src": "/manus-storage/radiantly-space_419530cf.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://radiantly.space/",
+      "imageUrl": "https://radiantly.space/og-homepage.png",
+      "alt": "Radiantly: build and share branded AI agents",
+      "fetchedAt": "2026-11-16T09:23:54Z",
+      "fromCampaignPage": false
+    },
+    "crisp-docket-and-outlier-bundle-bf-2026": {
+      "src": "/manus-storage/crispvideo-app_6abc00a1.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://crispvideo.app/",
+      "imageUrl": "https://crispvideo.app/og.png?v=20261102",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:24:13Z",
+      "fromCampaignPage": false
+    },
+    "clappia-bf-2026": {
+      "src": "/manus-storage/www-clappia-com_76b306c0.webp",
+      "width": 1080,
+      "height": 704,
+      "pageUrl": "https://www.clappia.com/",
+      "imageUrl": "https://cdn.prod.website-files.com/6209ea99ee1f96af1bce7bee/65fd2f261cf40e7f84bde245_hero%20img%20home%20page%20(1).webp",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:24:16Z",
+      "fromCampaignPage": false
+    },
+    "pageduel-bf-2026": {
+      "src": "/manus-storage/pageduel-com_4bb8e8bf.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://pageduel.com/",
+      "imageUrl": "https://pageduel.com/images/og-image.png",
+      "alt": "PageDuel - Web Analytics, A/B Testing & Revenue Attribution",
+      "fetchedAt": "2026-11-16T09:24:24Z",
+      "fromCampaignPage": false
+    },
+    "cozycommerce-bf-2026": {
+      "src": "/manus-storage/cozycommerce-dev_3da5bcf4.webp",
+      "width": 1200,
+      "height": 600,
+      "pageUrl": "https://cozycommerce.dev/",
+      "imageUrl": "https://cozycommerce.dev/images/cozycommerce.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:24:32Z",
+      "fromCampaignPage": false
+    },
+    "saasbold-bf-2026": {
+      "src": "/manus-storage/saasbold-com_6974b2ff.webp",
+      "width": 1200,
+      "height": 718,
+      "pageUrl": "https://saasbold.com/",
+      "imageUrl": "https://ucarecdn.com/9c64da8c-bb68-408c-9bcd-997561b5b865/saasbold.jpg",
+      "alt": "SaaSBold: Best SaaS Boilerplate and Starter Kit",
+      "fetchedAt": "2026-11-16T09:24:40Z",
+      "fromCampaignPage": false
+    },
+    "static-run-bf-2026": {
+      "src": "/manus-storage/static-run_e7c7c911.webp",
+      "width": 1200,
+      "height": 627,
+      "pageUrl": "https://static.run/",
+      "imageUrl": "https://cdn.pimjo.com/static-run.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:24:39Z",
+      "fromCampaignPage": false
+    },
+    "tailgrids-bf-2026": {
+      "src": "/manus-storage/tailgrids-com_4cd3c987.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://tailgrids.com/",
+      "imageUrl": "https://tailgrids.com/tailgrids-og.png",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:24:57Z",
+      "fromCampaignPage": false
+    },
+    "tailtemplates-bf-2026": {
+      "src": "/manus-storage/tailtemplates-com_ba15c1d3.webp",
+      "width": 1200,
+      "height": 676,
+      "pageUrl": "https://tailtemplates.com/",
+      "imageUrl": "https://cdn-tailgrids.b-cdn.net/twt-home.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:24:48Z",
+      "fromCampaignPage": false
+    },
+    "lineicons-bf-2026": {
+      "src": "/manus-storage/lineicons-com_6712a615.webp",
+      "width": 1200,
+      "height": 782,
+      "pageUrl": "https://lineicons.com/",
+      "imageUrl": "https://cdn.pimjo.com/lineicons-5.jpg",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:25:01Z",
+      "fromCampaignPage": false
+    },
+    "qrat-bf-2026": {
+      "src": "/manus-storage/apps-apple-com-us-iphone-today_f995f966.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://apps.apple.com/us/iphone/today",
+      "imageUrl": "https://apps.apple.com//assets/images/share/app-store.png",
+      "alt": "Today for iPhone - App Store",
+      "fetchedAt": "2026-11-16T09:24:51Z",
+      "fromCampaignPage": false
+    },
+    "pretty-progress-countdown-bf-2026": {
+      "src": "/manus-storage/prettyprogress-app_9222f259.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://prettyprogress.app/",
+      "imageUrl": "https://prettyprogress.app/images/social/open-graph-image-countdown-generic.jpg",
+      "alt": "Pretty Progress preview with countdown widgets on an iPhone Home Screen and an App of the Day badge",
+      "fetchedAt": "2026-11-16T09:25:13Z",
+      "fromCampaignPage": false
+    },
+    "ktool-bf-2026": {
+      "src": "/manus-storage/ktool-io_ff600f08.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://ktool.io/",
+      "imageUrl": "https://ktool.io/images/ktool-og-2.jpg",
+      "alt": "KTool: Send web articles, newsletters and RSS feeds to your Kindle",
+      "fetchedAt": "2026-11-16T09:25:16Z",
+      "fromCampaignPage": false
+    },
+    "scanify-bf-2026": {
+      "src": "/manus-storage/scanify-to_645ef396.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://scanify.to/",
+      "imageUrl": "https://scanify.to/og-image.png?v=would-you-click-it",
+      "alt": "Scanify asks “Would you click it?” beside its URL, file, and IP scan options. Find out before you click.",
+      "fetchedAt": "2026-11-16T09:25:31Z",
+      "fromCampaignPage": false
+    },
+    "tangrid-bf-2026": {
+      "src": "/manus-storage/tangrid-app_77a14d80.webp",
+      "width": 1200,
+      "height": 675,
+      "pageUrl": "https://tangrid.app/",
+      "imageUrl": "https://tangrid.app/home/flow-demo-poster.jpg",
+      "alt": "Auto Flow splitting the screen as a new window opens",
+      "fetchedAt": "2026-11-16T09:25:38Z",
+      "fromCampaignPage": false
+    },
+    "crisp-bf-2026": {
+      "src": "/manus-storage/crispvideo-app_fa75c2f9.webp",
+      "width": 1200,
+      "height": 630,
+      "pageUrl": "https://crispvideo.app/",
+      "imageUrl": "https://crispvideo.app/og.png?v=20261102",
+      "alt": "",
+      "fetchedAt": "2026-11-16T09:25:41Z",
+      "fromCampaignPage": false
+    }
+  },
+  "failures": {
+    "target-black-friday-sale-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "target-beats-solo-4-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "target-jbl-charge-6-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "target-lego-darth-vader-75461-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "target-bambu-lab-a1-mini-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "target-epson-ecotank-et-2900-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "target-stanley-20oz-quencher-soft-orchid-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "target-hot-wheels-mega-loop-car-wash-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "target-barbie-nutcracker-clara-doll-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "target-tonies-bluey-three-pack-2026": [
+      "https://www.target.com/c/target-black-friday/-/N-5q0f2: HTTP Error 429: Unknown Error"
+    ],
+    "bestbuy-lenovo-yoga-7i-ultra-7-2026": [
+      "https://www.bestbuy.com/site/black-friday/black-friday-sale/pcmcat225600050002.c?id=pcmcat225600050002: HTTP Error 403: Forbidden"
+    ],
+    "bestbuy-bose-quietcomfort-ultra-earbuds-2026": [
+      "https://www.bestbuy.com/site/black-friday/black-friday-sale/pcmcat225600050002.c?id=pcmcat225600050002: HTTP Error 403: Forbidden"
+    ],
+    "bestbuy-msi-aegis-z2-gaming-desktop-2026": [
+      "https://www.bestbuy.com/site/black-friday/black-friday-sale/pcmcat225600050002.c?id=pcmcat225600050002: HTTP Error 403: Forbidden"
+    ],
+    "bestbuy-hp-victus-rtx-4050-laptop-2026": [
+      "https://www.bestbuy.com/site/black-friday/black-friday-sale/pcmcat225600050002.c?id=pcmcat225600050002: HTTP Error 403: Forbidden"
+    ],
+    "bestbuy-hp-17-inch-ryzen-5-laptop-2026": [
+      "https://www.bestbuy.com/site/black-friday/black-friday-sale/pcmcat225600050002.c?id=pcmcat225600050002: HTTP Error 403: Forbidden"
+    ],
+    "bestbuy-bambu-lab-p1s-combo-2026": [
+      "https://www.bestbuy.com/site/black-friday/black-friday-sale/pcmcat225600050002.c?id=pcmcat225600050002: HTTP Error 403: Forbidden"
+    ],
+    "costco-bose-solo-soundbar-2-2026": [
+      "https://www.costco.com/o/-/pre-thanksgiving-day: page declares no og:image/twitter:image"
+    ],
+    "costco-samsung-galaxy-buds4-pro-2026": [
+      "https://www.costco.com/o/-/pre-thanksgiving-day: page declares no og:image/twitter:image"
+    ],
+    "costco-shark-powerdetect-robot-vacuum-mop-2026": [
+      "https://www.costco.com/o/-/pre-thanksgiving-day: page declares no og:image/twitter:image"
+    ],
+    "costco-dyson-airwrap-id-bundle-2026": [
+      "https://www.costco.com/o/-/pre-thanksgiving-day: page declares no og:image/twitter:image"
+    ],
+    "costco-black-friday-holiday-savings-2026": [
+      "https://www.costco.com/o/-/holiday-savings/: page declares no og:image/twitter:image"
+    ],
+    "costco-ninja-luxe-autobarista-pro-2026": [
+      "https://www.costco.com/o/-/black-friday: page declares no og:image/twitter:image"
+    ],
+    "costco-bissell-powerclean-furguard-deluxe-2026": [
+      "https://www.costco.com/o/-/black-friday: page declares no og:image/twitter:image"
+    ],
+    "costco-dewalt-8-gallon-wet-dry-vacuum-2026": [
+      "https://www.costco.com/o/-/black-friday: page declares no og:image/twitter:image"
+    ],
+    "costco-tcl-65-qm6k-pro-tv-2026": [
+      "https://www.costco.com/o/-/black-friday: page declares no og:image/twitter:image"
+    ],
+    "costco-hisense-100-qd7-tv-2026": [
+      "https://www.costco.com/o/-/black-friday: page declares no og:image/twitter:image"
+    ],
+    "currys-black-friday-sale-2026": [
+      "https://www.currys.co.uk/black-friday.html: HTTP Error 403: Forbidden"
+    ],
+    "nordvpn-basic-black-friday-2026": [
+      "https://nordvpn.com/pricing/: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "nordvpn-complete-black-friday-2026": [
+      "https://nordvpn.com/pricing/: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "nordvpn-prime-black-friday-2026": [
+      "https://nordvpn.com/pricing/: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "currys-revlon-one-step-volumiser-2026": [
+      "https://www.currys.co.uk/products/revlon-onestep-volumiser-hot-air-styler-with-unique-one-hair-treatment-black-10309777.html: HTTP Error 403: Forbidden"
+    ],
+    "currys-garmin-venu-4-41mm-2026": [
+      "https://www.currys.co.uk/products/garmin-venu-4-smart-watch-lunar-gold-with-bone-silicone-band-41-mm-10291065.html: HTTP Error 403: Forbidden"
+    ],
+    "currys-samsung-galaxy-s26-256gb-2026": [
+      "https://www.currys.co.uk/products/samsung-galaxy-s26-256-gb-sky-blue-10299482.html: HTTP Error 403: Forbidden"
+    ],
+    "currys-canon-powershot-v10-2026": [
+      "https://www.currys.co.uk/products/canon-powershot-v10-compact-vlogging-video-camera-black-10250401.html: HTTP Error 403: Forbidden"
+    ],
+    "currys-google-pixel-10a-128gb-2026": [
+      "https://www.currys.co.uk/products/google-pixel-10a-128-gb-obsidian-10298410.html: HTTP Error 403: Forbidden"
+    ],
+    "currys-jbl-tune-780nc-2026": [
+      "https://www.currys.co.uk/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "currys-oral-b-io2-travel-case-2026": [
+      "https://www.currys.co.uk/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "currys-tcl-a400u-55-inch-tv-2026": [
+      "https://www.currys.co.uk/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "currys-lenovo-yoga-slim-7-2026": [
+      "https://www.currys.co.uk/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-black-friday-sale-2026": [
+      "https://www.mediamarkt.de/de/campaign/blackfriday: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-cosori-turbo-tower-pro-smart-2026": [
+      "https://www.mediamarkt.de/de/campaign/blackfriday: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-lg-oled65c67la-c6-tv-2026": [
+      "https://www.mediamarkt.de/de/campaign/blackfriday: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-aeg-tr7t5e685-dryer-2026": [
+      "https://www.mediamarkt.de/de/campaign/blackfriday: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-roborock-saros-20x-2026": [
+      "https://www.mediamarkt.de/de/campaign/blackfriday: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-delonghi-ecam-356-57-b-2026": [
+      "https://www.mediamarkt.de/de/campaign/blackfriday: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-apple-ipad-11th-generation-128gb-2026": [
+      "https://www.mediamarkt.de/de/campaign/blackfriday: HTTP Error 403: Forbidden"
+    ],
+    "argos-black-friday-sale-2026": [
+      "https://www.argos.co.uk/events/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "argos-ghd-platinum-plus-bundle-2026": [
+      "https://www.argos.co.uk/events/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "argos-google-pixel-10-128gb-2026": [
+      "https://www.argos.co.uk/events/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "argos-panasonic-airfry-combo-microwave-2026": [
+      "https://www.argos.co.uk/events/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "argos-kindle-2024-16gb-2026": [
+      "https://www.argos.co.uk/events/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "argos-skullcandy-crusher-1080-anc-2026": [
+      "https://www.argos.co.uk/events/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "argos-hp-15-fc0079na-laptop-2026": [
+      "https://www.argos.co.uk/events/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-philips-32pqs6901-12-tv-2026": [
+      "https://www.mediamarkt.de/de/product/_philips-ambilight-tv-32pqs690112-qled-tv-flat-32-zoll-80-cm-full-hd-smart-tv-3047596.html: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-delonghi-magnifica-evo-next-2026": [
+      "https://www.mediamarkt.de/de/product/_delonghi-magnifica-evo-next-ecam31080sb-kaffeevollautomat-silberschwarz-2941511.html: HTTP Error 403: Forbidden"
+    ],
+    "mediamarkt-oral-b-io9-gift-edition-2026": [
+      "https://www.mediamarkt.de/de/product/_oral-b-io-series-9-black-onyx-4-aufsteckbursten-magnetladegerat-lade-reiseetui-burstenkopfhalter-elektrische-zahnburste-schwarz-reinigungstechnologie-mikrovibrationen-3063271.html: HTTP Error 403: Forbidden"
+    ],
+    "fnac-black-friday-sale-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "fnac-samsung-odyssey-g5-monitor-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "fnac-hisense-c2-ultra-projector-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "fnac-google-pixel-11-jbl-bundle-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "fnac-lg-75qned87-tv-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "fnac-sony-wh1000xm6-headphones-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "fnac-moulinex-ever-fry-airfryer-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "fnac-canon-eos-rp-camera-bundle-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "fnac-dyson-v15-detect-absolute-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "fnac-nintendo-switch-2-mario-kart-bundle-2026": [
+      "https://www.fnac.com/black-friday: HTTP Error 403: Forbidden"
+    ],
+    "playstation-astro-bot-us-2026": [
+      "https://store.playstation.com/en-us/pages/BlackFriday: page declares no og:image/twitter:image"
+    ],
+    "playstation-baldurs-gate-3-deluxe-us-2026": [
+      "https://store.playstation.com/en-us/pages/BlackFriday: page declares no og:image/twitter:image"
+    ],
+    "playstation-silent-hill-2-uk-2026": [
+      "https://store.playstation.com/en-gb/pages/BlackFriday: page declares no og:image/twitter:image"
+    ],
+    "playstation-cyberpunk-2077-ultimate-uk-2026": [
+      "https://store.playstation.com/en-gb/pages/BlackFriday: page declares no og:image/twitter:image"
+    ],
+    "playstation-final-fantasy-vii-remake-uk-2026": [
+      "https://store.playstation.com/en-gb/pages/BlackFriday: page declares no og:image/twitter:image"
+    ],
+    "playstation-wolverine-deluxe-us-2026": [
+      "https://store.playstation.com/en-us/product/UP9000-PPSA03671_00-WOLVERINEDELUXE0: page declares no og:image/twitter:image"
+    ],
+    "playstation-007-first-light-eu-2026": [
+      "https://store.playstation.com/fr-fr/pages/BlackFriday: page declares no og:image/twitter:image"
+    ],
+    "playstation-ea-sports-fc-27-eu-2026": [
+      "https://store.playstation.com/fr-fr/pages/BlackFriday: page declares no og:image/twitter:image"
+    ],
+    "playstation-forza-horizon-5-eu-2026": [
+      "https://store.playstation.com/fr-fr/pages/BlackFriday: page declares no og:image/twitter:image"
+    ],
+    "surfshark-black-friday-sale-2026": [
+      "https://surfshark.com/black-friday: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "surfshark-starter-24-months-2026": [
+      "https://surfshark.com/pricing: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "surfshark-one-24-months-2026": [
+      "https://surfshark.com/pricing: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "surfshark-one-plus-24-months-2026": [
+      "https://surfshark.com/pricing: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "surfshark-starter-12-months-2026": [
+      "https://surfshark.com/pricing: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "surfshark-one-12-months-2026": [
+      "https://surfshark.com/pricing: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "surfshark-one-plus-12-months-2026": [
+      "https://surfshark.com/pricing: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "expressvpn-black-friday-early-access-2026": [
+      "https://www.expressvpn.com/: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "babbel-black-friday-early-access-2026": [
+      "https://my.babbel.com/en/prices: page declares no og:image/twitter:image"
+    ],
+    "babbel-all-languages-12-month-plan-2026": [
+      "https://my.babbel.com/en/prices: page declares no og:image/twitter:image"
+    ],
+    "babbel-france-lifetime-plan-2026": [
+      "https://fr.babbel.com/pages/fr-fr/sitewide-promo: page declares no og:image/twitter:image"
+    ],
+    "typingmind-bf-2026": [
+      "https://www.typingmind.com/: cannot identify image file <_io.BytesIO object at 0x7f3301640540>"
+    ],
+    "dropdmg-bf-2026": [
+      "https://c-command.com/store/sale: page declares no og:image/twitter:image"
+    ],
+    "eaglefiler-bf-2026": [
+      "https://c-command.com/store/sale: page declares no og:image/twitter:image"
+    ],
+    "spamsieve-bf-2026": [
+      "https://c-command.com/store/sale: page declares no og:image/twitter:image"
+    ],
+    "nextmerce-bf-2026": [
+      "https://nextmerce.com/pricing: page declares no og:image/twitter:image"
+    ],
+    "stratos-bf-2026": [
+      "https://stratosapp.dev/buy/: cannot identify image file <_io.BytesIO object at 0x7f33015f7b00>"
+    ],
+    "imageframer-bf-2026": [
+      "https://imageframer.net/: image too small 256x256"
+    ],
+    "expressvpn-basic-28-months-2026": [
+      "https://www.expressvpn.com/order: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "expressvpn-advanced-28-months-2026": [
+      "https://www.expressvpn.com/order: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "expressvpn-express-pro-28-months-2026": [
+      "https://www.expressvpn.com/order: <urlopen error _ssl.c:983: The handshake operation timed out>"
+    ],
+    "bindrik-bf-2026": [
+      "https://bindrik.com/en: page declares no og:image/twitter:image"
+    ],
+    "daily-time-tracking-bf-2026": [
+      "https://dailytimetracking.com/: cover is not HTTPS"
+    ],
+    "cloister-ink-bf-2026": [
+      "https://cloisterink.com/: page declares no og:image/twitter:image"
+    ],
+    "infinidesk-bf-2026": [
+      "https://infinidesk.app/: page declares no og:image/twitter:image"
+    ],
+    "pastepal-bf-2026": [
+      "https://indiegoodies.com/pastepal: HTTP Error 404: Not Found"
+    ],
+    "okaytab-bf-2026": [
+      "https://okaytab.app/: HTTP Error 404: Not Found"
+    ],
+    "portdroid-bf-2026": [
+      "https://portdroid.net/sale: page declares no og:image/twitter:image"
+    ],
+    "simpleumsafe-bf-2026": [
+      "https://simpleum.com/en/: HTTP Error 404: Not Found"
+    ],
+    "outpublished-bf-2026": [
+      "https://outpublished.com/black-friday: page declares no og:image/twitter:image"
+    ],
+    "almighty-bf-2026": [
+      "https://indiegoodies.com/almighty: HTTP Error 404: Not Found"
+    ],
+    "snaptidy-photo-swipe-and-delete-bf-2026": [
+      "https://snaptidyapp.github.io/snaptidy-site/blackfriday/: page declares no og:image/twitter:image"
+    ],
+    "uprankly-link-builder-bf-2026": [
+      "https://www.uprankly.com/link-builder: page declares no og:image/twitter:image"
+    ],
+    "opticlear-bf-2026": [
+      "https://opticlear.app/: image too small 128x128"
+    ],
+    "wins-bf-2026": [
+      "https://wins.cool/: HTTP Error 404: Not Found"
+    ]
+  }
+}

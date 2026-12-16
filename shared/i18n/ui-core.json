@@ -1,0 +1,74 @@
+{
+  "core.category.AI & Creative": {
+    "zh": "AI 与创意",
+    "en": "AI & Creative"
+  },
+  "core.category.Developer": {
+    "zh": "开发工具",
+    "en": "Developer"
+  },
+  "core.category.Electronics": {
+    "zh": "电子与购物",
+    "en": "Electronics"
+  },
+  "core.category.Productivity": {
+    "zh": "效率工具",
+    "en": "Productivity"
+  },
+  "core.category.Security": {
+    "zh": "安全与隐私",
+    "en": "Security"
+  },
+  "core.error.generic": {
+    "zh": "操作未完成，请稍后重试。",
+    "en": "Something went wrong. Please try again."
+  },
+  "core.error.storage": {
+    "zh": "浏览器存储不可用。请允许本地存储，以保存私人追踪和关键词；公开浏览不受影响。",
+    "en": "Browser storage is unavailable. Enable local storage to save private watchlists and searches. Public browsing still works."
+  },
+  "core.error.network": {
+    "zh": "暂时无法连接优惠地图，请检查网络后重试。",
+    "en": "We couldn’t reach Deal Atlas. Check your connection and try again."
+  },
+  "core.error.response": {
+    "zh": "服务器响应暂时无法读取，请稍后重试。",
+    "en": "The server returned an unreadable response. Please try again."
+  },
+  "core.error.view": {
+    "zh": "这个页面暂时无法显示。",
+    "en": "An unexpected error occurred."
+  },
+  "core.error.recover": {
+    "zh": "请重新加载后再试；我们尚未确认你刚才的操作是否成功。",
+    "en": "This view could not be displayed. Reload the page to try again. No successful completion of your last action is being claimed."
+  },
+  "core.error.reload": {
+    "zh": "重新加载",
+    "en": "Reload Page"
+  },
+  "core.loading.view": {
+    "zh": "正在打开页面…",
+    "en": "Opening your next view…"
+  },
+  "core.category.Business & Marketing": {
+    "zh": "营销与商业",
+    "en": "Business & Marketing"
+  },
+  "core.category.Learning": {
+    "zh": "学习与教育",
+    "en": "Learning"
+  },
+  "core.category.Lifestyle": {
+    "zh": "生活与健康",
+    "en": "Lifestyle"
+  },
+  "core.category.Retail & Home": {
+    "zh": "零售与家居",
+    "en": "Retail & Home"
+  },
+  "core.category.Gaming": {
+    "zh": "游戏",
+    "en": "Gaming"
+  }
+}

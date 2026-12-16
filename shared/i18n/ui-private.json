@@ -1,0 +1,1118 @@
+{
+  "private.watchlist.exported": {
+    "zh": "已导出追踪清单 JSON。",
+    "en": "Watchlist JSON exported."
+  },
+  "private.watchlist.exportSafe": {
+    "zh": "导出文件不包含浏览器私人访问密钥。",
+    "en": "Your private browser credential is not included."
+  },
+  "private.watchlist.exportError": {
+    "zh": "无法创建导出文件，请重试。",
+    "en": "Couldn’t create the export. Please try again."
+  },
+  "private.watchlist.metaTitle": {
+    "zh": "私人追踪清单",
+    "en": "Your watchlist"
+  },
+  "private.watchlist.metaDescription": {
+    "zh": "私下保存目录优惠、Amazon 和 Shopify 链接，设定目标价并手动记录所见价格。外部商品不会被自动监控。",
+    "en": "Privately save catalog offers or Amazon and Shopify URLs, set target prices and record user-reported observations. External products are not automatically monitored."
+  },
+  "private.watchlist.eyebrow": {
+    "zh": "你的私人备选清单",
+    "en": "YOUR PRIVATE SHORTLIST"
+  },
+  "private.watchlist.title": {
+    "zh": "把值得关注的，留在手边。",
+    "en": "Keep the good ones close."
+  },
+  "private.watchlist.intro": {
+    "zh": "收藏优惠，设定目标，留下有用的记录。",
+    "en": "Save an offer. Set your target. Keep a useful record."
+  },
+  "private.watchlist.boundary": {
+    "zh": "无需账户、不发邮件，也不假装有实时监控。",
+    "en": "No account, no email, and no pretend live monitoring."
+  },
+  "private.watchlist.browserPrivacy": {
+    "zh": "仅凭此浏览器访问。清除浏览器存储后将失去这些记录的访问权限。",
+    "en": "Private to this browser. Clearing browser storage loses access to these records."
+  },
+  "private.watchlist.howItWorks": {
+    "zh": "了解访问方式",
+    "en": "How it works"
+  },
+  "private.watchlist.export": {
+    "zh": "导出 JSON",
+    "en": "Export JSON"
+  },
+  "private.watchlist.recordsEyebrow": {
+    "zh": "你的观察笔记",
+    "en": "YOUR FIELD NOTES"
+  },
+  "private.watchlist.myWatchlist": {
+    "zh": "我的追踪清单",
+    "en": "My watchlist"
+  },
+  "private.watchlist.targetNote": {
+    "zh": "目标价是记录，不是警报订阅。",
+    "en": "Targets are notes, not alert subscriptions."
+  },
+  "private.watchlist.loading": {
+    "zh": "正在载入私人追踪清单…",
+    "en": "Loading your private watchlist…"
+  },
+  "private.watchlist.emptyTitle": {
+    "zh": "为下一个好发现，留个位置。",
+    "en": "A little space for your next good find."
+  },
+  "private.watchlist.browse": {
+    "zh": "浏览优惠目录",
+    "en": "Browse the directory"
+  },
+  "private.watchlist.emptyAdd": {
+    "zh": "在上方添加目录优惠或外部商家链接。",
+    "en": "Add a catalog offer or an external merchant URL above."
+  },
+  "private.watchlist.emptyRecords": {
+    "zh": "目标价和观察记录会一起保存在这里。",
+    "en": "Your targets and observations will stay together here."
+  },
+  "private.watchlist.sharedWorkspace": {
+    "zh": "中英文共用此浏览器的同一个匿名工作区；切换语言不会创建新账户。",
+    "en": "Chinese and English share this browser’s anonymous workspace; switching languages does not create a new account."
+  },
+  "private.feedback.correctionPrompt": {
+    "zh": "发现需要重新核实的地方？",
+    "en": "Spotted something that needs a second look?"
+  },
+  "private.feedback.generalPrompt": {
+    "zh": "推荐来源或留下反馈",
+    "en": "Suggest a source or leave feedback"
+  },
+  "private.feedback.open": {
+    "zh": "告诉我们 +",
+    "en": "Let us know +"
+  },
+  "private.feedback.saved": {
+    "zh": "已保存至审核队列。",
+    "en": "Saved to the review queue."
+  },
+  "private.feedback.reference": {
+    "zh": "参考编号：{id}。这里只保存反馈，不会发送邮件，也不保证回复。",
+    "en": "Reference: {id}. This saves feedback; it does not send an email or guarantee a reply."
+  },
+  "private.feedback.another": {
+    "zh": "再写一条",
+    "en": "Send another note"
+  },
+  "private.feedback.kind": {
+    "zh": "反馈类型",
+    "en": "Feedback type"
+  },
+  "private.feedback.correction": {
+    "zh": "纠错",
+    "en": "Correction"
+  },
+  "private.feedback.suggestion": {
+    "zh": "建议",
+    "en": "Suggestion"
+  },
+  "private.feedback.note": {
+    "zh": "反馈内容",
+    "en": "Your note"
+  },
+  "private.feedback.notePlaceholder": {
+    "zh": "请说明哪里发生了变化，方便的话附上来源。",
+    "en": "Tell us what changed, and include a source if you can."
+  },
+  "private.feedback.email": {
+    "zh": "邮箱（可选）",
+    "en": "Email (optional)"
+  },
+  "private.feedback.emailPlaceholder": {
+    "zh": "仅在你愿意提供时填写",
+    "en": "Only if you want to include it"
+  },
+  "private.feedback.safety": {
+    "zh": "仅保存供审核，不发送邮件。请勿填写敏感信息。",
+    "en": "Saved for review, not sent as an email. Please don’t include sensitive information."
+  },
+  "private.common.saving": {
+    "zh": "正在保存…",
+    "en": "Saving…"
+  },
+  "private.feedback.submit": {
+    "zh": "提交至审核队列",
+    "en": "Submit to review queue"
+  },
+  "private.add.targetInvalid": {
+    "zh": "目标价须在 0 到 1,000,000,000 之间。",
+    "en": "Target price must be between 0 and 1,000,000,000."
+  },
+  "private.add.selectFirst": {
+    "zh": "请先选择一条目录优惠。",
+    "en": "Select a catalog offer first."
+  },
+  "private.add.urlInvalid": {
+    "zh": "请输入完整的 HTTP 或 HTTPS 商家链接。",
+    "en": "Enter a complete HTTP or HTTPS merchant URL."
+  },
+  "private.add.added": {
+    "zh": "已添加至追踪清单。",
+    "en": "Added to your watchlist."
+  },
+  "private.add.savedManual": {
+    "zh": "已保存为手动记录，不会自动监控。",
+    "en": "Saved as a manual record. Not automatically monitored."
+  },
+  "private.add.savedCatalog": {
+    "zh": "跟随已发布的目录证据，不是商家实时价格。",
+    "en": "Follows published catalog evidence, not merchant-side live prices."
+  },
+  "private.add.eyebrow": {
+    "zh": "把备选集中在一处",
+    "en": "ONE PLACE FOR YOUR SHORTLIST"
+  },
+  "private.add.title": {
+    "zh": "添加值得关注的优惠。",
+    "en": "Add something worth watching."
+  },
+  "private.add.sourceAria": {
+    "zh": "选择追踪来源",
+    "en": "Choose tracking source"
+  },
+  "private.add.fromCatalog": {
+    "zh": "从目录选择",
+    "en": "From the directory"
+  },
+  "private.add.fromUrl": {
+    "zh": "商家链接",
+    "en": "Merchant URL"
+  },
+  "private.add.offer": {
+    "zh": "目录优惠",
+    "en": "Catalog offer"
+  },
+  "private.add.loading": {
+    "zh": "正在载入目录…",
+    "en": "Loading catalog…"
+  },
+  "private.add.chooseOffer": {
+    "zh": "选择一条优惠",
+    "en": "Choose an offer"
+  },
+  "private.add.url": {
+    "zh": "商家或商品链接",
+    "en": "Merchant or product URL"
+  },
+  "private.add.urlPlaceholder": {
+    "zh": "https://www.amazon.com/dp/… 或 your-store.myshopify.com/…",
+    "en": "https://www.amazon.com/dp/… or your-store.myshopify.com/…"
+  },
+  "private.add.provider": {
+    "zh": "来源类型",
+    "en": "Source type"
+  },
+  "private.add.shopify": {
+    "zh": "Shopify 店铺",
+    "en": "Shopify store"
+  },
+  "private.add.other": {
+    "zh": "其他商家",
+    "en": "Other merchant"
+  },
+  "private.add.label": {
+    "zh": "自定义标签（可选）",
+    "en": "Your label (optional)"
+  },
+  "private.add.labelPlaceholder": {
+    "zh": "写一个你容易识别的名称",
+    "en": "Something you’ll recognize"
+  },
+  "private.add.target": {
+    "zh": "目标价（可选）",
+    "en": "Target price (optional)"
+  },
+  "private.add.targetPlaceholder": {
+    "zh": "例如 49.00",
+    "en": "e.g. 49.00"
+  },
+  "private.add.currency": {
+    "zh": "目标币种",
+    "en": "Target currency"
+  },
+  "private.add.catalogBoundary": {
+    "zh": "目录检查只读取最新发布的证据，不会重新访问商家，也不会发送警报或邮件。",
+    "en": "Catalog checks read our latest published evidence. They do not revisit the merchant or send alerts or emails."
+  },
+  "private.add.manualBoundary": {
+    "zh": "仅保存为手动记录。外部链接不会被自动监控，也不会触发警报或邮件。",
+    "en": "Saved as manual only. External URLs are not automatically monitored and do not trigger alerts or emails."
+  },
+  "private.add.authorizationBoundary": {
+    "zh": "自动取价需要服务商授权接入。现在只保存链接，不会自动监控、发送警报或邮件；你可以手动添加观察记录。",
+    "en": "Automatic price retrieval requires authorized provider access. Saved now, but not automatically monitored; no alerts or emails are sent. You can add manual observations."
+  },
+  "private.add.adding": {
+    "zh": "正在添加…",
+    "en": "Adding…"
+  },
+  "private.add.submit": {
+    "zh": "添加至追踪清单",
+    "en": "Add to watchlist"
+  },
+  "private.privacy.metaTitle": {
+    "zh": "隐私与访问",
+    "en": "Your privacy"
+  },
+  "private.privacy.metaDescription": {
+    "zh": "了解匿名浏览器工作区、私人追踪清单、已存搜索、访问密钥和 JSON 导出，以及仅依靠浏览器访问的限制。",
+    "en": "Understand anonymous browser-scoped watchlists, saved searches, private keys, JSON exports and the limitations of browser-only access."
+  },
+  "private.privacy.eyebrow": {
+    "zh": "尽量少留数据足迹",
+    "en": "A SMALLER DATA FOOTPRINT"
+  },
+  "private.privacy.title": {
+    "zh": "一个浏览器，不是一份用户档案。",
+    "en": "A browser. Not a profile."
+  },
+  "private.privacy.introPublic": {
+    "zh": "无需注册，即可浏览所有公开条目。",
+    "en": "You can explore every public listing without signing up."
+  },
+  "private.privacy.introPrivate": {
+    "zh": "私人笔记通过匿名浏览器密钥访问，不依赖邮箱。",
+    "en": "Private notes work with an anonymous browser key, not an email address."
+  },
+  "private.privacy.noAccount": {
+    "zh": "无需账户。",
+    "en": "No account needed."
+  },
+  "private.privacy.noEmail": {
+    "zh": "浏览目录、保存搜索和维护追踪清单都不需要邮箱。",
+    "en": "No email is required for browsing, saving searches, or keeping your watchlist."
+  },
+  "private.privacy.accessEyebrow": {
+    "zh": "此浏览器就是你的访问凭证",
+    "en": "YOUR BROWSER IS YOUR ACCESS"
+  },
+  "private.privacy.publicTitle": {
+    "zh": "公开浏览不需要私人凭证。",
+    "en": "Public browsing stays public."
+  },
+  "private.privacy.publicBody": {
+    "zh": "浏览目录、优惠证据、对比页、核验日志和方法说明，无需私人凭证或登录。你不必注册账户，也不必使用可选的私人功能。",
+    "en": "The directory, offer evidence, comparison pages, verification log and methodology don’t require a private credential or login. You do not need to use an account or the optional private features."
+  },
+  "private.privacy.keyTitle": {
+    "zh": "私人记录如何关联。",
+    "en": "How private records are associated."
+  },
+  "private.privacy.keyGeneration": {
+    "zh": "首次使用私人功能时，浏览器会通过密码学安全随机数生成器创建一个随机的 32 字节密钥。它以 atlas-visitor-key 存在本地存储中，仅通过 X-Atlas-Key 请求头发送至本站私人 API，不会放入网址或发送给商家。",
+    "en": "The first time you use a private feature, your browser generates a random 32-byte key with its cryptographic random generator. It is stored in local storage as atlas-visitor-key and sent only to this site’s private API in the X-Atlas-Key header — never in a URL or to a merchant."
+  },
+  "private.privacy.keyScope": {
+    "zh": "服务器以此密钥区分你的已存搜索、追踪记录和观察记录。随机密钥提供匿名访问，不是用户账户，也不是可靠的多设备身份验证。持有密钥或能使用此浏览器的人可能访问这些记录；请勿分享密钥，也不要在这里保存敏感信息。",
+    "en": "The server uses that key to scope your saved searches, tracking records and observations. A random key is anonymous access, not a user account or strong multi-device authentication. Anyone with the key or access to this browser could access these records, so don’t share it or store sensitive information here."
+  },
+  "private.privacy.sharedWorkspace": {
+    "zh": "中英文页面共用此浏览器的同一个匿名密钥、追踪清单和已存搜索。语言只是显示设置；切换语言不会创建账户或复制私人工作区。",
+    "en": "Chinese and English pages share this browser’s anonymous key, watchlist and saved searches. Language is a display setting; switching it does not create an account or duplicate your private workspace."
+  },
+  "private.privacy.limitsTitle": {
+    "zh": "仅靠浏览器访问，有其限制。",
+    "en": "Browser access has limits."
+  },
+  "private.privacy.limitsBody": {
+    "zh": "记录由应用保存，不是仅保留在当前页面组件中，但访问依赖此浏览器的本地密钥。换用浏览器、无痕会话、清除或禁用存储，或站点来源发生变化，都可能导致密钥不可用。不提供邮箱找回或自动跨设备同步。",
+    "en": "Records are stored by the application, not merely held in a page component. But access depends on this browser’s local key. A different browser, incognito session, cleared storage, blocked storage, or a changed site origin may not have it. There is no email-based recovery or automatic cross-device synchronization."
+  },
+  "private.privacy.blockedStorage": {
+    "zh": "即使本地存储被禁用，公开页面仍可浏览。私人操作会显示错误，而不是假装已保存。",
+    "en": "If local storage is blocked, public pages still work. Private actions show an error rather than silently pretending to save."
+  },
+  "private.privacy.exportTitle": {
+    "zh": "导出和删除笔记。",
+    "en": "Export and delete your notes."
+  },
+  "private.privacy.exportBody": {
+    "zh": "追踪清单中的“导出 JSON”可生成可读的记录与观察备份，且明确不包含浏览器私人密钥。它只是数据快照，不是访问恢复文件；此界面不承诺凭它恢复服务器记录的访问归属。",
+    "en": "Your watchlist has an “Export JSON” action for a readable backup of your records and observations. The export deliberately excludes the private browser key. It is a data snapshot, not an access-recovery file; this interface does not promise to restore server ownership from it."
+  },
+  "private.privacy.deleteBody": {
+    "zh": "可在追踪清单中删除单条追踪及其全部观察记录，在搜索页删除已存搜索。仅清除浏览器存储会丢失访问密钥，并不等于要求删除服务器记录。清除前请导出需要保留的数据。",
+    "en": "Delete individual tracking records and observations together from the watchlist, and delete saved searches from the search page. Clearing browser storage alone loses your access key; it is not a request to delete server records. Export what you need before clearing storage."
+  },
+  "private.privacy.manageTracks": {
+    "zh": "管理追踪清单",
+    "en": "Manage watchlist"
+  },
+  "private.privacy.manageSearches": {
+    "zh": "管理已存搜索",
+    "en": "Manage saved searches"
+  },
+  "private.privacy.externalTitle": {
+    "zh": "外部网站与数据。",
+    "en": "External sites and data."
+  },
+  "private.privacy.externalBody": {
+    "zh": "官方来源链接会在新标签页打开商家或服务商网站，不会共享浏览器私人密钥。外部网站适用各自政策。本界面会从 Google Fonts 请求字体；这些请求适用 Google 政策，并可能传递 IP 地址等常规网络信息。",
+    "en": "Official-source links open merchant or provider websites in a new tab without sharing the private browser key. Those sites have their own policies. The interface requests typefaces from Google Fonts; font requests are subject to Google’s policies and may reveal standard network information such as an IP address."
+  },
+  "private.privacy.authorization": {
+    "zh": "已保存的 Amazon、Shopify 或其他外部链接不会被自动监控。自动获取数据需要实际授权和相应接入实现，保存链接不代表获得授权。不会自动发送价格警报或邮件。",
+    "en": "Saved Amazon, Shopify or other external URLs are not automatically monitored. An authorized data integration needs its own actual permission and implementation; a saved URL is not that permission. No automatic price alerts or emails are sent."
+  },
+  "private.privacy.feedbackTitle": {
+    "zh": "反馈进入审核队列。",
+    "en": "Feedback is a review queue."
+  },
+  "private.privacy.feedbackBody": {
+    "zh": "纠错和建议会被保存供审核。邮箱为选填项，仅在你主动填写时保存。表单不会发送邮件，也不承诺回复。请勿提供支付信息、密码或其他敏感信息。",
+    "en": "Corrections and suggestions are stored for review. An email address is optional and is only included if you enter it. The form does not send an email or promise a reply. Don’t include payment details, passwords or other sensitive information."
+  },
+  "private.method.metaTitle": {
+    "zh": "来源与方法",
+    "en": "Sources & methodology"
+  },
+  "private.method.metaDescription": {
+    "zh": "了解 Deal Atlas 如何区分有证据支持的优惠、未确认关注项、手动观察、目录检查和授权数据访问。",
+    "en": "How Deal Atlas distinguishes verified offers, unconfirmed watches, manual observations, catalog checks and authorized data access."
+  },
+  "private.method.eyebrow": {
+    "zh": "这份地图如何绘成",
+    "en": "HOW THE ATLAS IS DRAWN"
+  },
+  "private.method.title": {
+    "zh": "把依据说清楚。",
+    "en": "Show your working."
+  },
+  "private.method.intro": {
+    "zh": "优惠目录应该帮助你判断，而不是替你做决定。",
+    "en": "A deal directory should help you make a decision, not make one for you."
+  },
+  "private.method.introBoundary": {
+    "zh": "以下是我们记录和比较的内容，以及不会假装知道的事。",
+    "en": "Here’s what we record, what we compare, and what we won’t pretend to know."
+  },
+  "private.method.evidenceEyebrow": {
+    "zh": "01 / 原始证据",
+    "en": "01 / ORIGINAL EVIDENCE"
+  },
+  "private.method.evidenceTitle": {
+    "zh": "让来源触手可及。",
+    "en": "Keep the source close."
+  },
+  "private.method.evidenceBody": {
+    "zh": "条目链接至商家官方优惠、条款，或明确标注的历史来源。来源核验时间表示何时记录证据，并不代表有人在那时以该价格成交。最终以商家结账页面为准。",
+    "en": "Listings link to the merchant’s official offer, terms, or a specifically identified historical source. A source-check time tells you when evidence was recorded, not when someone last bought at that price. The merchant’s checkout is authoritative."
+  },
+  "private.method.unknownEyebrow": {
+    "zh": "02 / 不擅自填空",
+    "en": "02 / NO FILLED-IN BLANKS"
+  },
+  "private.method.unknownTitle": {
+    "zh": "未知，就明确写未知。",
+    "en": "Unknown means unknown."
+  },
+  "private.method.unknownBody": {
+    "zh": "我们不编造价格、节省金额、热度或历史趋势。结束日期未知，就不显示倒计时。商家往年反复举办促销，不等于今年黑五条款已经确认。首次收录也不等于价格变化。",
+    "en": "We don’t invent prices, savings, popularity or historical trends. An unknown end date has no countdown. A recurring merchant promotion is not confirmation of this year’s Black Friday terms. First inclusion is not a price change."
+  },
+  "private.method.contextEyebrow": {
+    "zh": "03 / 价格离不开条件",
+    "en": "03 / CONTEXT IS PART OF PRICE"
+  },
+  "private.method.contextTitle": {
+    "zh": "在相同口径下比较。",
+    "en": "Compare like with like."
+  },
+  "private.method.contextBody": {
+    "zh": "套餐、计费周期、地区、税费、适用资格和续费条款，都应与标价一起呈现。可选的汇率换算只是注明日期的参考计算，不是商家本地报价，也不代表全球最低价。",
+    "en": "Plan, billing period, region, taxes, customer eligibility and renewal belong next to the headline. Currency conversion is optional, dated reference arithmetic — not a local merchant quote or a claim of the world’s lowest price."
+  },
+  "private.method.capabilityEyebrow": {
+    "zh": "04 / 如实说明能力",
+    "en": "04 / HONEST CAPABILITIES"
+  },
+  "private.method.capabilityTitle": {
+    "zh": "保存链接，不等于正在监控。",
+    "en": "A saved link isn’t a monitor."
+  },
+  "private.method.capabilityBody": {
+    "zh": "目录追踪只读取最新发布的 Deal Atlas 数据。Amazon 和 Shopify 外部记录必须取得服务商授权并完成接入后，才能提供自动取价。其他外部链接只是手动记录。目前没有外部自动监控、自动价格警报或邮件发送。",
+    "en": "Catalog follows read the latest published Deal Atlas data. External Amazon and Shopify records need authorized provider access and an implemented integration before automatic price retrieval can be offered. Other external links are manual records. No external automatic monitoring, automatic price alerts or emails are running."
+  },
+  "private.method.labelsEyebrow": {
+    "zh": "统一标签含义",
+    "en": "A SHARED VOCABULARY"
+  },
+  "private.method.labelsTitle": {
+    "zh": "这些标签代表什么。",
+    "en": "What the labels mean."
+  },
+  "private.method.live": {
+    "zh": "已有记录证据支持优惠当前有效，但仍受所列条件和商家实际供应情况约束。",
+    "en": "Recorded evidence supports a currently active offer, subject to its stated conditions and merchant availability."
+  },
+  "private.method.upcoming": {
+    "zh": "优惠或活动已公布未来的时间窗口，但不一定已可领取或使用。",
+    "en": "An offer or event has an announced future window. It is not necessarily redeemable yet."
+  },
+  "private.method.unconfirmed": {
+    "zh": "仅表示值得关注的品牌或来源，不宣称当前促销已确认。默认的“有效和即将开始”结果不包含这些条目。",
+    "en": "A brand or source to watch. No confirmed current promotion is claimed. It is excluded from the default live-and-upcoming results."
+  },
+  "private.method.expired": {
+    "zh": "已归档的优惠，或记录中的适用时间已过。我们不会将它呈现为当前可购买的折扣。",
+    "en": "An archived offer or a recorded window that has passed. We do not present it as a currently purchasable discount."
+  },
+  "private.method.permissionsEyebrow": {
+    "zh": "以实际权限为准",
+    "en": "ACCESS, NOT ASPIRATION"
+  },
+  "private.method.permissionsTitle": {
+    "zh": "数据来源能力。",
+    "en": "Source capabilities."
+  },
+  "private.method.permissionsBody": {
+    "zh": "这些状态由应用返回，不是对未来接入功能的承诺。",
+    "en": "These statuses are returned by the application, not a promise of future integrations."
+  },
+  "private.method.permissionsLoading": {
+    "zh": "正在载入当前数据来源权限…",
+    "en": "Loading current source permissions…"
+  },
+  "private.method.providerDocs": {
+    "zh": "服务商文档",
+    "en": "Provider documentation"
+  },
+  "private.method.noCapabilities": {
+    "zh": "尚未发布服务商能力记录，不代表已经具备自动访问权限。",
+    "en": "No provider capability records have been published. No automatic access is implied."
+  },
+  "private.method.timestampsEyebrow": {
+    "zh": "四种不同的时间",
+    "en": "FOUR DIFFERENT CLOCKS"
+  },
+  "private.method.timestampsTitle": {
+    "zh": "先看懂时间戳。",
+    "en": "Know the timestamp."
+  },
+  "private.method.publicationTitle": {
+    "zh": "目录发布时间",
+    "en": "Catalog publication"
+  },
+  "private.method.publicationBody": {
+    "zh": "目录核验日期和版本标识当前提供的证据集合。发布或构建网站，本身并不代表重新核验了所有商家价格。",
+    "en": "The catalog checked date and version identify the evidence set currently served. Publishing or building the site does not by itself re-verify every merchant price."
+  },
+  "private.method.sourceCheckTitle": {
+    "zh": "来源核验时间",
+    "en": "Source check"
+  },
+  "private.method.sourceCheckBody": {
+    "zh": "条目的来源核验时间对应那一次已记录的来源审阅。只精确到日期的优惠窗口，不会被擅自指定商家时区。",
+    "en": "A listing’s source-check timestamp belongs to that recorded source review. Date-only offer windows are not silently assigned a merchant timezone."
+  },
+  "private.method.privateCheckTitle": {
+    "zh": "私人目录检查时间",
+    "en": "Private catalog check"
+  },
+  "private.method.privateCheckBody": {
+    "zh": "“检查目录”读取已收藏条目的最新发布记录，不会重新打开商家页面。此时间与商家来源审阅时间分开记录。",
+    "en": "“Check catalog” reads the latest published record for your saved listing. It does not reopen the merchant page. Its timestamp is separate from the merchant-source review."
+  },
+  "private.method.manualTitle": {
+    "zh": "手动观察时间",
+    "en": "Manual observation"
+  },
+  "private.method.manualBody": {
+    "zh": "你输入的价格会明确标记为用户自报，未经独立核验，也绝不会改称自动观察。目标价只是保存的偏好，不是正在运行的警报规则。",
+    "en": "A price you enter is explicitly user-reported. It is not independently verified and is never relabeled as an automated observation. Targets are saved preferences, not running alert rules."
+  },
+  "private.method.readLog": {
+    "zh": "查看实际核验日志",
+    "en": "Read the actual verification log"
+  },
+  "private.notFound.metaTitle": {
+    "zh": "页面未找到 · Deal Atlas",
+    "en": "Page not found · Deal Atlas"
+  },
+  "private.notFound.title": {
+    "zh": "页面未找到",
+    "en": "Page Not Found"
+  },
+  "private.notFound.body": {
+    "zh": "抱歉，你要找的页面不存在。",
+    "en": "Sorry, the page you are looking for doesn't exist."
+  },
+  "private.notFound.moved": {
+    "zh": "页面可能已移动或删除。",
+    "en": "It may have been moved or deleted."
+  },
+  "private.notFound.home": {
+    "zh": "返回首页",
+    "en": "Go Home"
+  },
+  "private.track.targetInvalid": {
+    "zh": "目标价须在 0 到 1,000,000,000 之间。",
+    "en": "Target must be between 0 and 1,000,000,000."
+  },
+  "private.track.updated": {
+    "zh": "追踪记录已更新。",
+    "en": "Watchlist record updated."
+  },
+  "private.track.label": {
+    "zh": "标签",
+    "en": "Label"
+  },
+  "private.track.target": {
+    "zh": "目标价",
+    "en": "Target price"
+  },
+  "private.common.currency": {
+    "zh": "币种",
+    "en": "Currency"
+  },
+  "private.track.noTargetPlaceholder": {
+    "zh": "不设目标价",
+    "en": "No target"
+  },
+  "private.track.currencyAria": {
+    "zh": "目标币种，3 字母代码",
+    "en": "Target currency, 3 letter code"
+  },
+  "private.common.save": {
+    "zh": "保存",
+    "en": "Save"
+  },
+  "private.common.cancel": {
+    "zh": "取消",
+    "en": "Cancel"
+  },
+  "private.track.amountInvalid": {
+    "zh": "请输入 0 到 1,000,000,000 之间的金额。",
+    "en": "Enter an amount between 0 and 1,000,000,000."
+  },
+  "private.track.observationSaved": {
+    "zh": "手动观察已保存，并标记为用户自报。",
+    "en": "Manual observation saved as user-reported."
+  },
+  "private.track.manualEyebrow": {
+    "zh": "用户自报，未经独立核验",
+    "en": "USER-REPORTED, NOT INDEPENDENTLY VERIFIED"
+  },
+  "private.track.manualTitle": {
+    "zh": "记录你看到的价格。",
+    "en": "Record what you saw."
+  },
+  "private.track.manualDescription": {
+    "zh": "手动观察是你的笔记，不是自动进行的商家核验。",
+    "en": "A manual observation is your note, not an automated merchant check."
+  },
+  "private.track.observedAmount": {
+    "zh": "所见金额",
+    "en": "Observed amount"
+  },
+  "private.track.observedNote": {
+    "zh": "你观察到了什么？",
+    "en": "What did you observe?"
+  },
+  "private.track.observedPlaceholder": {
+    "zh": "记录套餐、数量、税费、运费或你看到的适用条件…",
+    "en": "Plan, quantity, taxes, shipping, or the condition you saw…"
+  },
+  "private.track.sourceUrl": {
+    "zh": "来源链接（可选）",
+    "en": "Source URL (optional)"
+  },
+  "private.track.saveObservation": {
+    "zh": "保存观察记录",
+    "en": "Save observation"
+  },
+  "private.track.statusCatalog": {
+    "zh": "跟随目录",
+    "en": "Catalog following"
+  },
+  "private.track.statusAuthorization": {
+    "zh": "需要服务商授权",
+    "en": "Needs provider authorization"
+  },
+  "private.track.statusManual": {
+    "zh": "仅手动记录",
+    "en": "Manual only"
+  },
+  "private.track.targetEyebrow": {
+    "zh": "目标价",
+    "en": "TARGET PRICE"
+  },
+  "private.track.targetUnset": {
+    "zh": "未设置",
+    "en": "Not set"
+  },
+  "private.target.state.unset": {
+    "zh": "未设置目标价",
+    "en": "No target set"
+  },
+  "private.target.state.met": {
+    "zh": "记录金额已达到目标价",
+    "en": "Recorded amount meets target"
+  },
+  "private.target.state.above": {
+    "zh": "记录金额高于目标价",
+    "en": "Recorded amount above target"
+  },
+  "private.target.state.unavailable": {
+    "zh": "暂时无法判断",
+    "en": "Cannot assess yet"
+  },
+  "private.track.userReported": {
+    "zh": "用户自报",
+    "en": "User-reported"
+  },
+  "private.track.publishedCatalog": {
+    "zh": "已发布目录",
+    "en": "Published catalog"
+  },
+  "private.target.reason.no_evidence": {
+    "zh": "尚无可用的价格证据。",
+    "en": "No usable price evidence has been recorded."
+  },
+  "private.target.reason.no_target": {
+    "zh": "请按报价相同的计费周期、数量和计税口径设置目标价。",
+    "en": "Set a target using the same billing period, quantity and tax basis as the quoted amount."
+  },
+  "private.target.reason.non_live": {
+    "zh": "目录优惠尚未确认当前有效。即将开始、已过期或未确认的优惠，不用于宣称达到目标价。",
+    "en": "The catalog offer is not confirmed live. An upcoming, expired or unresolved offer is not used for a target-price claim."
+  },
+  "private.target.reason.trial": {
+    "zh": "此处零金额仅指试用今日应付金额，并非持续订阅价格，不能据此认定购买目标价已达成。",
+    "en": "The zero amount is due today for a trial, not the ongoing subscription price. It cannot establish that a purchase target was met."
+  },
+  "private.target.reason.unknown_amount": {
+    "zh": "尚未确认可实际支付的数字金额，不会用宣传中的月均价代替未知的全年账单金额。",
+    "en": "A numeric payable amount has not been confirmed. An advertised monthly equivalent is not substituted for an unknown annual invoice."
+  },
+  "private.target.reason.currency_mismatch": {
+    "zh": "最新证据的币种为 {evidenceCurrency}，目标价的币种为 {targetCurrency}。不会通过汇率换算宣称达到目标价。",
+    "en": "The latest evidence is in {evidenceCurrency}, while your target is in {targetCurrency}. No FX conversion is used to claim that a target was met."
+  },
+  "private.target.reason.manual": {
+    "zh": "依据你最新的用户自报观察，而非商家核验。请核对套餐、数量、计费周期和计税口径是否一致；不会自动发送警报。",
+    "en": "Based on your latest user-reported observation, not a merchant verification. Compare the same plan, quantity, billing period and tax basis; no automatic alert is sent."
+  },
+  "private.target.reason.catalog": {
+    "zh": "依据已发布的目录报价，而非刚刚核对的结账价格。目标价采用此处完全相同的计费口径：{billing} 请核对税费与适用资格；不会自动发送警报。",
+    "en": "Based on the published catalog quote, not a fresh checkout. Target uses this exact billing basis: {billing} Verify taxes and eligibility; no automatic alert is sent."
+  },
+  "private.track.catalogReason": {
+    "zh": "读取最新发布的目录证据，而非商家实时价格。",
+    "en": "Reads the latest published catalog evidence, not live merchant prices."
+  },
+  "private.track.externalReason": {
+    "zh": "此外部链接不会被自动监控。",
+    "en": "This external URL is not automatically monitored."
+  },
+  "private.track.manualBoundary": {
+    "zh": "不会自动监控，也不发送警报或邮件。请访问官方链接并手动记录观察结果。",
+    "en": "Not automatically monitored; no alerts or emails are sent. Use the official link and record observations manually."
+  },
+  "private.track.catalogBoundary": {
+    "zh": "检查不会重新访问商家，也不会发送警报或邮件。",
+    "en": "Checks do not revisit the merchant or send alerts or emails."
+  },
+  "private.track.currentOffer": {
+    "zh": "已发布的目录优惠",
+    "en": "Published catalog offer"
+  },
+  "private.track.priceUnknown": {
+    "zh": "未公布价格",
+    "en": "Price not published"
+  },
+  "private.track.sourceChecked": {
+    "zh": "来源核验于 {date}",
+    "en": "Source checked {date}"
+  },
+  "private.track.createdAt": {
+    "zh": "保存于 {date}",
+    "en": "Saved {date}"
+  },
+  "private.track.updatedAt": {
+    "zh": "记录更新于 {date}",
+    "en": "Record updated {date}"
+  },
+  "private.track.catalogChecked": {
+    "zh": "目录检查时间",
+    "en": "Catalog checked"
+  },
+  "private.track.lastChecked": {
+    "zh": "上次数据检查",
+    "en": "Last data check"
+  },
+  "private.track.notChecked": {
+    "zh": "尚未检查",
+    "en": "Not checked"
+  },
+  "private.track.lastAttempt": {
+    "zh": "上次尝试：{date}",
+    "en": "Last attempt: {date}"
+  },
+  "private.track.checkChanged": {
+    "zh": "已发布的目录证据与你上次保存的目录观察记录不同。",
+    "en": "Published catalog evidence differs from your last saved catalog observation."
+  },
+  "private.track.checkUnchanged": {
+    "zh": "未报告目录变化。这不是商家实时价格检查。",
+    "en": "No catalog change reported. This is not a live merchant-price check."
+  },
+  "private.track.checking": {
+    "zh": "正在读取目录…",
+    "en": "Reading catalog…"
+  },
+  "private.track.check": {
+    "zh": "检查目录",
+    "en": "Check catalog"
+  },
+  "private.track.observe": {
+    "zh": "手动记录观察",
+    "en": "Manual observation"
+  },
+  "private.track.edit": {
+    "zh": "编辑",
+    "en": "Edit"
+  },
+  "private.track.deleteAria": {
+    "zh": "删除 {label}",
+    "en": "Delete {label}"
+  },
+  "private.track.deleteConfirm": {
+    "zh": "删除此记录及其所有观察记录？此操作无法撤销。",
+    "en": "Delete this record and its observations? This cannot be undone."
+  },
+  "private.track.deleted": {
+    "zh": "追踪记录已删除。",
+    "en": "Watchlist record deleted."
+  },
+  "private.track.deleting": {
+    "zh": "正在删除…",
+    "en": "Deleting…"
+  },
+  "private.track.delete": {
+    "zh": "删除记录",
+    "en": "Delete record"
+  },
+  "private.track.cancelDeletion": {
+    "zh": "取消删除",
+    "en": "Cancel deletion"
+  },
+  "private.track.evidence": {
+    "zh": "证据与观察记录",
+    "en": "Evidence & observations"
+  },
+  "private.common.recordOne": {
+    "zh": "{count} 条记录",
+    "en": "{count} record"
+  },
+  "private.common.recordMany": {
+    "zh": "{count} 条记录",
+    "en": "{count} records"
+  },
+  "private.track.snapshot": {
+    "zh": "目录快照",
+    "en": "Catalog snapshot"
+  },
+  "private.track.noNumericPrice": {
+    "zh": "未记录数字价格",
+    "en": "No numeric price recorded"
+  },
+  "private.track.snapshotNote": {
+    "zh": "已发布目录快照（{status}）。商家来源核验于 {date}。这不是实时结账检查。",
+    "en": "Published catalog snapshot ({status}). Merchant source reviewed {date}. This is not a live checkout check."
+  },
+  "private.offerStatus.live": {
+    "zh": "有效",
+    "en": "live"
+  },
+  "private.offerStatus.upcoming": {
+    "zh": "即将开始",
+    "en": "upcoming"
+  },
+  "private.offerStatus.unconfirmed": {
+    "zh": "未确认",
+    "en": "unconfirmed"
+  },
+  "private.offerStatus.expired": {
+    "zh": "已过期",
+    "en": "expired"
+  },
+  "private.track.observationSource": {
+    "zh": "观察来源",
+    "en": "Observation source"
+  },
+  "private.track.noObservations": {
+    "zh": "暂无观察记录。仅保存链接，不等于已经观察到价格。",
+    "en": "No observations yet. A saved URL alone is not a price observation."
+  },
+  "private.updates.kind.added": {
+    "zh": "已加入目录",
+    "en": "Added to catalog"
+  },
+  "private.updates.kind.changed": {
+    "zh": "条款已变化",
+    "en": "Terms changed"
+  },
+  "private.updates.kind.verification": {
+    "zh": "已重新核验来源",
+    "en": "Source rechecked"
+  },
+  "private.updates.kind.removed": {
+    "zh": "已从目录移除",
+    "en": "Removed from catalog"
+  },
+  "private.updates.metaTitle": {
+    "zh": "核验日志",
+    "en": "Verification log"
+  },
+  "private.updates.metaDescription": {
+    "zh": "公开记录目录的真实新增、条款变化、来源核验和移除。首次收录不代表价格变化。",
+    "en": "A transparent record of real catalog additions, term changes, source checks and removals. First records are not price changes."
+  },
+  "private.updates.eyebrow": {
+    "zh": "一本公开的核验笔记",
+    "en": "AN OPEN NOTEBOOK"
+  },
+  "private.updates.title": {
+    "zh": "哪些变了，哪些没变。",
+    "en": "What changed. What didn’t."
+  },
+  "private.updates.intro": {
+    "zh": "收录目录新增、来源核验和有证据的变更。",
+    "en": "Catalog additions, source checks, and evidenced changes."
+  },
+  "private.updates.boundary": {
+    "zh": "新增记录不等于降价，完成核验也不保证当前实时价格。",
+    "en": "A new record isn’t a price drop. A check isn’t a live-price guarantee."
+  },
+  "private.updates.latest": {
+    "zh": "最新发布目录",
+    "en": "LATEST PUBLISHED CATALOG"
+  },
+  "private.updates.version": {
+    "zh": "版本 {version}",
+    "en": "Version {version}"
+  },
+  "private.updates.timestamps": {
+    "zh": "这些时间戳代表什么",
+    "en": "What these timestamps mean"
+  },
+  "private.updates.show": {
+    "zh": "显示记录",
+    "en": "Show records"
+  },
+  "private.updates.all": {
+    "zh": "所有记录类型",
+    "en": "All record types"
+  },
+  "private.updates.explanation.added": {
+    "zh": "首次加入已发布目录，不构成价格变化的证据。",
+    "en": "First included in the published catalog. This is not evidence of a price change."
+  },
+  "private.updates.explanation.verification": {
+    "zh": "这是一条来源核验记录，仅凭此条目不宣称商业条款发生变化。",
+    "en": "A source-check record. No commercial term change is claimed by this entry alone."
+  },
+  "private.updates.explanation.removed": {
+    "zh": "已从当前目录移除。本条目保留该次已发布的移除记录，不代表判断商家是否仍有供应。",
+    "en": "Removed from the current catalog. This record preserves the published removal, not a claim about the merchant’s availability."
+  },
+  "private.updates.explanation.changed": {
+    "zh": "已记录的证据发生变化，请查看下方具体字段和来源。",
+    "en": "Recorded evidence changed. Inspect the exact fields and source below."
+  },
+  "private.updates.inspectOne": {
+    "zh": "查看 {count} 个已记录字段",
+    "en": "Inspect {count} recorded field"
+  },
+  "private.updates.inspectMany": {
+    "zh": "查看 {count} 个已记录字段",
+    "en": "Inspect {count} recorded fields"
+  },
+  "private.updates.fieldColumn": {
+    "zh": "字段",
+    "en": "Field"
+  },
+  "private.updates.previous": {
+    "zh": "上次记录",
+    "en": "Previous record"
+  },
+  "private.updates.new": {
+    "zh": "本次记录",
+    "en": "New record"
+  },
+  "private.updates.notRecorded": {
+    "zh": "未记录",
+    "en": "Not recorded"
+  },
+  "private.updates.null": {
+    "zh": "未记录（null）",
+    "en": "Not recorded (null)"
+  },
+  "private.updates.recordedSource": {
+    "zh": "记录中的来源",
+    "en": "Recorded source"
+  },
+  "private.updates.emptyTitle": {
+    "zh": "没有符合条件的日志。",
+    "en": "No matching log entries."
+  },
+  "private.updates.emptyBody": {
+    "zh": "尚未发布此类事件，我们不会为了填满页面而编造动态。",
+    "en": "No events of this type have been published. We won’t invent activity to fill the space."
+  },
+  "private.updates.noLedger": {
+    "zh": "此目录未包含导入变更台账。下方仅显示首轮来源核验时间，不代表价格变化或完整历史。",
+    "en": "This catalog does not include an import-change ledger. The entries below show first-round source-check timestamps only, not price changes or a complete history."
+  },
+  "private.updates.firstCheck": {
+    "zh": "首轮来源核验",
+    "en": "FIRST-ROUND SOURCE CHECK"
+  },
+  "private.updates.initialEvidence": {
+    "zh": "已记录初始目录证据，不宣称价格发生变化。",
+    "en": "Initial catalog evidence recorded. No price-change claim."
+  },
+  "private.updates.originalSource": {
+    "zh": "原始来源",
+    "en": "Original source"
+  },
+  "private.updates.field.title": {
+    "zh": "标题",
+    "en": "Title"
+  },
+  "private.updates.field.price": {
+    "zh": "金额",
+    "en": "Amount"
+  },
+  "private.updates.field.currency": {
+    "zh": "币种",
+    "en": "Currency"
+  },
+  "private.updates.field.priceLabel": {
+    "zh": "价格说明",
+    "en": "Price label"
+  },
+  "private.updates.field.discountLabel": {
+    "zh": "优惠说明",
+    "en": "Discount label"
+  },
+  "private.updates.field.billing": {
+    "zh": "计费口径",
+    "en": "Billing basis"
+  },
+  "private.updates.field.term": {
+    "zh": "适用期限",
+    "en": "Term"
+  },
+  "private.updates.field.renewal": {
+    "zh": "续费条款",
+    "en": "Renewal"
+  },
+  "private.updates.field.regions": {
+    "zh": "适用地区",
+    "en": "Regions"
+  },
+  "private.updates.field.category": {
+    "zh": "分类",
+    "en": "Category"
+  },
+  "private.updates.field.status": {
+    "zh": "优惠状态",
+    "en": "Offer status"
+  },
+  "private.updates.field.kind": {
+    "zh": "优惠类型",
+    "en": "Offer type"
+  },
+  "private.updates.field.code": {
+    "zh": "优惠码",
+    "en": "Code"
+  },
+  "private.updates.field.sourceUrl": {
+    "zh": "来源链接",
+    "en": "Source URL"
+  },
+  "private.updates.field.termsUrl": {
+    "zh": "条款链接",
+    "en": "Terms URL"
+  },
+  "private.updates.field.startDate": {
+    "zh": "开始日期",
+    "en": "Start date"
+  },
+  "private.updates.field.endDate": {
+    "zh": "结束日期",
+    "en": "End date"
+  },
+  "private.updates.field.datePrecision": {
+    "zh": "日期精度",
+    "en": "Date precision"
+  },
+  "private.offerKind.black-friday": {
+    "zh": "黑五优惠",
+    "en": "Black Friday"
+  },
+  "private.offerKind.promotion": {
+    "zh": "促销",
+    "en": "Promotion"
+  },
+  "private.offerKind.event": {
+    "zh": "活动",
+    "en": "Event"
+  },
+  "private.offerKind.watch": {
+    "zh": "关注项",
+    "en": "Watch"
+  },
+  "private.datePrecision.instant": {
+    "zh": "精确时刻",
+    "en": "Exact instant"
+  },
+  "private.datePrecision.date": {
+    "zh": "仅日期",
+    "en": "Date only"
+  },
+  "private.datePrecision.unknown": {
+    "zh": "未知",
+    "en": "Unknown"
+  },
+  "private.method.sourcesEyebrow": {
+    "zh": "数据从哪里来",
+    "en": "WHERE THE DATA COMES FROM"
+  },
+  "private.method.sourcesTitle": {
+    "zh": "三类来源，核验深度不同。",
+    "en": "Three sources, three depths of checking."
+  },
+  "private.method.sourcesDeep": {
+    "zh": "深度核验：少数品牌逐项对照官方活动页、定价页和条款，包含往年对照和欧美价差。",
+    "en": "Deep checks: a few brands were compared field by field against official campaign, pricing and terms pages, including past years and US/UK/EU prices."
+  },
+  "private.method.sourcesMerchants": {
+    "zh": "商家官方页：Best Buy、Target、Costco、Currys、MediaMarkt 等零售商和主流软件品牌，只采用其官网、官方新闻稿或官方博客上能读到的活动和价格。",
+    "en": "Merchant official pages: retailers such as Best Buy, Target, Costco, Currys and MediaMarkt, plus major software brands, using only offers and prices readable on their own sites, newsrooms or blogs."
+  },
+  "private.method.sourcesCommunity": {
+    "zh": "社区线索：大量软件优惠来自开发者自行提交的开源清单。我们逐条打开其官方页面核对，只有页面上能逐字找到依据的才标为进行中，其余放在“待核实”。清单来源：",
+    "en": "Community leads: many software offers start in an open list submitted by makers. Each one was opened on its official page; only offers whose evidence appears verbatim there are marked live, the rest stay in Watch & verify. List source:"
+  },
+  "private.method.sourcesLeads": {
+    "zh": "Slickdeals、Reddit 等社区帖子只作为内部线索，不在本站转载；必须在商家官网确认后才会收录。",
+    "en": "Posts from communities such as Slickdeals and Reddit are used only as internal leads and are not republished here; nothing is listed until confirmed on the merchant's own site."
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "seo.site": {
+    "zh": "优惠地图 Deal Atlas",
+    "en": "Deal Atlas"
+  },
+  "seo.page./.title": {
+    "zh": "黑五软件与精选优惠，依据放在旁边",
+    "en": "Black Friday software deals, without guesswork"
+  },
+  "seo.page./.desc": {
+    "zh": "汇集美国、英国和欧洲的官方来源软件优惠与精选购物活动，直接查看首期、续费、往年和地区价差，并可匿名追踪。",
+    "en": "Discover official-source software offers and selected US and European shopping events. Compare terms, years and regions, and keep a private watchlist."
+  },
+  "seo.page./deals.title": {
+    "zh": "全部黑五优惠：官方来源与条件",
+    "en": "Explore verified-source Black Friday offers"
+  },
+  "seo.page./deals.desc": {
+    "zh": "按品类、地区、年份、状态、来源和截止时间筛选软件与精选购物优惠，每条都附官方来源、资格与续费条件。",
+    "en": "Browse software and selected shopping offers with original sources, eligibility, renewal terms and clear current, upcoming or unconfirmed status."
+  },
+  "seo.page./search.title": {
+    "zh": "定制你的黑五搜索",
+    "en": "Make Black Friday searches your own"
+  },
+  "seo.page./search.desc": {
+    "zh": "按产品、用途或优惠码搜索，调整筛选条件，并在无需注册的情况下私下保存关键词搜索。",
+    "en": "Search products, uses and offer codes, adjust your filters and privately save keyword searches without creating an account."
+  },
+  "seo.page./compare.title": {
+    "zh": "黑五优惠历年对照",
+    "en": "Compare Black Friday offers across the years"
+  },
+  "seo.page./compare.desc": {
+    "zh": "把今年与往年的软件促销并排查看，附原始来源；方案或条件不同时明确提示不可直接比较。",
+    "en": "Read current and historical software promotions side by side, with original sources and explicit warnings when plans or conditions differ."
+  },
+  "seo.page./regions.title": {
+    "zh": "美国、英国与欧洲软件价差",
+    "en": "Compare software prices across US, UK and EU"
+  },
+  "seo.page./regions.desc": {
+    "zh": "按原币种并列查看各地区公开价格，同时列出计费周期、资格、税费口径和标注日期的参考汇率。",
+    "en": "Review published regional prices in their original currencies alongside billing, eligibility, taxes and dated reference exchange rates."
+  },
+  "seo.page./watchlist.title": {
+    "zh": "我的黑五私人追踪",
+    "en": "Your private Black Friday price watchlist"
+  },
+  "seo.page./watchlist.desc": {
+    "zh": "跟踪已发布的目录记录，或为 Amazon、Shopify 等商家链接保存私人手动记录，数据来源权限一目了然。",
+    "en": "Follow the published Deal Atlas catalog or keep a private manual journal for Amazon, Shopify and other merchant links. Source permissions stay visible."
+  },
+  "seo.page./updates.title": {
+    "zh": "优惠目录的核验与变化记录",
+    "en": "What changed in the Deal Atlas offer catalog"
+  },
+  "seo.page./updates.desc": {
+    "zh": "查看来源核验日期和首次收录记录；目录检查、商家核验与实际价格变化分开记录。",
+    "en": "See source-review dates and first recorded offers. Catalog checks are distinguished from merchant verification and actual price changes."
+  },
+  "seo.page./methodology.title": {
+    "zh": "我们如何核验和描述优惠",
+    "en": "How Deal Atlas checks and describes offers"
+  },
+  "seo.page./methodology.desc": {
+    "zh": "了解来源核验、年度归档、续费与税费口径、排序规则，以及 Amazon、Shopify 和外部价格追踪的限制。",
+    "en": "Understand source verification, annual archives, renewal and tax terms, ordering and the limits of Amazon, Shopify and external price tracking."
+  },
+  "seo.page./privacy.title": {
+    "zh": "匿名浏览与私人追踪数据",
+    "en": "Anonymous browsing and private watchlist data"
+  },
+  "seo.page./privacy.desc": {
+    "zh": "了解匿名浏览器密钥如何保护你保存的搜索和追踪项目、我们存储什么，以及清除本地存储为何会失去访问。",
+    "en": "Learn how your anonymous browser key protects saved searches and tracked items, what is stored, and why clearing local storage can remove workspace access."
+  },
+  "seo.notFound.title": {
+    "zh": "页面不存在 — 优惠地图",
+    "en": "Page not found — Deal Atlas"
+  },
+  "seo.notFound.desc": {
+    "zh": "这个优惠或页面不存在，请回到当前优惠目录继续浏览。",
+    "en": "This offer or page was not found. Browse the current Deal Atlas directory instead."
+  },
+  "seo.notFound.body": {
+    "zh": "页面或优惠不存在。",
+    "en": "The page or offer does not exist."
+  },
+  "seo.browse": {
+    "zh": "浏览优惠",
+    "en": "Browse offers"
+  },
+  "seo.offerTitle": {
+    "zh": "{brand}优惠：条件与官方来源",
+    "en": "{brand} offer: terms and official sources"
+  },
+  "seo.firstTerm": {
+    "zh": "首期",
+    "en": "First term"
+  },
+  "seo.renewal": {
+    "zh": "续费",
+    "en": "Renewal"
+  },
+  "seo.regions": {
+    "zh": "地区",
+    "en": "Regions"
+  },
+  "seo.notAnnounced": {
+    "zh": "未公布",
+    "en": "Not announced"
+  },
+  "seo.reviewed": {
+    "zh": "来源核验时间",
+    "en": "Source reviewed"
+  },
+  "seo.officialSource": {
+    "zh": "官方来源",
+    "en": "Official source"
+  },
+  "seo.conditions": {
+    "zh": "条件与依据",
+    "en": "Conditions and evidence"
+  },
+  "seo.billing": {
+    "zh": "计费",
+    "en": "Billing"
+  },
+  "seo.unresolved": {
+    "zh": "待确认条款",
+    "en": "Unresolved terms"
+  },
+  "seo.terms": {
+    "zh": "商家条款",
+    "en": "Merchant terms"
+  },
+  "seo.termsMissing": {
+    "zh": "完整条款尚未确认。",
+    "en": "Full terms not yet confirmed."
+  },
+  "seo.noGuarantee": {
+    "zh": "来源核验不代表结账资格或未来价格。",
+    "en": "This source review does not guarantee checkout eligibility or a future price."
+  },
+  "seo.coverage": {
+    "zh": "覆盖范围：美国、英国和欧洲。来源核验日期：{date}。共 {count} 条匹配记录。",
+    "en": "Coverage: US, UK and Europe. Source review date: {date}. {count} matching editorial records."
+  },
+  "seo.filters": {
+    "zh": "当前筛选",
+    "en": "Current filters"
+  },
+  "seo.defaultFilter": {
+    "zh": "进行中与官方预告",
+    "en": "Live & upcoming"
+  },
+  "seo.searchLabel": {
+    "zh": "搜索优惠",
+    "en": "Search offers"
+  },
+  "seo.searchButton": {
+    "zh": "搜索",
+    "en": "Search"
+  },
+  "seo.noResults": {
+    "zh": "没有匹配的已发布记录，请尝试更宽泛的关键词。",
+    "en": "No matching published records. Try a broader keyword."
+  },
+  "seo.watchTitle": {
+    "zh": "待核实",
+    "en": "Watch & verify"
+  },
+  "seo.watchBody": {
+    "zh": "以下 {count} 条记录仍有待确认的条款，不计入进行中的优惠。",
+    "en": "These {count} records have unresolved terms and are not counted as live offers."
+  },
+  "seo.currentSource": {
+    "zh": "当期来源",
+    "en": "Current source"
+  },
+  "seo.historicalSource": {
+    "zh": "历史来源",
+    "en": "Historical source"
+  },
+  "seo.fxNote": {
+    "zh": "汇率换算仅供参考，不是当地结账价；税费和资格差异可能导致价格不可比。",
+    "en": "Currency conversion is a reference, not a local checkout offer. Tax and eligibility differences can make prices incomparable."
+  },
+  "seo.plan": {
+    "zh": "方案",
+    "en": "Plan"
+  },
+  "seo.tax": {
+    "zh": "税费",
+    "en": "Tax"
+  },
+  "seo.regionalSource": {
+    "zh": "地区来源",
+    "en": "Regional source"
+  },
+  "seo.updatesIntro": {
+    "zh": "不编造价格历史：以下是来源核验与首次收录日期，并不代表降价。",
+    "en": "No invented price history: these are source-review and first-record dates, not claims of a price drop."
+  },
+  "seo.methodBody": {
+    "zh": "<h2>官方来源，限制写清</h2><p>我们区分黑五活动、一般促销、官方活动预告、历史优惠和未确认线索。我们不保证最低价，也不测试每次结账；缺失的价格、日期、税费和续费条款保持为未知。</p><h2>追踪并非都能自动</h2><p>目录检查只比较已发布记录。Amazon 和 Shopify 链接在接入授权数据源之前，只保存目标价和手动观察；当前版本没有运行自动外部检查或对外提醒。</p><h2>商业披露</h2><p>本版本未配置联盟佣金或付费展示位，商家链接不代表合作或背书。</p><h2>数据从哪里来</h2><p>少数品牌经过逐项深度核验；零售商和主流软件品牌只采用其官方页面上的活动和价格；大量软件优惠来自开源清单 mRs-/Black-Friday-Deals（MIT 许可），逐条打开官方页面核对，页面上找不到依据的放在“待核实”。社区帖子只作为内部线索，不在本站转载。</p>",
+    "en": "<h2>Official sources, clear limits</h2><p>We distinguish Black Friday, ordinary promotions, official event previews, historical offers and unconfirmed leads. We do not guarantee the lowest price or test every checkout. Missing prices, dates, taxes and renewal terms remain unknown.</p><h2>Tracking is not always automatic</h2><p>Catalog checks compare published records. Amazon and Shopify links are saved with targets and manual observations unless an authorized data source is connected. There are no active automatic external checks or outbound alerts in this version.</p><h2>Commercial disclosure</h2><p>No affiliate commissions or paid placements are configured in this release. Merchant links do not imply partnership or endorsement.</p><h2>Where the data comes from</h2><p>A few brands are deep-checked field by field; retailers and major software brands are listed only with offers and prices readable on their official pages; many software offers start in the MIT-licensed mRs-/Black-Friday-Deals list and were each opened on their official page, with anything not shown there kept in Watch &amp; verify. Community posts are internal leads only and are not republished.</p>"
+  },
+  "seo.privacyBody": {
+    "zh": "<h2>你的浏览器就是钥匙</h2><p>一个随机匿名密钥保存在本地存储中，服务器只保存它的哈希，用来隔离你保存的搜索、追踪链接和观察记录。无需邮箱或公开账户。清除浏览器存储会失去访问，请先导出记录；不要分享你的浏览器密钥。</p><h2>数据与服务日志</h2><p>托管平台可能处理访问和请求日志。可选的反馈联系方式保持私密，系统不会自动发送邮件。</p>",
+    "en": "<h2>Your browser is the key</h2><p>A random anonymous key stays in local storage. The server stores its hash and uses it to isolate saved searches, tracked links and observations. No email or public account is required. Clearing browser storage loses access; export records before doing so. Do not share your browser key.</p><h2>Data and service logs</h2><p>Hosting and request logs may be processed by the platform. Optional feedback contact details remain private and no email is sent automatically.</p>"
+  },
+  "seo.nav.compare": {
+    "zh": "历年对照",
+    "en": "Year compare"
+  },
+  "seo.nav.regions": {
+    "zh": "地区价差",
+    "en": "Region compare"
+  },
+  "seo.nav.watchlist": {
+    "zh": "我的追踪",
+    "en": "Watchlist"
+  },
+  "seo.nav.method": {
+    "zh": "核验方法",
+    "en": "How we check"
+  },
+  "seo.nav.privacy": {
+    "zh": "隐私",
+    "en": "Privacy"
+  },
+  "seo.nav.other": {
+    "zh": "English",
+    "en": "中文"
+  },
+  "seo.footer": {
+    "zh": "基于来源的记录，不宣称最低价或实时价格。",
+    "en": "Source-backed records. No guaranteed lowest-price or real-time claims."
+  },
+  "seo.keywords": {
+    "zh": "黑五,黑色星期五,软件优惠,价格追踪,美国优惠,欧洲优惠",
+    "en": "Black Friday,software deals,price tracking,US deals,Europe deals"
+  },
+  "seo.status.live": {
+    "zh": "进行中",
+    "en": "Live"
+  },
+  "seo.status.upcoming": {
+    "zh": "官方预告",
+    "en": "Upcoming"
+  },
+  "seo.status.unconfirmed": {
+    "zh": "待核实",
+    "en": "Unconfirmed"
+  },
+  "seo.status.expired": {
+    "zh": "已过期",
+    "en": "Expired"
+  },
+  "seo.status.active": {
+    "zh": "进行中及预告",
+    "en": "Live & upcoming"
+  },
+  "seo.status.all": {
+    "zh": "全部状态",
+    "en": "All statuses"
+  },
+  "seo.kind.black-friday": {
+    "zh": "黑五活动",
+    "en": "Black Friday"
+  },
+  "seo.kind.promotion": {
+    "zh": "一般促销",
+    "en": "Promotion"
+  },
+  "seo.kind.event": {
+    "zh": "官方活动",
+    "en": "Event"
+  },
+  "seo.kind.watch": {
+    "zh": "关注记录",
+    "en": "Watch"
+  },
+  "seo.filter.q": {
+    "zh": "关键词",
+    "en": "Keyword"
+  },
+  "seo.filter.category": {
+    "zh": "品类",
+    "en": "Category"
+  },
+  "seo.filter.region": {
+    "zh": "地区",
+    "en": "Region"
+  },
+  "seo.filter.year": {
+    "zh": "年份",
+    "en": "Year"
+  },
+  "seo.filter.status": {
+    "zh": "状态",
+    "en": "Status"
+  },
+  "seo.filter.source": {
+    "zh": "来源",
+    "en": "Source"
+  },
+  "seo.filter.expiry": {
+    "zh": "截止",
+    "en": "Expiry"
+  },
+  "seo.expiry.week": {
+    "zh": "7天内截止",
+    "en": "Ends within 7 days"
+  },
+  "seo.expiry.known": {
+    "zh": "已公布截止日",
+    "en": "Published end date"
+  },
+  "seo.expiry.unknown": {
+    "zh": "截止日未知",
+    "en": "End date unknown"
+  }
+}

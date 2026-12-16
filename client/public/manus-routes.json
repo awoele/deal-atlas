@@ -1,0 +1,24 @@
+{
+  "routes": [
+    { "path": "/zh", "title": "优惠地图 · 探索（中文）" },
+    { "path": "/zh/deals", "title": "全部优惠（中文）" },
+    { "path": "/zh/deals/:id", "title": "优惠依据与详情（中文）" },
+    { "path": "/zh/search", "title": "个性化搜索（中文）" },
+    { "path": "/zh/compare", "title": "历年对照（中文）" },
+    { "path": "/zh/regions", "title": "美英欧价差（中文）" },
+    { "path": "/zh/watchlist", "title": "我的追踪（中文）" },
+    { "path": "/zh/updates", "title": "核验记录（中文）" },
+    { "path": "/zh/methodology", "title": "来源与方法（中文）" },
+    { "path": "/zh/privacy", "title": "隐私说明（中文）" },
+    { "path": "/en", "title": "Deal Atlas — Explore (English)" },
+    { "path": "/en/deals", "title": "All offers (English)" },
+    { "path": "/en/deals/:id", "title": "Offer evidence & details (English)" },
+    { "path": "/en/search", "title": "Personalized search (English)" },
+    { "path": "/en/compare", "title": "Year comparison (English)" },
+    { "path": "/en/regions", "title": "US, UK & EU comparison (English)" },
+    { "path": "/en/watchlist", "title": "Private watchlist (English)" },
+    { "path": "/en/updates", "title": "Verification log (English)" },
+    { "path": "/en/methodology", "title": "Sources & methodology (English)" },
+    { "path": "/en/privacy", "title": "Your privacy (English)" }
+  ]
+}
